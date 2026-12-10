@@ -1,0 +1,576 @@
+[
+  {
+    "size": "xxl",
+    "topology": "balanced",
+    "seed": 25000,
+    "WT": 11301.023041240243,
+    "checked": [
+      {
+        "guards": 16,
+        "old_races": 304,
+        "fixed_horizon_packing": 16,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 16,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          16
+        ]
+      },
+      {
+        "guards": 16,
+        "old_races": 206,
+        "fixed_horizon_packing": 16,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 16,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          16
+        ]
+      },
+      {
+        "guards": 16,
+        "old_races": 136,
+        "fixed_horizon_packing": 16,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 16,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          16
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        9,
+        11
+      ],
+      "old_edges": [
+        [
+          75,
+          16,
+          89,
+          102
+        ],
+        [
+          75,
+          73,
+          26,
+          110
+        ]
+      ],
+      "station_cover": [
+        102,
+        110
+      ],
+      "exact_unrestricted_cover": [
+        75
+      ]
+    }
+  },
+  {
+    "size": "xxl",
+    "topology": "hub",
+    "seed": 25000,
+    "WT": 41649.608887022056,
+    "checked": [
+      {
+        "guards": 12,
+        "old_races": 228,
+        "fixed_horizon_packing": 10,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 10,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          9,
+          10
+        ]
+      },
+      {
+        "guards": 9,
+        "old_races": 171,
+        "fixed_horizon_packing": 9,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 9,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          9
+        ]
+      },
+      {
+        "guards": 7,
+        "old_races": 87,
+        "fixed_horizon_packing": 7,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 7,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          6,
+          7
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        93,
+        94
+      ],
+      "old_edges": [
+        [
+          79,
+          20,
+          100
+        ],
+        [
+          60,
+          79,
+          5,
+          115
+        ]
+      ],
+      "station_cover": [
+        100,
+        115
+      ],
+      "exact_unrestricted_cover": [
+        79
+      ]
+    }
+  },
+  {
+    "size": "mega250",
+    "topology": "balanced",
+    "seed": 25000,
+    "WT": 63911.79516224162,
+    "checked": [
+      {
+        "guards": 32,
+        "old_races": 819,
+        "fixed_horizon_packing": 32,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 32,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          32
+        ]
+      },
+      {
+        "guards": 32,
+        "old_races": 475,
+        "fixed_horizon_packing": 32,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 32,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          32
+        ]
+      },
+      {
+        "guards": 32,
+        "old_races": 336,
+        "fixed_horizon_packing": 32,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 32,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          32
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        13,
+        21
+      ],
+      "old_edges": [
+        [
+          27,
+          223,
+          47,
+          271
+        ],
+        [
+          58,
+          47,
+          265
+        ]
+      ],
+      "station_cover": [
+        265,
+        271
+      ],
+      "exact_unrestricted_cover": [
+        47
+      ]
+    }
+  },
+  {
+    "size": "mega250",
+    "topology": "hub",
+    "seed": 25000,
+    "WT": 315433.6984914658,
+    "checked": [
+      {
+        "guards": 29,
+        "old_races": 629,
+        "fixed_horizon_packing": 28,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 28,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          23,
+          28
+        ]
+      },
+      {
+        "guards": 23,
+        "old_races": 455,
+        "fixed_horizon_packing": 22,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 22,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          16,
+          22
+        ]
+      },
+      {
+        "guards": 15,
+        "old_races": 306,
+        "fixed_horizon_packing": 14,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 14,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          12,
+          14
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        173,
+        189
+      ],
+      "old_edges": [
+        [
+          135,
+          106,
+          203,
+          250
+        ],
+        [
+          115,
+          203,
+          271
+        ]
+      ],
+      "station_cover": [
+        250,
+        271
+      ],
+      "exact_unrestricted_cover": [
+        203
+      ]
+    }
+  },
+  {
+    "size": "mega500",
+    "topology": "balanced",
+    "seed": 25000,
+    "WT": 188860.45152621067,
+    "checked": [
+      {
+        "guards": 64,
+        "old_races": 1710,
+        "fixed_horizon_packing": 64,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 64,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          64
+        ]
+      },
+      {
+        "guards": 64,
+        "old_races": 1094,
+        "fixed_horizon_packing": 64,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 64,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          64
+        ]
+      },
+      {
+        "guards": 64,
+        "old_races": 729,
+        "fixed_horizon_packing": 64,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 64,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          64
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        34,
+        38
+      ],
+      "old_edges": [
+        [
+          288,
+          331,
+          422,
+          504
+        ],
+        [
+          288,
+          103,
+          365,
+          554
+        ]
+      ],
+      "station_cover": [
+        504,
+        554
+      ],
+      "exact_unrestricted_cover": [
+        288
+      ]
+    }
+  },
+  {
+    "size": "mega500",
+    "topology": "hub",
+    "seed": 25000,
+    "WT": 2521283.8912061183,
+    "checked": [
+      {
+        "guards": 64,
+        "old_races": 1336,
+        "fixed_horizon_packing": 64,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 64,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          53,
+          64
+        ]
+      },
+      {
+        "guards": 55,
+        "old_races": 983,
+        "fixed_horizon_packing": 48,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 48,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          39,
+          47,
+          48
+        ]
+      },
+      {
+        "guards": 41,
+        "old_races": 601,
+        "fixed_horizon_packing": 36,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 35,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          31,
+          35
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        48,
+        166
+      ],
+      "old_edges": [
+        [
+          12,
+          247,
+          302,
+          500
+        ],
+        [
+          12,
+          77,
+          529
+        ]
+      ],
+      "station_cover": [
+        500,
+        529
+      ],
+      "exact_unrestricted_cover": [
+        12
+      ]
+    }
+  },
+  {
+    "size": "mega1000",
+    "topology": "balanced",
+    "seed": 25000,
+    "WT": 551437.8548050199,
+    "checked": [
+      {
+        "guards": 100,
+        "old_races": 3524,
+        "fixed_horizon_packing": 100,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 100,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          100
+        ]
+      },
+      {
+        "guards": 100,
+        "old_races": 2143,
+        "fixed_horizon_packing": 100,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 100,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          100
+        ]
+      },
+      {
+        "guards": 100,
+        "old_races": 1505,
+        "fixed_horizon_packing": 100,
+        "fixed_horizon_proved": true,
+        "endogenous_lower": 100,
+        "endogenous_proved": true,
+        "horizon_sequence": [
+          0,
+          100
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        67,
+        94
+      ],
+      "old_edges": [
+        [
+          393,
+          347,
+          1044
+        ],
+        [
+          393,
+          313,
+          401,
+          1050
+        ]
+      ],
+      "station_cover": [
+        1044,
+        1050
+      ],
+      "exact_unrestricted_cover": [
+        393
+      ]
+    }
+  },
+  {
+    "size": "mega1000",
+    "topology": "hub",
+    "seed": 25000,
+    "WT": 7887735.442867892,
+    "checked": [
+      {
+        "guards": 99,
+        "old_races": 2696,
+        "fixed_horizon_packing": 98,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 98,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          90,
+          98
+        ]
+      },
+      {
+        "guards": 94,
+        "old_races": 1850,
+        "fixed_horizon_packing": 88,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 88,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          67,
+          88
+        ]
+      },
+      {
+        "guards": 74,
+        "old_races": 874,
+        "fixed_horizon_packing": 68,
+        "fixed_horizon_proved": false,
+        "endogenous_lower": 68,
+        "endogenous_proved": false,
+        "horizon_sequence": [
+          0,
+          51,
+          68
+        ]
+      }
+    ],
+    "witness_two_edge_subproblem": {
+      "task_ids": [
+        169,
+        602
+      ],
+      "old_edges": [
+        [
+          627,
+          214,
+          1033
+        ],
+        [
+          840,
+          214,
+          845,
+          1000
+        ]
+      ],
+      "station_cover": [
+        1000,
+        1033
+      ],
+      "exact_unrestricted_cover": [
+        214
+      ]
+    }
+  }
+]

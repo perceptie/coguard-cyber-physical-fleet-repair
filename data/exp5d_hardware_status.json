@@ -1,0 +1,119 @@
+[
+  {
+    "size": "small",
+    "before": {
+      "utc": 1796870069.7461312,
+      "uptime": "10:34:29 up 3 days, 23:30,  7 users,  load average: 2.40, 5.06, 2.80",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870073.5334103,
+      "uptime": "10:34:33 up 3 days, 23:31,  7 users,  load average: 2.45, 5.03, 2.80",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 4 %, 1 MiB"
+    }
+  },
+  {
+    "size": "medium",
+    "before": {
+      "utc": 1796870073.5838206,
+      "uptime": "10:34:33 up 3 days, 23:31,  7 users,  load average: 2.45, 5.03, 2.80",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 4 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870078.6464958,
+      "uptime": "10:34:38 up 3 days, 23:31,  7 users,  load average: 2.34, 4.96, 2.79",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 4 %, 1 MiB"
+    }
+  },
+  {
+    "size": "large",
+    "before": {
+      "utc": 1796870078.697637,
+      "uptime": "10:34:38 up 3 days, 23:31,  7 users,  load average: 2.34, 4.96, 2.79",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 4 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870086.1578157,
+      "uptime": "10:34:46 up 3 days, 23:31,  7 users,  load average: 2.12, 4.83, 2.77",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 2 %, 1 MiB"
+    }
+  },
+  {
+    "size": "xl",
+    "before": {
+      "utc": 1796870086.2080789,
+      "uptime": "10:34:46 up 3 days, 23:31,  7 users,  load average: 2.12, 4.83, 2.77",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 2 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870100.85017,
+      "uptime": "10:35:00 up 3 days, 23:31,  7 users,  load average: 1.95, 4.66, 2.75",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 4 %, 1 MiB"
+    }
+  },
+  {
+    "size": "xxl",
+    "before": {
+      "utc": 1796870100.8926532,
+      "uptime": "10:35:00 up 3 days, 23:31,  7 users,  load average: 1.95, 4.66, 2.75",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 4 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870130.8459277,
+      "uptime": "10:35:30 up 3 days, 23:32,  8 users,  load average: 1.63, 4.32, 2.70",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 3 %, 1 MiB"
+    }
+  },
+  {
+    "size": "mega250",
+    "before": {
+      "utc": 1796870130.8884823,
+      "uptime": "10:35:30 up 3 days, 23:32,  8 users,  load average: 1.63, 4.32, 2.70",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 3 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870165.5555358,
+      "uptime": "10:36:05 up 3 days, 23:32,  8 users,  load average: 1.55, 4.00, 2.65",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 1 MiB"
+    }
+  },
+  {
+    "size": "mega500",
+    "before": {
+      "utc": 1796870165.6128306,
+      "uptime": "10:36:05 up 3 days, 23:32,  8 users,  load average: 1.55, 4.00, 2.65",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870251.9185545,
+      "uptime": "10:37:31 up 3 days, 23:34,  9 users,  load average: 1.38, 3.35, 2.54",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 1 MiB"
+    }
+  },
+  {
+    "size": "mega1000",
+    "before": {
+      "utc": 1796870251.9755363,
+      "uptime": "10:37:31 up 3 days, 23:34,  9 users,  load average: 1.38, 3.35, 2.54",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870440.1240678,
+      "uptime": "10:40:40 up 3 days, 23:37,  8 users,  load average: 1.38, 2.41, 2.31",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 1 MiB"
+    }
+  },
+  {
+    "size": "zone_granularity",
+    "before": {
+      "utc": 1796870440.1801035,
+      "uptime": "10:40:40 up 3 days, 23:37,  8 users,  load average: 1.38, 2.41, 2.31",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 1 MiB"
+    },
+    "after": {
+      "utc": 1796870514.8135538,
+      "uptime": "10:41:54 up 3 days, 23:38,  9 users,  load average: 1.25, 2.16, 2.23",
+      "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 4 %, 1 MiB"
+    }
+  }
+]

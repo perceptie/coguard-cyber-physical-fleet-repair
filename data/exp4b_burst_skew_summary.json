@@ -1,0 +1,3854 @@
+{
+  "cells": [
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2288.1531042749352,
+        "median": 1923.7782458494144,
+        "p95": 4268.7825595445365
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 302.5194223301675,
+        "median": 219.88824665338458,
+        "p95": 655.3097294407306
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 302.5194223301675,
+        "median": 219.88824665338458,
+        "p95": 655.3097294407306
+      },
+      "commit_waves": 88,
+      "waves": 90,
+      "commit_pct": 97.77777777777777,
+      "recovered": 11,
+      "failed_waves": 13,
+      "recovery_pct": 84.61538461538461,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 464,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.6754763432479812,
+        "p50": -0.8263574700405651,
+        "p95": 1.3322676295501878e-15,
+        "p99": 1.6475709685437327e-15,
+        "max": 1.7763568394002505e-15
+      },
+      "packet_loss": 0.061946902654867256
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1391.4736822427665,
+        "median": 748.111905453726,
+        "p95": 2787.6106410288917
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 250.3362618794799,
+        "median": 184.03200997298165,
+        "p95": 557.7329893710302
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 250.3362618794799,
+        "median": 184.03200997298165,
+        "p95": 557.7329893710302
+      },
+      "commit_waves": 87,
+      "waves": 90,
+      "commit_pct": 96.66666666666667,
+      "recovered": 6,
+      "failed_waves": 9,
+      "recovery_pct": 66.66666666666667,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 177,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.6139099121147971,
+        "p50": -0.7365768108638824,
+        "p95": 1.1768364061026621e-15,
+        "p99": 2.40696351738734e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.062146892655367235
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "coguard2_lease_opt",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2253.6470240364506,
+        "median": 1908.8003667652374,
+        "p95": 4250.1868224815
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 307.64862933036056,
+        "median": 209.03691486553674,
+        "p95": 788.393486644306
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 307.64862933036056,
+        "median": 209.03691486553674,
+        "p95": 788.393486644306
+      },
+      "commit_waves": 88,
+      "waves": 90,
+      "commit_pct": 97.77777777777777,
+      "recovered": 7,
+      "failed_waves": 9,
+      "recovery_pct": 77.77777777777777,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 422,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -1.3015488912379642,
+        "p50": -1.563203320530515,
+        "p95": 1.0547118733938956e-15,
+        "p99": 1.7119639039719916e-15,
+        "max": 1.7763568394002505e-15
+      },
+      "packet_loss": 0.06382978723404255
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "coguard2_lease_opt",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1259.3047763001416,
+        "median": 932.6678765331503,
+        "p95": 3155.4252933072494
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 268.40648208811643,
+        "median": 165.64833387427643,
+        "p95": 694.4183275982455
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 268.40648208811643,
+        "median": 165.64833387427643,
+        "p95": 694.4183275982455
+      },
+      "commit_waves": 88,
+      "waves": 90,
+      "commit_pct": 97.77777777777777,
+      "recovered": 6,
+      "failed_waves": 8,
+      "recovery_pct": 75.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 203,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -1.2924407538869787,
+        "p50": -1.5459530968522985,
+        "p95": 1.0547118733938956e-15,
+        "p99": 2.0272672429655364e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.06315789473684211
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2427.599955586264,
+        "median": 2134.193482898766,
+        "p95": 5465.055200161799
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 336.88691115661345,
+        "median": 252.7788070454812,
+        "p95": 788.6824602816107
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 336.88691115661345,
+        "median": 252.7788070454812,
+        "p95": 788.6824602816107
+      },
+      "commit_waves": 88,
+      "waves": 90,
+      "commit_pct": 97.77777777777777,
+      "recovered": 20,
+      "failed_waves": 22,
+      "recovery_pct": 90.9090909090909,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 486,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.04947384778817835,
+        "p50": 0.0,
+        "p95": 1.4543921622589544e-15,
+        "p99": 1.7119639039719916e-15,
+        "max": 1.7763568394002505e-15
+      },
+      "packet_loss": 0.058823529411764705
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1392.1832079030005,
+        "median": 597.9945795913849,
+        "p95": 4052.1334286730425
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 257.79931004759527,
+        "median": 228.49009214942365,
+        "p95": 399.8209674305512
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 257.79931004759527,
+        "median": 228.49009214942365,
+        "p95": 399.8209674305512
+      },
+      "commit_waves": 87,
+      "waves": 90,
+      "commit_pct": 96.66666666666667,
+      "recovered": 18,
+      "failed_waves": 21,
+      "recovery_pct": 85.71428571428571,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 184,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.013835751402551784,
+        "p50": 1.1102230246251565e-16,
+        "p95": 2.3425705819590797e-15,
+        "p99": 2.600142323672117e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.05670103092783505
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2382.4294246850845,
+        "median": 1923.7782458494144,
+        "p95": 4333.670136606531
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 339.3818958543165,
+        "median": 219.88824665338458,
+        "p95": 795.409216300628
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 339.3818958543165,
+        "median": 219.88824665338458,
+        "p95": 795.409216300628
+      },
+      "commit_waves": 88,
+      "waves": 90,
+      "commit_pct": 97.77777777777777,
+      "recovered": 12,
+      "failed_waves": 14,
+      "recovery_pct": 85.71428571428571,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 477,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.6748293595117022,
+        "p50": -0.7710332569505763,
+        "p95": 4.440892098500626e-16,
+        "p99": 7.593925488436075e-16,
+        "max": 8.881784197001252e-16
+      },
+      "packet_loss": 0.0626865671641791
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1418.08943711995,
+        "median": 757.11354658914,
+        "p95": 3465.7131315046763
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 262.88068120500697,
+        "median": 183.53049624586737,
+        "p95": 602.5771999924705
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 262.88068120500697,
+        "median": 183.53049624586737,
+        "p95": 602.5771999924705
+      },
+      "commit_waves": 88,
+      "waves": 90,
+      "commit_pct": 97.77777777777777,
+      "recovered": 8,
+      "failed_waves": 10,
+      "recovery_pct": 80.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 176,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.6149567614627006,
+        "p50": -0.7429009761630156,
+        "p95": 1.3322676295501878e-15,
+        "p99": 1.9628743075372775e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.06534090909090909
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2798.869169596147,
+        "median": 2024.4674208326983,
+        "p95": 5336.885153347946
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 392.3188364427541,
+        "median": 219.88824665338458,
+        "p95": 896.4654067056027
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 392.3188364427541,
+        "median": 219.88824665338458,
+        "p95": 896.4654067056027
+      },
+      "commit_waves": 88,
+      "waves": 90,
+      "commit_pct": 97.77777777777777,
+      "recovered": 10,
+      "failed_waves": 12,
+      "recovery_pct": 83.33333333333333,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 447,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -1.7748293595117022,
+        "p50": -2.2710332569505765,
+        "p95": 0.0,
+        "p99": 1.891820033961269e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.060790273556231005
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1860.988498262377,
+        "median": 868.3845327469221,
+        "p95": 4369.594604667396
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 296.84420960833336,
+        "median": 186.42791067269715,
+        "p95": 681.9184528286768
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 296.84420960833336,
+        "median": 186.42791067269715,
+        "p95": 681.9184528286768
+      },
+      "commit_waves": 87,
+      "waves": 90,
+      "commit_pct": 96.66666666666667,
+      "recovered": 7,
+      "failed_waves": 10,
+      "recovery_pct": 70.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 202,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -1.7149567614627008,
+        "p50": -2.242900976163016,
+        "p95": 0.0,
+        "p99": 1.891820033961269e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.06232294617563739
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "naive_unbounded",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1206,
+      "finite_WT": {
+        "n": 17,
+        "mean": 2434.7683248689295,
+        "median": 2391.33384703256,
+        "p95": 4015.4598053731406
+      },
+      "censored_WT_lower": {
+        "n": 13,
+        "mean": 98835.28667420374,
+        "median": 109102.24237741723,
+        "p95": 129612.89950434133
+      },
+      "hangs": 13,
+      "deadlocks": 13,
+      "RT_censored": {
+        "n": 30,
+        "mean": 2355.980049031649,
+        "median": 309.75520915622224,
+        "p95": 9468.408525453426
+      },
+      "RT_total": {
+        "n": 17,
+        "mean": 268.81152163175346,
+        "median": 264.4248126797012,
+        "p95": 331.81549419877996
+      },
+      "commit_waves": 63,
+      "waves": 90,
+      "commit_pct": 70.0,
+      "recovered": 0,
+      "failed_waves": 12,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.05154639175257732
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "naive_unbounded",
+      "drop": 0.05,
+      "burst_length": 2.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1384,
+      "finite_WT": {
+        "n": 17,
+        "mean": 1146.8215299356884,
+        "median": 1303.1837101142075,
+        "p95": 2227.108646497046
+      },
+      "censored_WT_lower": {
+        "n": 13,
+        "mean": 175968.39851431875,
+        "median": 168747.1659639037,
+        "p95": 314400.94689110224
+      },
+      "hangs": 13,
+      "deadlocks": 13,
+      "RT_censored": {
+        "n": 30,
+        "mean": 4875.909841639202,
+        "median": 260.68186541975996,
+        "p95": 16627.121319234044
+      },
+      "RT_total": {
+        "n": 17,
+        "mean": 208.12751864732667,
+        "median": 199.1880569737422,
+        "p95": 291.00542304384163
+      },
+      "commit_waves": 66,
+      "waves": 90,
+      "commit_pct": 73.33333333333333,
+      "recovered": 0,
+      "failed_waves": 11,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.04047619047619048
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3881.926851790886,
+        "median": 3146.872874448648,
+        "p95": 8025.212034653251
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 534.0596186883023,
+        "median": 373.054850566582,
+        "p95": 1383.1030663492568
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 534.0596186883023,
+        "median": 373.054850566582,
+        "p95": 1383.1030663492568
+      },
+      "commit_waves": 79,
+      "waves": 90,
+      "commit_pct": 87.77777777777777,
+      "recovered": 20,
+      "failed_waves": 31,
+      "recovery_pct": 64.51612903225806,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 801,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.30065093753664274,
+        "p50": 0.0,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.3780977187470855e-15,
+        "max": 2.4424906541753444e-15
+      },
+      "packet_loss": 0.2579787234042553
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2665.4203766991636,
+        "median": 2060.269213282213,
+        "p95": 6877.575996496188
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 404.800781542088,
+        "median": 333.52036333956494,
+        "p95": 933.753498597567
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 404.800781542088,
+        "median": 333.52036333956494,
+        "p95": 933.753498597567
+      },
+      "commit_waves": 77,
+      "waves": 90,
+      "commit_pct": 85.55555555555556,
+      "recovered": 17,
+      "failed_waves": 30,
+      "recovery_pct": 56.666666666666664,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 341,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.26660649354900606,
+        "p50": 0.0,
+        "p95": 2.564615186884111e-15,
+        "p99": 2.822186928597148e-15,
+        "max": 2.886579864025407e-15
+      },
+      "packet_loss": 0.24939467312348668
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "coguard2_lease_opt",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 4035.103825368595,
+        "median": 3291.6371983851923,
+        "p95": 9950.684147951986
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 676.1654621090009,
+        "median": 525.8435114964595,
+        "p95": 1788.5237821241374
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 676.1654621090009,
+        "median": 525.8435114964595,
+        "p95": 1788.5237821241374
+      },
+      "commit_waves": 81,
+      "waves": 90,
+      "commit_pct": 90.0,
+      "recovered": 19,
+      "failed_waves": 28,
+      "recovery_pct": 67.85714285714286,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 722,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.708224204394172,
+        "p50": 0.0,
+        "p95": 2.4424906541753444e-15,
+        "p99": 2.7577939931688892e-15,
+        "max": 2.886579864025407e-15
+      },
+      "packet_loss": 0.25757575757575757
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "coguard2_lease_opt",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2615.061137028652,
+        "median": 1667.611391829709,
+        "p95": 7776.879196746052
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 584.7931356445813,
+        "median": 383.53979508285624,
+        "p95": 1737.2685570658537
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 584.7931356445813,
+        "median": 383.53979508285624,
+        "p95": 1737.2685570658537
+      },
+      "commit_waves": 79,
+      "waves": 90,
+      "commit_pct": 87.77777777777777,
+      "recovered": 15,
+      "failed_waves": 26,
+      "recovery_pct": 57.69230769230769,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 378,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.7082242043941714,
+        "p50": 0.0,
+        "p95": 2.6645352591003757e-15,
+        "p99": 2.822186928597148e-15,
+        "max": 2.886579864025407e-15
+      },
+      "packet_loss": 0.26006191950464397
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3502.093792077042,
+        "median": 2900.901115254791,
+        "p95": 7148.93740054936
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 495.4673520014825,
+        "median": 362.3808596167403,
+        "p95": 987.7846531544382
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 495.4673520014825,
+        "median": 362.3808596167403,
+        "p95": 987.7846531544382
+      },
+      "commit_waves": 80,
+      "waves": 90,
+      "commit_pct": 88.88888888888889,
+      "recovered": 29,
+      "failed_waves": 39,
+      "recovery_pct": 74.35897435897436,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 816,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.02210722957358705,
+        "p50": 2.220446049250313e-16,
+        "p95": 1.3322676295501878e-15,
+        "p99": 1.6475709685437327e-15,
+        "max": 1.7763568394002505e-15
+      },
+      "packet_loss": 0.24069478908188585
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2690.8888374428484,
+        "median": 2337.437112880253,
+        "p95": 5991.785924462598
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 385.921912244048,
+        "median": 313.219986294582,
+        "p95": 765.9707701060954
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 385.921912244048,
+        "median": 313.219986294582,
+        "p95": 765.9707701060954
+      },
+      "commit_waves": 76,
+      "waves": 90,
+      "commit_pct": 84.44444444444444,
+      "recovered": 28,
+      "failed_waves": 42,
+      "recovery_pct": 66.66666666666667,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 1,
+        "start_checks": 359,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.008375820235748262,
+        "p50": 3.3306690738754696e-16,
+        "p95": 2.3425705819590797e-15,
+        "p99": 2.600142323672117e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.2345132743362832
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 4260.384369835275,
+        "median": 3266.4767714449727,
+        "p95": 9997.22097986729
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 671.7801101613101,
+        "median": 382.8903890863552,
+        "p95": 2010.211259672334
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 671.7801101613101,
+        "median": 382.8903890863552,
+        "p95": 2010.211259672334
+      },
+      "commit_waves": 79,
+      "waves": 90,
+      "commit_pct": 87.77777777777777,
+      "recovered": 19,
+      "failed_waves": 30,
+      "recovery_pct": 63.333333333333336,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 778,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.30414907281376724,
+        "p50": 0.0,
+        "p95": 1.3322676295501878e-15,
+        "p99": 1.3322676295501878e-15,
+        "max": 1.3322676295501878e-15
+      },
+      "packet_loss": 0.25
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3641.311613963624,
+        "median": 2370.0719840674756,
+        "p95": 9508.564295477436
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 486.8969936561875,
+        "median": 381.30518311429404,
+        "p95": 1242.2954688581376
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 486.8969936561875,
+        "median": 381.30518311429404,
+        "p95": 1242.2954688581376
+      },
+      "commit_waves": 78,
+      "waves": 90,
+      "commit_pct": 86.66666666666667,
+      "recovered": 18,
+      "failed_waves": 30,
+      "recovery_pct": 60.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 332,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.2720534327717982,
+        "p50": 0.0,
+        "p95": 1.8207657603852542e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.24875621890547264
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 6057.449974061327,
+        "median": 3890.8878047426388,
+        "p95": 15805.399056125105
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 959.8255847347078,
+        "median": 526.2080121653952,
+        "p95": 3158.881324812832
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 959.8255847347078,
+        "median": 526.2080121653952,
+        "p95": 3158.881324812832
+      },
+      "commit_waves": 79,
+      "waves": 90,
+      "commit_pct": 87.77777777777777,
+      "recovered": 19,
+      "failed_waves": 30,
+      "recovery_pct": 63.333333333333336,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 785,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.8041490728137666,
+        "p50": 0.0,
+        "p95": 3.153033389935442e-15,
+        "p99": 4.81392703477468e-15,
+        "max": 5.329070518200751e-15
+      },
+      "packet_loss": 0.25277777777777777
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 5846.154475090217,
+        "median": 3319.4339772232092,
+        "p95": 17611.3932742017
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 717.7810769607626,
+        "median": 507.9509602148531,
+        "p95": 1875.5112539325617
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 717.7810769607626,
+        "median": 507.9509602148531,
+        "p95": 1875.5112539325617
+      },
+      "commit_waves": 79,
+      "waves": 90,
+      "commit_pct": 87.77777777777777,
+      "recovered": 22,
+      "failed_waves": 33,
+      "recovery_pct": 66.66666666666667,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 346,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.772053432771798,
+        "p50": 0.0,
+        "p95": 3.552713678800501e-15,
+        "p99": 4.1833203567875906e-15,
+        "max": 4.440892098500626e-15
+      },
+      "packet_loss": 0.2457002457002457
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "naive_unbounded",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 571,
+      "finite_WT": {
+        "n": 5,
+        "mean": 2317.6316234443884,
+        "median": 2156.7441312548503,
+        "p95": 4482.272002436494
+      },
+      "censored_WT_lower": {
+        "n": 25,
+        "mean": 115130.43692842883,
+        "median": 119347.2619994594,
+        "p95": 143045.63427533087
+      },
+      "hangs": 25,
+      "deadlocks": 25,
+      "RT_censored": {
+        "n": 30,
+        "mean": 4869.323383892514,
+        "median": 3299.073212438707,
+        "p95": 16264.187481839983
+      },
+      "RT_total": {
+        "n": 5,
+        "mean": 273.21354831637257,
+        "median": 254.99244635039312,
+        "p95": 364.2035194140386
+      },
+      "commit_waves": 29,
+      "waves": 90,
+      "commit_pct": 32.22222222222222,
+      "recovered": 0,
+      "failed_waves": 23,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.16333333333333333
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "naive_unbounded",
+      "drop": 0.15,
+      "burst_length": 3.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 874,
+      "finite_WT": {
+        "n": 5,
+        "mean": 823.0301484408517,
+        "median": 483.1237703828555,
+        "p95": 1903.0111674860375
+      },
+      "censored_WT_lower": {
+        "n": 25,
+        "mean": 224120.1281253103,
+        "median": 241629.36028291524,
+        "p95": 341993.0428214063
+      },
+      "hangs": 25,
+      "deadlocks": 25,
+      "RT_censored": {
+        "n": 30,
+        "mean": 9312.039165193162,
+        "median": 8599.976266179774,
+        "p95": 29577.530461275775
+      },
+      "RT_total": {
+        "n": 5,
+        "mean": 210.63502420297618,
+        "median": 195.1060095199547,
+        "p95": 304.60033757144276
+      },
+      "commit_waves": 31,
+      "waves": 90,
+      "commit_pct": 34.44444444444444,
+      "recovered": 0,
+      "failed_waves": 24,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.1678832116788321
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 4859.356030309363,
+        "median": 3963.2185829355594,
+        "p95": 9009.461774532912
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 640.503338622869,
+        "median": 480.13341699134753,
+        "p95": 1275.1190096674204
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 640.503338622869,
+        "median": 480.13341699134753,
+        "p95": 1275.1190096674204
+      },
+      "commit_waves": 76,
+      "waves": 90,
+      "commit_pct": 84.44444444444444,
+      "recovered": 25,
+      "failed_waves": 39,
+      "recovery_pct": 64.1025641025641,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 904,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.19025192723390846,
+        "p50": 3.3306690738754696e-16,
+        "p95": 2.1205259770340484e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.3153846153846154
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3757.3403473152634,
+        "median": 2466.868563869176,
+        "p95": 9034.705694067488
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 436.412671059201,
+        "median": 370.48839502735564,
+        "p95": 867.2644074279573
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 436.412671059201,
+        "median": 370.48839502735564,
+        "p95": 867.2644074279573
+      },
+      "commit_waves": 71,
+      "waves": 90,
+      "commit_pct": 78.88888888888889,
+      "recovered": 20,
+      "failed_waves": 39,
+      "recovery_pct": 51.282051282051285,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 400,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.1626767705952501,
+        "p50": 5.551115123125783e-16,
+        "p95": 2.3425705819590797e-15,
+        "p99": 2.600142323672117e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.3073394495412844
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "coguard2_lease_opt",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 5223.81066227581,
+        "median": 4326.554471211888,
+        "p95": 10113.89251408975
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 838.65690449425,
+        "median": 916.4916161778667,
+        "p95": 1665.3413678325119
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 838.65690449425,
+        "median": 916.4916161778667,
+        "p95": 1665.3413678325119
+      },
+      "commit_waves": 77,
+      "waves": 90,
+      "commit_pct": 85.55555555555556,
+      "recovered": 29,
+      "failed_waves": 42,
+      "recovery_pct": 69.04761904761905,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 904,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.49520003480393965,
+        "p50": 5.551115123125783e-16,
+        "p95": 2.3425705819590797e-15,
+        "p99": 2.4424906541753444e-15,
+        "max": 2.4424906541753444e-15
+      },
+      "packet_loss": 0.3190883190883191
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "coguard2_lease_opt",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3455.9068986329867,
+        "median": 2769.631720421122,
+        "p95": 8364.168519592642
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 743.6289798398744,
+        "median": 647.7908556281526,
+        "p95": 1697.8546955964619
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 743.6289798398744,
+        "median": 647.7908556281526,
+        "p95": 1697.8546955964619
+      },
+      "commit_waves": 77,
+      "waves": 90,
+      "commit_pct": 85.55555555555556,
+      "recovered": 25,
+      "failed_waves": 38,
+      "recovery_pct": 65.78947368421052,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 448,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.49520003480393904,
+        "p50": 8.881784197001252e-16,
+        "p95": 2.4424906541753444e-15,
+        "p99": 2.600142323672117e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.31988472622478387
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 4217.13353468451,
+        "median": 3839.2256465617106,
+        "p95": 8191.599694840267
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 563.9838789583608,
+        "median": 394.477578416345,
+        "p95": 1130.8690633335027
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 563.9838789583608,
+        "median": 394.477578416345,
+        "p95": 1130.8690633335027
+      },
+      "commit_waves": 75,
+      "waves": 90,
+      "commit_pct": 83.33333333333333,
+      "recovered": 27,
+      "failed_waves": 42,
+      "recovery_pct": 64.28571428571429,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 914,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.01917827737706479,
+        "p50": 3.3306690738754696e-16,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.6934010577406303e-15,
+        "max": 2.886579864025407e-15
+      },
+      "packet_loss": 0.29975429975429974
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3265.2207886624074,
+        "median": 2833.465114159221,
+        "p95": 7555.8726604547455
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 376.0408767196076,
+        "median": 302.8203791636548,
+        "p95": 702.7982388032615
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 376.0408767196076,
+        "median": 302.8203791636548,
+        "p95": 702.7982388032615
+      },
+      "commit_waves": 72,
+      "waves": 90,
+      "commit_pct": 80.0,
+      "recovered": 25,
+      "failed_waves": 43,
+      "recovery_pct": 58.13953488372093,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 368,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.0018600408013428474,
+        "p50": 5.551115123125783e-16,
+        "p95": 2.3425705819590797e-15,
+        "p99": 2.600142323672117e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.2809734513274336
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 5575.462974335442,
+        "median": 4327.502550503104,
+        "p95": 12041.765950469407
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 823.8230399118861,
+        "median": 473.34437730052304,
+        "p95": 2203.3249163037117
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 823.8230399118861,
+        "median": 473.34437730052304,
+        "p95": 2203.3249163037117
+      },
+      "commit_waves": 76,
+      "waves": 90,
+      "commit_pct": 84.44444444444444,
+      "recovered": 24,
+      "failed_waves": 38,
+      "recovery_pct": 63.1578947368421,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 926,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.19446632231261607,
+        "p50": 4.440892098500626e-16,
+        "p95": 1.3322676295501878e-15,
+        "p99": 1.6475709685437327e-15,
+        "max": 1.7763568394002505e-15
+      },
+      "packet_loss": 0.31070496083550914
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 4703.228639837508,
+        "median": 4075.222853226036,
+        "p95": 12209.533900746837
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 501.93396032943474,
+        "median": 408.697746316515,
+        "p95": 1027.019885351253
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 501.93396032943474,
+        "median": 408.697746316515,
+        "p95": 1027.019885351253
+      },
+      "commit_waves": 73,
+      "waves": 90,
+      "commit_pct": 81.11111111111111,
+      "recovered": 26,
+      "failed_waves": 43,
+      "recovery_pct": 60.46511627906977,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 406,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.16148081665130173,
+        "p50": 6.661338147750939e-16,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.2997658079625293
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 8147.828655783267,
+        "median": 6552.935664848072,
+        "p95": 18769.623503382823
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 1229.5034936960044,
+        "median": 722.39768709178,
+        "p95": 3048.3154014039314
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 1229.5034936960044,
+        "median": 722.39768709178,
+        "p95": 3048.3154014039314
+      },
+      "commit_waves": 77,
+      "waves": 90,
+      "commit_pct": 85.55555555555556,
+      "recovered": 24,
+      "failed_waves": 37,
+      "recovery_pct": 64.86486486486487,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 923,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.4944663223126156,
+        "p50": 8.881784197001252e-16,
+        "p95": 3.153033389935442e-15,
+        "p99": 4.81392703477468e-15,
+        "max": 5.329070518200751e-15
+      },
+      "packet_loss": 0.30666666666666664
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 7642.991693165355,
+        "median": 6170.266894470149,
+        "p95": 19882.704810344923
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 750.2020663629497,
+        "median": 580.4815149999314,
+        "p95": 1786.572806551076
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 750.2020663629497,
+        "median": 580.4815149999314,
+        "p95": 1786.572806551076
+      },
+      "commit_waves": 75,
+      "waves": 90,
+      "commit_pct": 83.33333333333333,
+      "recovered": 27,
+      "failed_waves": 42,
+      "recovery_pct": 64.28571428571429,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 436,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.46148081665130164,
+        "p50": 8.881784197001252e-16,
+        "p95": 3.552713678800501e-15,
+        "p99": 4.1833203567875906e-15,
+        "max": 4.440892098500626e-15
+      },
+      "packet_loss": 0.2997601918465228
+    },
+    {
+      "arm": "burst",
+      "topology": "balanced",
+      "method": "naive_unbounded",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 408,
+      "finite_WT": {
+        "n": 2,
+        "mean": 1342.0786402937338,
+        "median": 1342.0786402937338,
+        "p95": 2075.277582158739
+      },
+      "censored_WT_lower": {
+        "n": 28,
+        "mean": 116357.27355699475,
+        "median": 125596.73863984694,
+        "p95": 142817.06345201225
+      },
+      "hangs": 28,
+      "deadlocks": 28,
+      "RT_censored": {
+        "n": 30,
+        "mean": 5179.095950949056,
+        "median": 3299.116915982186,
+        "p95": 16411.509114272947
+      },
+      "RT_total": {
+        "n": 2,
+        "mean": 247.44744161593934,
+        "median": 247.44744161593934,
+        "p95": 254.23794587694775
+      },
+      "commit_waves": 19,
+      "waves": 90,
+      "commit_pct": 21.11111111111111,
+      "recovered": 0,
+      "failed_waves": 26,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.26666666666666666
+    },
+    {
+      "arm": "burst",
+      "topology": "hub",
+      "method": "naive_unbounded",
+      "drop": 0.25,
+      "burst_length": 4.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 717,
+      "finite_WT": {
+        "n": 2,
+        "mean": 135.11278433067338,
+        "median": 135.11278433067338,
+        "p95": 237.318869641707
+      },
+      "censored_WT_lower": {
+        "n": 28,
+        "mean": 238726.89633207748,
+        "median": 267200.8533775152,
+        "p95": 341469.6816842984
+      },
+      "hangs": 28,
+      "deadlocks": 28,
+      "RT_censored": {
+        "n": 30,
+        "mean": 10593.480601809611,
+        "median": 8600.31389814965,
+        "p95": 35869.24111029714
+      },
+      "RT_total": {
+        "n": 2,
+        "mean": 190.41232633782124,
+        "median": 190.41232633782124,
+        "p95": 205.1644426358454
+      },
+      "commit_waves": 20,
+      "waves": 90,
+      "commit_pct": 22.22222222222222,
+      "recovered": 0,
+      "failed_waves": 28,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.2544642857142857
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.0,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2030.4151089286402,
+        "median": 1870.1932577927068,
+        "p95": 5057.067347201416
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 437.8385610131408,
+        "median": 420.5703331514303,
+        "p95": 768.4121654037681
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 437.8385610131408,
+        "median": 420.5703331514303,
+        "p95": 768.4121654037681
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 35,
+      "failed_waves": 36,
+      "recovery_pct": 97.22222222222223,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 1,
+        "start_checks": 231,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.020796607663325792,
+        "p50": 6.661338147750939e-16,
+        "p95": 2.4424906541753444e-15,
+        "p99": 2.600142323672117e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.17258883248730963
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1992.9925046683647,
+        "median": 2011.4301340950135,
+        "p95": 4556.726059386202
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 450.6668244008484,
+        "median": 431.1889543648233,
+        "p95": 799.6263283491087
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 450.6668244008484,
+        "median": 431.1889543648233,
+        "p95": 799.6263283491087
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 36,
+      "failed_waves": 36,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 2,
+        "start_checks": 234,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.023463274329992644,
+        "p50": 4.440892098500626e-16,
+        "p95": 1.7763568394002505e-15,
+        "p99": 2.0916601783937953e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.1700507614213198
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.1,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2209.2303624414167,
+        "median": 2182.210870345203,
+        "p95": 5306.217654623663
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 453.91938041906667,
+        "median": 431.6494747094258,
+        "p95": 838.9766554467543
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 453.91938041906667,
+        "median": 431.6494747094258,
+        "p95": 838.9766554467543
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 38,
+      "failed_waves": 38,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 1,
+        "start_checks": 238,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.027463274329992595,
+        "p50": 7.771561172376096e-16,
+        "p95": 2.1205259770340484e-15,
+        "p99": 2.535749388243858e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.16793893129770993
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_adapt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.2,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2404.227296347432,
+        "median": 2273.191977585608,
+        "p95": 6185.272878099209
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 487.39202378835665,
+        "median": 465.3474902931796,
+        "p95": 895.5252214094744
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 487.39202378835665,
+        "median": 465.3474902931796,
+        "p95": 895.5252214094744
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 34,
+      "failed_waves": 35,
+      "recovery_pct": 97.14285714285714,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 239,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.03412994099665941,
+        "p50": 4.440892098500626e-16,
+        "p95": 2.220446049250313e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.17048346055979643
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_opt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.0,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1601.2429700902549,
+        "median": 1421.9729912235712,
+        "p95": 3771.77083621191
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 453.24434264761805,
+        "median": 407.3405385948423,
+        "p95": 820.1315102791884
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 453.24434264761805,
+        "median": 407.3405385948423,
+        "p95": 820.1315102791884
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 26,
+      "failed_waves": 27,
+      "recovery_pct": 96.29629629629629,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 249,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.14670666322731699,
+        "p50": 4.440892098500626e-16,
+        "p95": 2.1205259770340484e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.17197452229299362
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_opt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1588.5607669759765,
+        "median": 1442.3016017902914,
+        "p95": 3539.390806423587
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 463.1856276845008,
+        "median": 416.18517110865696,
+        "p95": 842.309327044141
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 463.1856276845008,
+        "median": 416.18517110865696,
+        "p95": 842.309327044141
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 26,
+      "failed_waves": 27,
+      "recovery_pct": 96.29629629629629,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 251,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.15470666322731705,
+        "p50": 0.0,
+        "p95": 1.898481372109017e-15,
+        "p99": 2.471356452815599e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.17197452229299362
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_opt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.1,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1720.9737329893137,
+        "median": 1507.9798209349726,
+        "p95": 3840.20988696684
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 475.391030970901,
+        "median": 427.3539243124983,
+        "p95": 862.3812920177917
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 475.391030970901,
+        "median": 427.3539243124983,
+        "p95": 862.3812920177917
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 26,
+      "failed_waves": 27,
+      "recovery_pct": 96.29629629629629,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 258,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.16670666322731698,
+        "p50": 4.440892098500626e-16,
+        "p95": 2.220446049250313e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.17197452229299362
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "coguard2_lease_opt",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.2,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1868.6252073233873,
+        "median": 1597.5987132520684,
+        "p95": 4079.8321956096256
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 506.7929434364995,
+        "median": 447.0882824062638,
+        "p95": 942.2308966431414
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 506.7929434364995,
+        "median": 447.0882824062638,
+        "p95": 942.2308966431414
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 26,
+      "failed_waves": 27,
+      "recovery_pct": 96.29629629629629,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 257,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.1867066632273171,
+        "p50": 0.0,
+        "p95": 1.8207657603852542e-15,
+        "p99": 2.535749388243858e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.17197452229299362
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.0,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1825.3429335328633,
+        "median": 1618.17517974593,
+        "p95": 4708.193952888614
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 372.86256468712975,
+        "median": 361.5504699499073,
+        "p95": 652.5683541009172
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 372.86256468712975,
+        "median": 361.5504699499073,
+        "p95": 652.5683541009172
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 38,
+      "failed_waves": 38,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 3,
+        "start_checks": 243,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": 3.478698810492157e-16,
+        "p50": 2.220446049250313e-16,
+        "p95": 1.576516694967721e-15,
+        "p99": 2.0916601783937953e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.16911764705882354
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 1923.9533411099644,
+        "median": 1822.6091956083546,
+        "p95": 4708.193952888614
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 385.7261176708613,
+        "median": 361.5504699499073,
+        "p95": 698.6591731038197
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 385.7261176708613,
+        "median": 361.5504699499073,
+        "p95": 698.6591731038197
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 40,
+      "failed_waves": 40,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 2,
+        "start_checks": 252,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": 3.478698810492157e-16,
+        "p50": 2.220446049250313e-16,
+        "p95": 1.576516694967721e-15,
+        "p99": 2.0916601783937953e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.1674641148325359
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.1,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2249.6796617777645,
+        "median": 2264.552665876903,
+        "p95": 5670.327405292905
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 443.5894800908674,
+        "median": 400.9880593572186,
+        "p95": 780.6463527610658
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 443.5894800908674,
+        "median": 400.9880593572186,
+        "p95": 780.6463527610658
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 43,
+      "failed_waves": 44,
+      "recovery_pct": 97.72727272727273,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 3,
+        "start_checks": 284,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": 3.478698810492157e-16,
+        "p50": 2.220446049250313e-16,
+        "p95": 1.576516694967721e-15,
+        "p99": 2.0916601783937953e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.15690376569037656
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_1.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.2,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3295.9380596729584,
+        "median": 2678.4544424973474,
+        "p95": 8514.72411561494
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 559.2332680783989,
+        "median": 464.0160702729055,
+        "p95": 1144.7380618562356
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 559.2332680783989,
+        "median": 464.0160702729055,
+        "p95": 1144.7380618562356
+      },
+      "commit_waves": 85,
+      "waves": 90,
+      "commit_pct": 94.44444444444444,
+      "recovered": 47,
+      "failed_waves": 52,
+      "recovery_pct": 90.38461538461539,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 3,
+        "start_checks": 356,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": 4.884981308350689e-16,
+        "p50": 4.440892098500626e-16,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.14864864864864866
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.0,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2545.8129426038126,
+        "median": 2211.6865465903006,
+        "p95": 6480.059110070872
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 35,
+      "failed_waves": 36,
+      "recovery_pct": 97.22222222222223,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 232,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.025338307919880298,
+        "p50": 6.661338147750939e-16,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.17048346055979643
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2545.8129426038126,
+        "median": 2211.6865465903006,
+        "p95": 6480.059110070872
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 35,
+      "failed_waves": 36,
+      "recovery_pct": 97.22222222222223,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 232,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.025338307919880298,
+        "p50": 6.661338147750939e-16,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.17048346055979643
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.1,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2545.8129426038126,
+        "median": 2211.6865465903006,
+        "p95": 6480.059110070872
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 35,
+      "failed_waves": 36,
+      "recovery_pct": 97.22222222222223,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 232,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.025338307919880298,
+        "p50": 6.661338147750939e-16,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.17048346055979643
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_2.5m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.2,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 2545.8129426038126,
+        "median": 2211.6865465903006,
+        "p95": 6480.059110070872
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 481.8979048253044,
+        "median": 437.11294636718145,
+        "p95": 923.0104790030232
+      },
+      "commit_waves": 89,
+      "waves": 90,
+      "commit_pct": 98.88888888888889,
+      "recovered": 35,
+      "failed_waves": 36,
+      "recovery_pct": 97.22222222222223,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 232,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.025338307919880298,
+        "p50": 6.661338147750939e-16,
+        "p95": 2.0206059048177836e-15,
+        "p99": 2.220446049250313e-15,
+        "max": 2.220446049250313e-15
+      },
+      "packet_loss": 0.17048346055979643
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.0,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3788.278997103594,
+        "median": 3124.1335494895548,
+        "p95": 11112.91506025801
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 34,
+      "failed_waves": 34,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 229,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.07533830791988036,
+        "p50": 0.0,
+        "p95": 2.264854970235317e-15,
+        "p99": 2.6645352591003757e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.1731266149870801
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3788.278997103594,
+        "median": 3124.1335494895548,
+        "p95": 11112.91506025801
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 34,
+      "failed_waves": 34,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 229,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.07533830791988036,
+        "p50": 0.0,
+        "p95": 2.264854970235317e-15,
+        "p99": 2.6645352591003757e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.1731266149870801
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.1,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3788.278997103594,
+        "median": 3124.1335494895548,
+        "p95": 11112.91506025801
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 34,
+      "failed_waves": 34,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 229,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.07533830791988036,
+        "p50": 0.0,
+        "p95": 2.264854970235317e-15,
+        "p99": 2.6645352591003757e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.1731266149870801
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "fixed_lease_4.0m",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.2,
+      "episodes": 30,
+      "completed": 1800,
+      "finite_WT": {
+        "n": 30,
+        "mean": 3788.278997103594,
+        "median": 3124.1335494895548,
+        "p95": 11112.91506025801
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "RT_total": {
+        "n": 30,
+        "mean": 712.3435962098227,
+        "median": 602.0330633700388,
+        "p95": 1440.5190268635492
+      },
+      "commit_waves": 90,
+      "waves": 90,
+      "commit_pct": 100.0,
+      "recovered": 34,
+      "failed_waves": 34,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 229,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 30,
+        "mean": -0.07533830791988036,
+        "p50": 0.0,
+        "p95": 2.264854970235317e-15,
+        "p99": 2.6645352591003757e-15,
+        "max": 2.6645352591003757e-15
+      },
+      "packet_loss": 0.1731266149870801
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "naive_unbounded",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.0,
+      "episodes": 30,
+      "completed": 546,
+      "finite_WT": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "censored_WT_lower": {
+        "n": 30,
+        "mean": 265204.3782830742,
+        "median": 283114.9205680387,
+        "p95": 341343.7757922671
+      },
+      "hangs": 30,
+      "deadlocks": 30,
+      "RT_censored": {
+        "n": 30,
+        "mean": 15055.371611615808,
+        "median": 8601.27111874273,
+        "p95": 42922.48147450738
+      },
+      "RT_total": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "commit_waves": 10,
+      "waves": 90,
+      "commit_pct": 11.11111111111111,
+      "recovered": 0,
+      "failed_waves": 27,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.19411764705882353
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "naive_unbounded",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.04,
+      "episodes": 30,
+      "completed": 546,
+      "finite_WT": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "censored_WT_lower": {
+        "n": 30,
+        "mean": 265204.3782830742,
+        "median": 283114.9205680387,
+        "p95": 341343.7757922671
+      },
+      "hangs": 30,
+      "deadlocks": 30,
+      "RT_censored": {
+        "n": 30,
+        "mean": 15055.371611615808,
+        "median": 8601.27111874273,
+        "p95": 42922.48147450738
+      },
+      "RT_total": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "commit_waves": 10,
+      "waves": 90,
+      "commit_pct": 11.11111111111111,
+      "recovered": 0,
+      "failed_waves": 27,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.19411764705882353
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "naive_unbounded",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.1,
+      "episodes": 30,
+      "completed": 546,
+      "finite_WT": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "censored_WT_lower": {
+        "n": 30,
+        "mean": 265204.3782830742,
+        "median": 283114.9205680387,
+        "p95": 341343.7757922671
+      },
+      "hangs": 30,
+      "deadlocks": 30,
+      "RT_censored": {
+        "n": 30,
+        "mean": 15055.371611615808,
+        "median": 8601.27111874273,
+        "p95": 42922.48147450738
+      },
+      "RT_total": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "commit_waves": 10,
+      "waves": 90,
+      "commit_pct": 11.11111111111111,
+      "recovered": 0,
+      "failed_waves": 27,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.19411764705882353
+    },
+    {
+      "arm": "skew",
+      "topology": "hub",
+      "method": "naive_unbounded",
+      "drop": 0.15,
+      "burst_length": 0.0,
+      "skew": 0.2,
+      "episodes": 30,
+      "completed": 546,
+      "finite_WT": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "censored_WT_lower": {
+        "n": 30,
+        "mean": 265204.3782830742,
+        "median": 283114.9205680387,
+        "p95": 341343.7757922671
+      },
+      "hangs": 30,
+      "deadlocks": 30,
+      "RT_censored": {
+        "n": 30,
+        "mean": 15055.371611615808,
+        "median": 8601.27111874273,
+        "p95": 42922.48147450738
+      },
+      "RT_total": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "commit_waves": 10,
+      "waves": 90,
+      "commit_pct": 11.11111111111111,
+      "recovered": 0,
+      "failed_waves": 27,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "lease_bound_violations": 0,
+      "max_hold_over_lease_m": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "packet_loss": 0.19411764705882353
+    }
+  ],
+  "episodes": 1800,
+  "bounded": 1500,
+  "hold_checks": 102452,
+  "lease_bound_violations": 0,
+  "bounded_deadlocks": 0,
+  "bounded_hangs": 0,
+  "max_excess_m": 5.329070518200751e-15,
+  "max_skew_overshoot_m": 0.0,
+  "lower_violations": 0,
+  "covered_start_violations": 0
+}
