@@ -1,96 +1,53 @@
-# CoGuard 2.0: Cyber-Physical Runtime for Real-Time Multi-Zone Robot Fleet Repair
+# CoGuard 2.0
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+**Repairing robot fleet schedules while execution continues**
 
-Official code, frozen neural checkpoints, held-out experimental archive, formal witness scripts, and reproducible figure sources for:
+[Zixi Wang](https://orcid.org/0009-0005-0050-1598) and [Weimin Wu](https://orcid.org/0000-0002-1958-1920) · Zhejiang University
 
-> **CoGuard 2.0: A Fault-Tolerant, Hardware-Accelerated Cyber-Physical Runtime for Real-Time Multi-Zone Robot Fleet Repair**  
-> Zixi Wang and Weimin Wu*  
-> *State Key Laboratory of Industrial Control Technology, Institute of Cyber-Systems and Control, College of Control Science and Engineering, Zhejiang University, Hangzhou 310027, China*
+A team can start a long job in the time it takes a coordinator to change its priority. CoGuard asks which starts still need protection, then checks which changes remain useful after the executor has moved on. The coordinator proposes a schedule. The executor owns service history and commits the surviving edits.
 
----
+[Opening scenario](figures/fig1_scenario_jsa.pdf) · [Architecture](figures/fig2_architecture_jsa.pdf) · [Transaction protocol](figures/fig3_protocol_jsa.pdf) · [Reproduction guide](supplementary/REPRODUCIBILITY.md)
 
-## Overview
+## Read the evidence
 
-**CoGuard 2.0** is a three-plane cyber-physical runtime architecture for concurrent, online multi-robot task repair under physical execution, packet loss, clock skew, and real-time control deadlines:
+| Question | Result in the released workloads | Source |
+|---|---|---|
+| What survives a concurrent start? | With forced frontier coverage, changing the validator raises the mean per-episode commit rate from 17.1% to 99.4%. Selective admission then reduces mean restriction time from 147.0 to 79.7. | [Admission ablations](data/exp3_ablation_episodes.csv) · [Scheduling contrasts](figures/fig4_benchmark.pdf) |
+| What if a message never arrives? | Five bounded-lease policies record zero protocol deadlocks in 2,700 episodes, including 2,400 with positive loss. | [Wireless recovery](figures/fig5_wireless.pdf) |
+| How long can search run? | Across 55 gated searches on two Linux processes, the smallest margin at software receipt is 1.20 ms. | [Paired margins](figures/fig6_live_clock.pdf) |
+| What does zoning cost? | At 1,000 robots the median for a Zone-G proposal and one check is 52.22 ms on CPU and 30.05 ms on the GPU path. Hub tardiness is 8.6% above global ATC. | [Hardware profile](figures/fig7_hardware.pdf) · [Partition choices](figures/fig8_partition.pdf) |
+| Can a robot change course? | In the coupled simulation, Full reduces weighted tardiness by 283.8 on average across 80 matched cases relative to disabling redirection. | [Route changes](figures/fig9_rerouting.pdf) · [Representative traces](data/case_study/) |
 
-1. **Candidate-Induced Freeze Frontier & Linear-Time Suffix Reconciliation**: Computes the minimal imminent task-launch race set directly from candidate edits and outage-concurrent physical arrival lower bounds, paired with an `O(|V| + |E| + |A| + |S|)` native C++17 global suffix validator (`code/coguard_v2/native_core.cpp`).
-2. **Skew-Aware Non-Renewable Bounded Leases**: Eliminates indefinite wireless lock deadlocks under both i.i.d. and Gilbert–Elliott correlated burst loss with bounded clock skew (`0/2,700` bounded-lease deadlocks in Exp 4A–4B; `0/102,452` audited Exp 4B hold violations; `0/320` bounded-lease deadlocks in Exp 7).
-3. **Clock-Certified Anytime Search & Disjoint GPU Spatial Batching**: Combines a 69,833-parameter heterogeneous graph attention policy (`HGATRepairNetV2`) batched across disjoint zones with a fused C++17 5-neighbor search burst gated on `CLOCK_MONOTONIC`, achieving **30.05 ms P50** (`0.0%` deadline misses at 100 ms, `110.1x` GPU speedup over CPU `ATC-Rec`, `26.6 MiB` peak VRAM) at **1,000 robots / 4,000 tasks**, and **55/55** certified live multi-process search bursts with zero in-burst races.
-4. **Coupled VDA 5050 Narrow-Aisle Execution**: Enforces collision-free space–time navigation across `15.48M` heavy-AMR robot-steps with `62` wireless Base/Horizon mid-transit redirections (`Delta WT = -283.8`, Holm `p = 0.0155`).
+The strict ablation changes the entire validation rule, including the forecast check. Timing samples, live Linux processes and simulated motion are separate experiments. The [guide](supplementary/REPRODUCIBILITY.md) maps the figures and tables to the original experiment identifiers and explains the comparisons.
 
----
+The [adaptive replay](supplementary/audit_adaptive.py) detected five incomplete candidate covers in 5,700 evaluations. None was selected. [Completing the candidate sets](supplementary/checked_cover.py) changed zero decisions across the 1,240 adaptive-lease episodes.
 
-## Repository Structure
+## Verify the release
 
-```text
-coguard-cyber-physical-fleet-repair/
-├── code/
-│   ├── coguard/               # Core simulator, formal bounds, baselines, and tests
-│   └── coguard_v2/            # CoGuard 2.0 HGAT, C++17 native_core.cpp, leases, zoning, live IPC, and tests
-├── checkpoints/               # 5 SHA-256 frozen PyTorch checkpoints (warm, seeds 42/102/202, best)
-├── data/                      # Complete held-out archive (29,210 episodes, 5,210 profiling reps, 75,536 contrasts)
-│   ├── case_study/            # Exp 7 deterministic representative trajectories (seed 36005)
-│   ├── certificates/          # Theorem 6 100-robot xxl strict-savings witness certificate
-│   ├── statistical_tests.json.gz
-│   └── profile_cells.tar.gz   # Raw per-cell hardware and zoning profiling JSONL streams
-├── figures/                   # All 9 vector PDFs, editable PPTX sources (Figs. 1-3), Blender & Matplotlib scripts
-├── supplementary/
-│   ├── REPRODUCIBILITY.md     # Full artifact map, environment, and statistical protocol
-│   └── finite_witnesses.py    # Executable formal witnesses for Theorems 3, 5, and 6
-├── verify_artifact.py         # One-command integrity, checkpoint, metric, and witness verification
-├── SHA256SUMS                 # Cryptographic checksums for all tracked repository files
-└── LICENSE                    # MIT License
-```
+From the repository root, use Python with NumPy and assertions enabled.
 
----
-
-## Quick-Start Verification
-
-### 1. Verify Checksums, Frozen Weights, Headline Metrics & Formal Witnesses
-
-```bash
+```sh
 python3 verify_artifact.py
 ```
 
-This standalone script checks:
-- 100% SHA-256 integrity against `SHA256SUMS`,
-- Exact `69,833` float32 parameter count directly from `checkpoints/coguard_v2_best.pt`,
-- All headline results across Exp 1A–7 directly from `data/` (29,210 episodes, 5,210 profiling reps, 75,536 contrasts),
-- Executable formal witnesses in `supplementary/finite_witnesses.py`.
+This checks the [file hashes](SHA256SUMS), the selected model's parameter count, headline results and [finite examples](supplementary/finite_witnesses.py). The archive includes 29,210 held-out episodes, 5,210 profiling repetitions and 75,536 statistical contrasts. [Five v2 checkpoints](checkpoints/) and the [legacy control](hgat_repair_v1/) support replay. The [source tree](code/) contains the scheduler, motion simulator, native validator and tests.
 
-### 2. Compile the Native C++17 Kernel & Run Unit Tests
+For a CPU replay, the Linux hardware campaign or the editable PowerPoint and Blender sources, follow the [step-by-step guide](supplementary/REPRODUCIBILITY.md). Redraw the six data figures in a working copy with NumPy, pandas and Matplotlib.
 
-```bash
-bash code/coguard_v2/build.sh
-PYTHONPATH=code pytest code/coguard/tests code/coguard_v2/tests
+```sh
+python3 figures/build_results.py
 ```
-
-### 3. Regenerate Publication Figures
-
-```bash
-python3 figures/build_figs_4_6_mpl.py
-python3 figures/build_figs_7_9_mpl.py
-```
-
-See [supplementary/REPRODUCIBILITY.md](supplementary/REPRODUCIBILITY.md) for Blender 3D and PPTX figure regeneration details and the complete experiment-to-table index.
-
----
 
 ## Citation
 
-If you use CoGuard 2.0, its formal runtime mechanisms, or this benchmark archive in your research, please cite:
-
 ```bibtex
-@article{wang2026coguard2,
-  title   = {CoGuard 2.0: A Fault-Tolerant, Hardware-Accelerated Cyber-Physical Runtime for Real-Time Multi-Zone Robot Fleet Repair},
-  author  = {Wang, Zixi and Wu, Weimin},
-  journal = {Journal of Systems Architecture},
-  year    = {2026},
-  note    = {Submitted manuscript}
+@misc{wang2026coguard2,
+  title  = {{CoGuard 2.0}: Repairing robot fleet schedules while execution continues},
+  author = {Wang, Zixi and Wu, Weimin},
+  year   = {2026},
+  note   = {Research software and evaluation data},
+  url    = {https://github.com/perceptie/coguard-cyber-physical-fleet-repair}
 }
 ```
 
-## License
-
-Released under the [MIT License](LICENSE).
+[MIT license](LICENSE)

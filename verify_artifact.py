@@ -69,6 +69,25 @@ def verify_headline_metrics():
     sign = 1.0 if c_1a["lhs"] == "coguard2_s" else -1.0
     assert abs(sign * float(c_1a["paired_difference"]) - (-876.1679)) < 1e-3
 
+    # Check policy-level admission rates and restriction time on the same cases.
+    ablation = load_csv("exp3_ablation_episodes.csv")
+    def panel(method):
+        matching = [r for r in ablation if r["method"] == method]
+        by_case = {(r["size"], r["topology"], r["seed"]): r for r in matching}
+        assert len(by_case) == len(matching) == 200
+        return by_case
+    strict, guarded, selective = map(panel, ("no_reconcile", "always_guard", "coguard2_g"))
+    assert strict.keys() == guarded.keys() == selective.keys()
+    def avg(group, key):
+        return np.mean([float(r[key]) for r in group.values()])
+    for g in (strict, guarded, selective):
+        for row in g.values():
+            commits, aborts = int(row["commits"]), int(row["aborts"])
+            assert abs(float(row["commit_rate"])-commits/(commits+aborts)) < 1e-12
+    assert [round(100*avg(g, "commit_rate"), 1) for g in (strict, guarded, selective)] == [17.1, 99.4, 99.1]
+    assert [round(avg(g, "RT_total"), 1) for g in (guarded, selective)] == [147.0, 79.7]
+    assert round(avg(strict, "WT") - avg(guarded, "WT")) == 7995
+
     # Exp 4A-4B bounded lease deadlocks & Exp 4B hold audit
     e4a = load_csv("exp4_wireless_lease_episodes.csv")
     e4b = load_csv("exp4b_burst_skew_episodes.csv")
@@ -83,6 +102,14 @@ def verify_headline_metrics():
     # Exp 5D+ 1,000R GPU 0 Zone-G P50 & speedup over ATC-Rec
     z1k_gpu = [float(r["total_ms"]) for r in hw if r["size"] == "mega1000" and r["method"] == "coguard2_zone_g" and r["device"] == "cuda:0"]
     atc1k = [float(r["total_ms"]) for r in hw if r["size"] == "mega1000" and r["method"] == "atc_resident_rec" and r["device"] == "cpu"]
+    cpu = [float(r["total_ms"]) for r in hw if r["size"] == "mega1000" and r["method"] == "coguard2_zone_g" and r["device"] == "cpu"]
+    assert len(cpu) == len(z1k_gpu) == 30 and max(z1k_gpu) < 100
+    assert round(float(np.median(cpu)), 2) == 52.22
+    scaling = [r for r in load_csv("exp5_mega_scaling_episodes.csv")
+               if r["size"] == "mega1000" and r["topology"] == "hub"]
+    def hub_wt(method):
+        return np.mean([float(r["WT"]) for r in scaling if r["method"] == method])
+    assert round(100 * (hub_wt("coguard2_zone_g") / hub_wt("atc_resident_rec") - 1), 1) == 8.6
     p50_gpu = float(np.median(z1k_gpu))
     p50_atc = float(np.median(atc1k))
     assert abs(p50_gpu - 30.0483) < 1e-3
@@ -102,6 +129,7 @@ def verify_headline_metrics():
         tx_map = {(t["wave"], t["retry"]): t for t in txs if t.get("kind") == "INSTALL"}
         clk, org = float(r["clock"]), int(r["origin_ns"])
         for b in bursts:
+            assert b["certified"] and not b["races"]
             t = tx_map[(b["wave"], b["retry"])]
             end_ms = float(b["end"]) * clk
             recv_ms = (int(t["executor_receive_ns"]) - org) / 1e6
@@ -118,6 +146,16 @@ def verify_headline_metrics():
     bounded_7 = [r for r in e7 if r["method"] in ("atc_rec_lease", "lns_rec_lease", "coguard2_no_redirect", "coguard2_full")]
     assert len(bounded_7) == 320 and sum(is_true(r["deadlock"]) for r in bounded_7) == 0
 
+    full = [r for r in e7 if r["method"] == "coguard2_full"]
+    other = [r for r in e7 if r["method"] == "coguard2_no_redirect"]
+    assert len(full) == len(other) == 80 and sum(int(r["redirects"]) for r in full) == 62
+    def costs(rows):
+        return {(r["size"], r["topology"], r["seed"]): float(r["WT"]) for r in rows}
+    lhs, rhs = costs(full), costs(other)
+    assert sum(int(r["redirects"])>0 for r in full) == 32
+    assert sum(int(r["redirect_packets"]) for r in full) == 71
+    assert lhs.keys() == rhs.keys() and len(lhs) == 80
+    assert round(float(np.mean([lhs[k]-rhs[k] for k in lhs])), 1) == -283.8
     print("[OK] Headline experimental metrics verified (29,210 ep, 5,210 reps, 75,536 contrasts, Exp 1A-7)")
 
 
@@ -126,6 +164,8 @@ def verify_witnesses():
 
 
 if __name__ == "__main__":
+    if not __debug__:
+        sys.exit("Run without -O to enable validation checks.")
     verify_sha256()
     verify_checkpoint()
     verify_headline_metrics()

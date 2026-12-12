@@ -1,8 +1,4 @@
-"""Render Fig. 1(a) clean orthographic isometric 3D narrow-aisle AMR factory scene in Blender 5.2.2 LTS.
-
-Uses direct mesh vertex scaling (zero operator selection bleed) and transparent background
-so the 3D scene composites seamlessly over pure #FFFFFF inside native editable fig1_scenario_jsa.pptx.
-"""
+"""Orthographic two-station example for the opening figure. No experimental geometry."""
 import math
 from pathlib import Path
 import bpy
@@ -132,8 +128,8 @@ def build_scene():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
     scene.render.engine = "BLENDER_EEVEE"
-    scene.render.resolution_x = 1920
-    scene.render.resolution_y = 1320
+    scene.render.resolution_x = 1800
+    scene.render.resolution_y = 1400
     scene.render.resolution_percentage = 100
     scene.render.image_settings.file_format = "PNG"
     scene.render.image_settings.color_mode = "RGBA"
@@ -147,117 +143,62 @@ def build_scene():
     scene.world = world
     bg = world.node_tree.nodes.get("Background")
     bg.inputs["Color"].default_value = (1.0, 1.0, 1.0, 1.0)
-    bg.inputs["Strength"].default_value = 0.85
-
-    # Unified JSA palette materials (high-contrast matte architectural finish)
-    m_floor   = make_mat("Floor",     "#E7ECF1", roughness=0.88)
-    m_zone1   = make_mat("Zone1Tint", "#DCE6F0", roughness=0.90)
-    m_zone2   = make_mat("Zone2Tint", "#DCECE8", roughness=0.90)
-    m_grid    = make_mat("Grid",      "#C3CDD8", roughness=0.85)
-    m_wall    = make_mat("Wall",      "#AEBCCE", roughness=0.74)
-    m_wall_dk = make_mat("WallTrim",  "#68788A", roughness=0.68)
-    m_steel   = make_mat("SteelBlue", "#2B5B84", roughness=0.45)
-    m_steel_l = make_mat("SteelLt",   "#B7CEE2", roughness=0.76)
-    m_teal    = make_mat("Teal",      "#1F7A6E", roughness=0.45)
-    m_teal_l  = make_mat("TealLt",    "#B4DAD4", roughness=0.76)
-    m_ochre   = make_mat("Ochre",     "#B87A28", roughness=0.48)
-    m_ochre_l = make_mat("OchreLt",   "#EED4A8", roughness=0.78)
-    m_crimson = make_mat("Crimson",   "#B03A2E", roughness=0.48)
-    m_purple  = make_mat("Purple",    "#6B5B8A", roughness=0.50)
-    m_ink     = make_mat("Ink",       "#1F2933", roughness=0.60)
-    m_slate   = make_mat("Slate",     "#5C6773", roughness=0.66)
-    m_white   = make_mat("WhiteBody", "#FFFFFF", roughness=0.48)
-
-    # Base architectural slab (10.2 x 7.4 world units)
-    add_box("FloorSlab", (0.0, 0.0, -0.10), (10.3, 7.5, 0.20), m_floor, bevel=0.03)
-    add_box("Zone1Floor", (2.52, 0.0, 0.004), (4.75, 7.0, 0.008), m_zone1)
-    add_box("Zone2Floor", (-2.52, 0.0, 0.004), (4.75, 7.0, 0.008), m_zone2)
-    for gx in range(-4, 5):
-        add_box(f"GridX_{gx}", (gx * 1.15, 0.0, 0.007), (0.018, 7.0, 0.006), m_grid)
-    for gy in range(-3, 4):
-        add_box(f"GridY_{gy}", (0.0, gy * 1.15, 0.007), (9.8, 0.018, 0.006), m_grid)
-
-    # Cutaway perimeter walls (taller back-left walls, low crisp curb on front-right!)
-    add_box("WallBack",  (0.0,   3.66, 0.34), (10.24, 0.18, 0.68), m_wall, bevel=0.02)
-    add_box("WallLeft",  (-5.04, 0.0,  0.34), (0.18,  7.46, 0.68), m_wall, bevel=0.02)
-    add_box("WallRight", (5.04,  0.0,  0.11), (0.14,  7.46, 0.22), m_wall, bevel=0.02)
-    add_box("WallFront", (0.0,  -3.66, 0.11), (10.24, 0.14, 0.22), m_wall, bevel=0.02)
-
-    # Central narrow-aisle divider creating 1-cell upper doorway & 2-cell lower doorway
-    add_box("DivWallTop", (0.0,  2.88, 0.34), (0.26, 1.42, 0.68), m_wall, bevel=0.02)
-    add_box("DivWallMid", (0.0,  0.15, 0.34), (0.26, 1.92, 0.68), m_wall, bevel=0.02)
-    add_box("DivWallBot", (0.0, -2.98, 0.34), (0.26, 1.24, 0.68), m_wall, bevel=0.02)
-
-    # Ochre Gold narrow doorway frames & threshold pads
-    add_box("Door1_Pad", (0.0,  1.62, 0.016), (0.88, 0.96, 0.024), m_ochre_l)
-    add_box("Door1_P1",  (0.0,  2.12, 0.38),  (0.32, 0.11, 0.76),  m_ochre, bevel=0.015)
-    add_box("Door1_P2",  (0.0,  1.12, 0.38),  (0.32, 0.11, 0.76),  m_ochre, bevel=0.015)
-
-    add_box("Door2_Pad", (0.0, -1.60, 0.016), (0.88, 1.50, 0.024), m_ochre_l)
-    add_box("Door2_P1",  (0.0, -0.84, 0.38),  (0.32, 0.11, 0.76),  m_ochre, bevel=0.015)
-    add_box("Door2_P2",  (0.0, -2.36, 0.38),  (0.32, 0.11, 0.76),  m_ochre, bevel=0.015)
-
-    # Four workcells: u1 Hub (upper-right), u2 (upper-left), u3 (lower-left), u4 (lower-right)
-    add_workcell("u1_Hub", 3.35,  1.80, 2.10, 1.55, m_steel_l, m_wall_dk, m_steel, is_hub=True)
-    # Ochre admission guard gate bar in front of u1 Hub
-    add_box("u1_GuardBar",   (2.20, 1.62, 0.25), (0.08, 1.28, 0.085), m_ochre, bevel=0.01)
-    add_cyl("u1_GuardPost1", (2.20, 2.26, 0.19), 0.075, 0.38, m_ochre)
-    add_cyl("u1_GuardPost2", (2.20, 0.98, 0.19), 0.075, 0.38, m_ochre)
-
-    add_workcell("u2", -3.30,  1.85, 1.75, 1.35, m_teal_l,  m_wall_dk, m_slate, is_hub=False)
-    add_workcell("u3", -3.30, -1.80, 1.75, 1.35, m_teal_l,  m_wall_dk, m_slate, is_hub=False)
-    add_workcell("u4",  3.35, -1.80, 1.75, 1.35, m_steel_l, m_wall_dk, m_slate, is_hub=False)
-    # Crimson outage beacon at u4
-    add_cyl("OutageBase",   (4.25, -0.85, 0.18), 0.20, 0.36, m_crimson)
-    add_cyl("OutageBeacon", (4.25, -0.85, 0.44), 0.13, 0.18, m_crimson)
-
-    # --- PATHS ---
-    # 1. Locked Base (Steel Blue solid): from u3 through 2-cell doorway to release boundary (0.95, -1.60)
-    add_ribbon("LockedBase", [(-2.35, -1.60), (0.95, -1.60)], 0.21, 0.036, m_steel, dashed=False)
-    add_cyl("ReleaseOuter", (0.95, -1.60, 0.052), 0.25, 0.06, m_steel)
-    add_cyl("ReleaseInner", (0.95, -1.60, 0.068), 0.13, 0.05, m_white)
-
-    # 2. Old Horizon (Crimson dashed): cancelled continuation straight to u4
-    add_ribbon("OldHorizon", [(1.25, -1.60), (2.45, -1.60)], 0.15, 0.034, m_crimson, dashed=True, dash_len=0.25, gap_len=0.18)
-
-    # 3. Redirected Horizon (Teal bold dashed): from release node north up Zone 1 aisle into u1 Hub (y=1.22, clean lane!)
-    add_ribbon("RedirHorizon", [(0.95, -1.30), (0.95, 1.22), (2.02, 1.22)], 0.20, 0.040, m_teal, dashed=True, dash_len=0.34, gap_len=0.16)
-    add_arrowhead("RedirArrow", 2.02, 1.22, 0.0, 0.18, 0.065, m_teal)
-
-    # 4. Incumbent launch path (Purple dashed): from u2 through 1-cell doorway at y=1.68 into u1 Hub!
-    add_ribbon("IncumbentPath", [(-2.25, 1.68), (2.02, 1.68)], 0.15, 0.034, m_purple, dashed=True, dash_len=0.28, gap_len=0.18)
-    add_arrowhead("IncArrow", 2.02, 1.68, 0.0, 0.15, 0.06, m_purple)
-
-    # --- 5 CLEAN, LOCKED AMRs ---
-    add_amr("AMR_Base",   -0.95, -1.60,   0.0, m_white, m_steel,   m_ink)   # Mid-transit on Locked Base
-    add_amr("AMR_Hub",     3.30,  1.25,  90.0, m_white, m_steel,   m_ink)   # Incumbent active at u1 Hub
-    add_amr("AMR_Yield",  -0.95,  2.55, -25.0, m_white, m_ochre,   m_ink)   # Yielding in pocket before 1-cell door
-    add_amr("AMR_Cand",   -2.25,  1.68,   0.0, m_white, m_teal,    m_ink)   # Candidate coalition robot from u2
-    add_amr("AMR_Outage",  2.95, -2.25, 180.0, m_white, m_crimson, m_ink)   # Outage-delayed AMR cleanly in front of u4
-
+    bg.inputs["Strength"].default_value = 0.52
+    # Two workcells on independently gated lanes. This is a schematic.
+    ink = make_mat("Frame", "#223954")
+    plate = make_mat("Base", "#DDE5EC")
+    white = make_mat("Enamel", "#F8FAFE")
+    gray = make_mat("Steel", "#8599B0")
+    blue = make_mat("Incumbent", "#285E9E")
+    rust = make_mat("Long", "#BF512B")
+    green = make_mat("Urgent", "#008276")
+    add_box("Plinth",(0,0,-.16),(7.15,5.15,.25),gray,bevel=.06)
+    add_box("Floor",(0,0,-.04),(7.12,5.12,.08),plate,bevel=.025)
+    for j in range(-3,4):
+        add_box("Grid",(j,0,.003),(.016,5,.006),white)
+    for j in range(-2,3):
+        add_box("Grid",(0,j,.003),(7,.016,.006),white)
+    for y,col in [(1.37,blue),(-1.12,rust)]:
+        add_workcell("Cell",2.46,y,1.75,1.62,white,ink,col,True)
+        add_box("Cargo",(2.46,y+.16,.51),(.47,.35,.29),col,bevel=.02)
+        for off in [-.47,.47]:
+            add_box("Lane",(-.96,y+off,.017),(4.55,.05,.018),white)
+    for x in [-2.80,-1.71,-.62]:
+        add_box("Divider",(x,.13,.22),(.96,.31,.44),gray,bevel=.026)
+        add_box("Trim",(x,.13,.45),(.96,.33,.05),white)
+    for x in [-2.7,-1.54,-.38]:
+        add_amr("Background",x,1.37,0,white,blue,ink)
+    add_ribbon("Background",[(.02,1.37),(1.17,1.37)],.112,.035,blue)
+    add_arrowhead("Background",1.23,1.37,0,.24,.055,blue)
+    add_amr("Incumbent",.04,-1.12,0,white,rust,ink)
+    add_ribbon("Long",[(.44,-1.12),(1.18,-1.12)],.12,.035,rust)
+    add_arrowhead("Long",1.22,-1.12,0,.24,.055,rust)
+    add_amr("Expedited",-2.6,-1.97,0,white,green,ink)
+    add_ribbon("Urgent",[(-2.2,-1.97),(1.8,-1.97)],.108,.035,green,True)
+    add_arrowhead("Urgent",1.89,-1.97,0,.24,.055,green)
     # Orthographic isometric studio camera framing the ENTIRE slab cleanly inside margins!
     cam_data = bpy.data.cameras.new("IsoCam")
     cam_data.type = "ORTHO"
-    cam_data.ortho_scale = 12.6
+    cam_data.ortho_scale = 8.95
     cam_obj = bpy.data.objects.new("IsoCam", cam_data)
     scene.collection.objects.link(cam_obj)
     scene.camera = cam_obj
 
-    cam_pos = Vector((8.2, -9.8, 10.6))
+    cam_pos = Vector((3.2, -11, 13.5))
     target = Vector((0.0, 0.05, 0.12))
     cam_obj.location = cam_pos
     cam_obj.rotation_euler = (target - cam_pos).to_track_quat("-Z", "Y").to_euler()
 
     # Soft studio directional lights
     key_data = bpy.data.lights.new("KeySun", type="SUN")
-    key_data.energy = 2.6
+    key_data.energy = 1.65
     key_data.angle = math.radians(20.0)
     key_obj = bpy.data.objects.new("KeySun", key_data)
     scene.collection.objects.link(key_obj)
     key_obj.rotation_euler = (math.radians(46), math.radians(16), math.radians(34))
 
     fill_data = bpy.data.lights.new("FillSun", type="SUN")
-    fill_data.energy = 0.95
+    fill_data.energy = 0.52
     fill_data.angle = math.radians(45.0)
     fill_obj = bpy.data.objects.new("FillSun", fill_data)
     scene.collection.objects.link(fill_obj)

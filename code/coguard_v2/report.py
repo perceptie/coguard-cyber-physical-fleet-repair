@@ -119,7 +119,7 @@ def summarize(out):
             after=json.loads((out/"dev"/path.name).read_text())
             for k in fields:
                 disagreements[k]+=before.get(k)!=after.get(k)
-        baseline=json.loads((previous/"v2_w1_summary.json").read_text())
+        baseline=json.loads((previous/"training_summary.json").read_text())
         regression=dict(episodes=len(older),disagreements=dict(disagreements),
                         original_burst_ms=baseline["profiles_ms"]["burst/medium/cpu"])
         if any(disagreements.values()):
@@ -182,5 +182,5 @@ if __name__=="__main__":
     ap.add_argument("--output",type=Path,required=True)
     out=ap.parse_args().output.resolve()
     s=summarize(out)
-    atomic_json(out/"v2_w1_summary.json",s)
-    (out/"v2_w1_report.md").write_text(markdown(s))
+    atomic_json(out/"training_summary.json",s)
+    (out/"training_report.md").write_text(markdown(s))

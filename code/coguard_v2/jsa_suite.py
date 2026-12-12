@@ -33,8 +33,10 @@ WEIGHTS = {
 }
 HISTORY = "c3520a8a79230e5cb151ba71fd63d79948a438f5e52d0dde8ddfe057e10b912a"
 SUMMARY = "1af4d1957307c96febb9a15a9e36e96d9f1c5d97376a43f53a9416759db3d868"
+CURVES = "be570b0519bceb83322baa00570e56457cf98ffcbad6012e176407f7e89d44dc"
 BASELINE = "a67786360ef7f85f2125961e560b8f5343a7a3296e61ea35517acf45e9980eae"
 HERE = Path(__file__).resolve().parent
+PUBLIC_DATA = HERE.parents[1] / "data"
 
 
 def heldout(seed):
@@ -62,15 +64,15 @@ def environment():
     verified(train.parent / "hgat_repair_v1/hgat_repair_best.pt", BASELINE)
 
 
-def preflight():
-    train = checkpoint_dir()
-    state = torch.load(train / "coguard_v2_best.pt", map_location="cpu", weights_only=True)
-    assert (state["seed"], state["epoch"]) == (102, 22)
-    hist = HERE / "train_metadata/history.json"
-    summary = HERE / "v2_w1_summary.json"
-    verified(hist, HISTORY)
-    verified(summary, SUMMARY)
-    history = json.loads(hist.read_text())
+def training_bundle():
+    """Validate the public export before rebuilding its derived rows at report time."""
+    path = PUBLIC_DATA / "exp2_rl_curves.json"
+    verified(path, CURVES)
+    bundle = json.loads(path.read_text(encoding="utf-8"))
+    # The two archived hashes identify the original inputs before anonymization.
+    assert bundle["history_sha256"] == HISTORY
+    assert bundle["training_summary_sha256"] == SUMMARY
+    history = bundle["history"]
     assert set(history["runs"]) == {"42", "102", "202"}
     for tag, rows in history["runs"].items():
         assert [r["epoch"] for r in rows] == list(range(23))
@@ -78,9 +80,16 @@ def preflight():
             assert r["seed"] == int(tag)
             assert all(10000 <= s <= 11999 for s in r["cases"])
             assert all(10000 <= v["case"] <= 11999 for v in r["panel"])
-    dump(OUT / "exp2_rl_curves.json", dict(history=history, history_sha256=HISTORY,
-         v2_w1_summary=json.loads(summary.read_text()), v2_w1_summary_sha256=SUMMARY))
+    return {k: bundle[k] for k in ("history", "history_sha256", "training_summary", "training_summary_sha256")}
+
+
+def preflight():
+    train = checkpoint_dir()
+    state = torch.load(train / "coguard_v2_best.pt", map_location="cpu", weights_only=True)
+    assert (state["seed"], state["epoch"]) == (102, 22)
+    bundle = training_bundle()
     assert torch.cuda.device_count() == 1 and "2080 Ti" in torch.cuda.get_device_name(0)
+    dump(OUT / "exp2_rl_curves.json", bundle)
     cases = list(core_cases())
     dump(OUT / "run_provenance.json", dict(host=platform.node(), python=platform.python_version(),
          torch=torch.__version__, numpy=np.__version__, scipy=scipy.__version__, networkx=networkx.__version__,
@@ -162,6 +171,8 @@ def main():
     args.add_argument("stage", choices=("preflight","core","extension","profile","live","report"))
     args.add_argument("--workers", type=int, default=40)
     opts = args.parse_args()
+    if OUT.resolve().is_relative_to(PUBLIC_DATA.resolve()):
+        args.error("Use a separate COGUARD_OUTPUT directory outside the frozen data tree.")
     environment()
     with (OUT / "run.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
