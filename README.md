@@ -1,51 +1,46 @@
-# CoGuard 2.0
-
-**Repairing robot fleet schedules while execution continues**
+# CoGuard 2.0: Selective protection and reconciliation for robot fleet schedule repair
 
 [Zixi Wang](https://orcid.org/0009-0005-0050-1598) and [Weimin Wu](https://orcid.org/0000-0002-1958-1920) · Zhejiang University
 
-A team can start a long job in the time it takes a coordinator to change its priority. CoGuard asks which starts still need protection, then checks which changes remain useful after the executor has moved on. The coordinator proposes a schedule. The executor owns service history and commits the surviving edits.
+This repository contains the code, checkpoints, measurements and figure sources for reproducing the experiments in our unpublished manuscript.
 
-[Opening scenario](figures/fig1_scenario_jsa.pdf) · [Architecture](figures/fig2_architecture_jsa.pdf) · [Transaction protocol](figures/fig3_protocol_jsa.pdf) · [Reproduction guide](supplementary/REPRODUCIBILITY.md)
+In the [Hub simulation](figures/fig01_repair.pdf), the coordinator proposed 53 schedule edits. Two affected jobs started before the proposal arrived and a third started before validation. The executor restored their original priorities and kept the other 50 edits. One reassigned two moving robots. Their [route updates](figures/fig11_routes.pdf) took effect later.
 
-## Read the evidence
+[Runtime architecture](figures/fig02_runtime.pdf) · [Which starts to protect](figures/fig03_frontier.pdf) · [Search and lease deadlines](figures/fig04_clocks.pdf) · [Reproduction guide](supplementary/REPRODUCIBILITY.md)
 
-| Question | Result in the released workloads | Source |
-|---|---|---|
-| What survives a concurrent start? | With forced frontier coverage, changing the validator raises the mean per-episode commit rate from 17.1% to 99.4%. Selective admission then reduces mean restriction time from 147.0 to 79.7. | [Admission ablations](data/exp3_ablation_episodes.csv) · [Scheduling contrasts](figures/fig4_benchmark.pdf) |
-| What if a message never arrives? | Five bounded-lease policies record zero protocol deadlocks in 2,700 episodes, including 2,400 with positive loss. | [Wireless recovery](figures/fig5_wireless.pdf) |
-| How long can search run? | Across 55 gated searches on two Linux processes, the smallest margin at software receipt is 1.20 ms. | [Paired margins](figures/fig6_live_clock.pdf) |
-| What does zoning cost? | At 1,000 robots the median for a Zone-G proposal and one check is 52.22 ms on CPU and 30.05 ms on the GPU path. Hub tardiness is 8.6% above global ATC. | [Hardware profile](figures/fig7_hardware.pdf) · [Partition choices](figures/fig8_partition.pdf) |
-| Can a robot change course? | In the coupled simulation, Full reduces weighted tardiness by 283.8 on average across 80 matched cases relative to disabling redirection. | [Route changes](figures/fig9_rerouting.pdf) · [Representative traces](data/case_study/) |
+## Check the release
 
-The strict ablation changes the entire validation rule, including the forecast check. Timing samples, live Linux processes and simulated motion are separate experiments. The [guide](supplementary/REPRODUCIBILITY.md) maps the figures and tables to the original experiment identifiers and explains the comparisons.
-
-The [adaptive replay](supplementary/audit_adaptive.py) detected five incomplete candidate covers in 5,700 evaluations. None was selected. [Completing the candidate sets](supplementary/checked_cover.py) changed zero decisions across the 1,240 adaptive-lease episodes.
-
-## Verify the release
-
-From the repository root, use Python with NumPy and assertions enabled.
+From the repository root, use Python 3.12 with NumPy and assertions enabled. Run these checks before rebuilding any figures.
 
 ```sh
-python3 verify_artifact.py
+python3 -B verify_artifact.py
+python3 -B supplementary/check_contrasts.py
 ```
 
-This checks the [file hashes](SHA256SUMS), the selected model's parameter count, headline results and [finite examples](supplementary/finite_witnesses.py). The archive includes 29,210 held-out episodes, 5,210 profiling repetitions and 75,536 statistical contrasts. [Five v2 checkpoints](checkpoints/) and the [legacy control](hgat_repair_v1/) support replay. The [source tree](code/) contains the scheduler, motion simulator, native validator and tests.
+The first command checks the [file hashes](SHA256SUMS), checkpoint size, selected results, timing records, [attempt counts](supplementary/start_audit.csv) and finite examples. The second reconstructs all 75,536 statistical comparisons from the archived tables. Neither requires a GPU. The [guide](supplementary/REPRODUCIBILITY.md) maps all 11 figures and 9 tables to their sources and gives commands for five CPU examples, replay audits, training and a fresh Linux run.
 
-For a CPU replay, the Linux hardware campaign or the editable PowerPoint and Blender sources, follow the [step-by-step guide](supplementary/REPRODUCIBILITY.md). Redraw the six data figures in a working copy with NumPy, pandas and Matplotlib.
+## What the experiments show
 
-```sh
-python3 figures/build_results.py
-```
+| Question | Findings in these workloads |
+|---|---|
+| [How often did partial repairs succeed?](figures/fig05_admission.pdf) | With forced protection, reconciliation admitted 600 of 607 attempts. Of those 600 commits, 409 retained only part of the proposal. A strict check with the same predicted cost test would have admitted 191. |
+| [What did selective protection save?](data/exp3_ablation_episodes.csv) | Across 200 workloads, the greedy policy (G) reduced mean hold cost from 147.0 to 79.7 resource-time units relative to forced protection. Its mean episode commit rate was 99.1%. |
+| [Which schedule performed better?](figures/fig06_schedule.pdf) | Across 600 matched workloads, G lowered mean weighted tardiness by 826.1 relative to Direct-Atomic. Direct-Atomic finished a larger fraction of urgent jobs on time, 56.5% versus 48.2% for G. |
+| [What happened under packet loss?](figures/fig07_wireless.pdf) | Five bounded-lease policies recorded zero protocol deadlocks in 2,700 episodes. The [adaptive replay](supplementary/audit_adaptive.py) found five incomplete candidate covers in 5,700 evaluations. The policy selected none of them. |
+| [How much search time remained?](figures/fig08_margins.pdf) | Anytime ran 55 optional searches in 50 of 240 two-process Linux episodes. The smallest margin at software receipt was +1.20 ms. |
+| [What did zoning cost?](figures/fig10_partition.pdf) | At 1,000 robots, [one Zone-G proposal and check](figures/fig09_compute.pdf) took a median 52.22 ms on CPU and 30.05 ms with GPU inference. On Hub, Zone-G had 8.6% higher mean weighted tardiness than global ATC. |
+| [Did route changes help?](figures/fig11_routes.pdf) | Enabling redirection reduced mean weighted tardiness by 283.8 across all 80 matched narrow-aisle simulations. In the opening Hub case it raised tardiness by 6.4. |
 
-## Citation
+The [archive](data/) contains 29,210 held-out episodes and 5,210 isolated timing repetitions. Only the two-process study advances execution on a live operating-system clock. The narrow-aisle simulations use a logical clock.
+
+## Cite the replication materials
 
 ```bibtex
 @misc{wang2026coguard2,
-  title  = {{CoGuard 2.0}: Repairing robot fleet schedules while execution continues},
+  title  = {{CoGuard 2.0: Selective protection and reconciliation for robot fleet schedule repair}},
   author = {Wang, Zixi and Wu, Weimin},
   year   = {2026},
-  note   = {Research software and evaluation data},
+  note   = {Research software and evaluation data for an unpublished manuscript},
   url    = {https://github.com/perceptie/coguard-cyber-physical-fleet-repair}
 }
 ```
