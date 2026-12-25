@@ -1,0 +1,1339 @@
+{
+  "logical_safety": {
+    "occupancy_overlaps": 0,
+    "precedence_violations": 0,
+    "guard_bypasses": 0,
+    "invalid_commits": 0
+  },
+  "wireless_bounded": {
+    "episodes": 1200,
+    "completed": 72000,
+    "finite_WT": {
+      "n": 1200,
+      "mean": 2314.2003591097773,
+      "median": 1628.00798140498,
+      "p95": 7198.309103043263
+    },
+    "censored_WT_lower": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null
+    },
+    "hangs": 0,
+    "deadlocks": 0,
+    "RT_censored": {
+      "n": 1200,
+      "mean": 446.41310476918295,
+      "median": 263.8272127655731,
+      "p95": 1226.5823626044066
+    },
+    "RT_total": {
+      "n": 1200,
+      "mean": 446.41310476918295,
+      "median": 263.8272127655731,
+      "p95": 1226.5823626044066
+    },
+    "commit_waves": 3560,
+    "waves": 3600,
+    "commit_pct": 98.88888888888889,
+    "recovered": 920,
+    "failed_waves": 960,
+    "recovery_pct": 95.83333333333333,
+    "safety": {
+      "occupancy_overlaps": 0,
+      "precedence_violations": 0,
+      "guard_bypasses": 0,
+      "invalid_commits": 0
+    },
+    "lease_bound_audit": {
+      "covered_intervals": 1,
+      "start_checks": 15319,
+      "lower_violations": 0,
+      "covered_start_violations": 0
+    }
+  },
+  "wireless_by_method": {
+    "coguard2_lease_adapt": {
+      "episodes": 240,
+      "completed": 14400,
+      "finite_WT": {
+        "n": 240,
+        "mean": 2086.309144883621,
+        "median": 1670.2536696639295,
+        "p95": 5699.245496891922
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 240,
+        "mean": 402.19382294085165,
+        "median": 258.25103969820213,
+        "p95": 1041.176212642708
+      },
+      "RT_total": {
+        "n": 240,
+        "mean": 402.19382294085165,
+        "median": 258.25103969820213,
+        "p95": 1041.176212642708
+      },
+      "commit_waves": 713,
+      "waves": 720,
+      "commit_pct": 99.02777777777777,
+      "recovered": 178,
+      "failed_waves": 185,
+      "recovery_pct": 96.21621621621621,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 2981,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "coguard2_lease_opt": {
+      "episodes": 240,
+      "completed": 14400,
+      "finite_WT": {
+        "n": 240,
+        "mean": 1781.3951179981625,
+        "median": 1258.0851300781837,
+        "p95": 5137.702700122225
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 240,
+        "mean": 395.4299054844338,
+        "median": 243.86617620595325,
+        "p95": 1069.0231740917116
+      },
+      "RT_total": {
+        "n": 240,
+        "mean": 395.4299054844338,
+        "median": 243.86617620595325,
+        "p95": 1069.0231740917116
+      },
+      "commit_waves": 718,
+      "waves": 720,
+      "commit_pct": 99.72222222222223,
+      "recovered": 147,
+      "failed_waves": 149,
+      "recovery_pct": 98.65771812080537,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 2881,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "fixed_lease_1.5m": {
+      "episodes": 240,
+      "completed": 14400,
+      "finite_WT": {
+        "n": 240,
+        "mean": 2059.59903111113,
+        "median": 1612.279348525041,
+        "p95": 5682.328880729395
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 240,
+        "mean": 383.26618613376496,
+        "median": 317.51056648319366,
+        "p95": 884.9081644993264
+      },
+      "RT_total": {
+        "n": 240,
+        "mean": 383.26618613376496,
+        "median": 317.51056648319366,
+        "p95": 884.9081644993264
+      },
+      "commit_waves": 706,
+      "waves": 720,
+      "commit_pct": 98.05555555555556,
+      "recovered": 229,
+      "failed_waves": 243,
+      "recovery_pct": 94.23868312757202,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 1,
+        "start_checks": 3266,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "fixed_lease_2.5m": {
+      "episodes": 240,
+      "completed": 14400,
+      "finite_WT": {
+        "n": 240,
+        "mean": 2305.060521995918,
+        "median": 1670.2536696639295,
+        "p95": 7230.5259115227345
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 240,
+        "mean": 444.39965898229417,
+        "median": 258.25103969820213,
+        "p95": 1276.4460743328702
+      },
+      "RT_total": {
+        "n": 240,
+        "mean": 444.39965898229417,
+        "median": 258.25103969820213,
+        "p95": 1276.4460743328702
+      },
+      "commit_waves": 714,
+      "waves": 720,
+      "commit_pct": 99.16666666666667,
+      "recovered": 180,
+      "failed_waves": 186,
+      "recovery_pct": 96.7741935483871,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 2996,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "fixed_lease_4.0m": {
+      "episodes": 240,
+      "completed": 14400,
+      "finite_WT": {
+        "n": 240,
+        "mean": 3338.6379795600574,
+        "median": 1743.7903725149395,
+        "p95": 12989.607153889952
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 240,
+        "mean": 606.7759503045705,
+        "median": 261.09489755505535,
+        "p95": 1986.7462003753747
+      },
+      "RT_total": {
+        "n": 240,
+        "mean": 606.7759503045705,
+        "median": 261.09489755505535,
+        "p95": 1986.7462003753747
+      },
+      "commit_waves": 709,
+      "waves": 720,
+      "commit_pct": 98.47222222222223,
+      "recovered": 186,
+      "failed_waves": 197,
+      "recovery_pct": 94.41624365482234,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 3195,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "naive_unbounded": {
+      "episodes": 240,
+      "completed": 7684,
+      "finite_WT": {
+        "n": 97,
+        "mean": 1462.1199995723175,
+        "median": 1221.4354030783627,
+        "p95": 3317.0617749167673
+      },
+      "censored_WT_lower": {
+        "n": 143,
+        "mean": 194954.87755546605,
+        "median": 143386.81714992214,
+        "p95": 336942.46790905105
+      },
+      "hangs": 143,
+      "deadlocks": 143,
+      "RT_censored": {
+        "n": 240,
+        "mean": 7264.767008894177,
+        "median": 3298.709249419708,
+        "p95": 42921.61019388531
+      },
+      "RT_total": {
+        "n": 97,
+        "mean": 236.3983706575564,
+        "median": 243.24710337545613,
+        "p95": 320.5656085199013
+      },
+      "commit_waves": 326,
+      "waves": 720,
+      "commit_pct": 45.27777777777778,
+      "recovered": 2,
+      "failed_waves": 137,
+      "recovery_pct": 1.4598540145985401,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    }
+  },
+  "naive_by_loss": {
+    "0.0": {
+      "episodes": 60,
+      "completed": 3600,
+      "finite_WT": {
+        "n": 60,
+        "mean": 1518.550256765978,
+        "median": 1229.5979631596306,
+        "p95": 3701.724123042594
+      },
+      "censored_WT_lower": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "hangs": 0,
+      "deadlocks": 0,
+      "RT_censored": {
+        "n": 60,
+        "mean": 240.41701398248864,
+        "median": 245.2436255062314,
+        "p95": 319.7420590467038
+      },
+      "RT_total": {
+        "n": 60,
+        "mean": 240.41701398248864,
+        "median": 245.2436255062314,
+        "p95": 319.7420590467038
+      },
+      "commit_waves": 180,
+      "waves": 180,
+      "commit_pct": 100.0,
+      "recovered": 1,
+      "failed_waves": 1,
+      "recovery_pct": 100.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "0.05": {
+      "episodes": 60,
+      "completed": 2405,
+      "finite_WT": {
+        "n": 34,
+        "mean": 1302.2907810139327,
+        "median": 1205.4481084640342,
+        "p95": 2645.1159621854194
+      },
+      "censored_WT_lower": {
+        "n": 26,
+        "mean": 182586.04521062024,
+        "median": 135547.5927518484,
+        "p95": 305339.0089833398
+      },
+      "hangs": 26,
+      "deadlocks": 26,
+      "RT_censored": {
+        "n": 60,
+        "mean": 5557.968183906537,
+        "median": 295.47809675839665,
+        "p95": 36031.37254992252
+      },
+      "RT_total": {
+        "n": 34,
+        "mean": 231.52292388409288,
+        "median": 238.68939177622806,
+        "p95": 314.00101182997884
+      },
+      "commit_waves": 114,
+      "waves": 180,
+      "commit_pct": 63.333333333333336,
+      "recovered": 1,
+      "failed_waves": 23,
+      "recovery_pct": 4.3478260869565215,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "0.15": {
+      "episodes": 60,
+      "completed": 947,
+      "finite_WT": {
+        "n": 3,
+        "mean": 2144.9126660274706,
+        "median": 2619.06060658931,
+        "p95": 2625.500980537988
+      },
+      "censored_WT_lower": {
+        "n": 57,
+        "mean": 190965.81919123066,
+        "median": 143386.81714992214,
+        "p95": 336336.47501775477
+      },
+      "hangs": 57,
+      "deadlocks": 57,
+      "RT_censored": {
+        "n": 60,
+        "mean": 11018.605682760675,
+        "median": 7524.810838936017,
+        "p95": 42925.53481703546
+      },
+      "RT_total": {
+        "n": 3,
+        "mean": 211.28056759149763,
+        "median": 227.42389428312055,
+        "p95": 264.88203709907845
+      },
+      "commit_waves": 24,
+      "waves": 180,
+      "commit_pct": 13.333333333333334,
+      "recovered": 0,
+      "failed_waves": 55,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    },
+    "0.25": {
+      "episodes": 60,
+      "completed": 732,
+      "finite_WT": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "censored_WT_lower": {
+        "n": 60,
+        "mean": 204104.31035092284,
+        "median": 143431.9998834065,
+        "p95": 337080.94135388697
+      },
+      "hangs": 60,
+      "deadlocks": 60,
+      "RT_censored": {
+        "n": 60,
+        "mean": 12242.077154927012,
+        "median": 8600.559350030722,
+        "p95": 42926.59118339958
+      },
+      "RT_total": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "p95": null
+      },
+      "commit_waves": 8,
+      "waves": 180,
+      "commit_pct": 4.444444444444445,
+      "recovered": 0,
+      "failed_waves": 58,
+      "recovery_pct": 0.0,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "covered_intervals": 0,
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      }
+    }
+  },
+  "mega1000": {
+    "atc_resident_rec": {
+      "episodes": 20,
+      "completed_tasks": 80000,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "budget_timeouts": 0
+    },
+    "coguard2_zone_g": {
+      "episodes": 20,
+      "completed_tasks": 80000,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "budget_timeouts": 0,
+      "pending": 142953,
+      "included": 142953,
+      "urgent": 15024,
+      "urgent_included": 15024
+    },
+    "coguard2_zone_s": {
+      "episodes": 20,
+      "completed_tasks": 80000,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "budget_timeouts": 0,
+      "pending": 142961,
+      "included": 142961,
+      "urgent": 15081,
+      "urgent_included": 15081
+    },
+    "greedy_rec": {
+      "episodes": 20,
+      "completed_tasks": 80000,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "budget_timeouts": 0
+    },
+    "no_update": {
+      "episodes": 20,
+      "completed_tasks": 80000,
+      "safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "budget_timeouts": 0
+    }
+  },
+  "zone_coverage": {
+    "xxl/coguard2_zone_g": {
+      "decisions": 120,
+      "incomplete_decisions": 0,
+      "pending": 28780,
+      "included": 28780,
+      "urgent": 2977,
+      "urgent_included": 2977,
+      "cross_zone_proposed_rows": 0
+    },
+    "xxl/coguard2_zone_s": {
+      "decisions": 120,
+      "incomplete_decisions": 0,
+      "pending": 28798,
+      "included": 28798,
+      "urgent": 2984,
+      "urgent_included": 2984,
+      "cross_zone_proposed_rows": 0
+    },
+    "mega250/coguard2_zone_g": {
+      "decisions": 90,
+      "incomplete_decisions": 0,
+      "pending": 53480,
+      "included": 53480,
+      "urgent": 5514,
+      "urgent_included": 5514,
+      "cross_zone_proposed_rows": 0
+    },
+    "mega250/coguard2_zone_s": {
+      "decisions": 90,
+      "incomplete_decisions": 0,
+      "pending": 53486,
+      "included": 53486,
+      "urgent": 5543,
+      "urgent_included": 5543,
+      "cross_zone_proposed_rows": 0
+    },
+    "mega500/coguard2_zone_g": {
+      "decisions": 90,
+      "incomplete_decisions": 0,
+      "pending": 107351,
+      "included": 107351,
+      "urgent": 11166,
+      "urgent_included": 11166,
+      "cross_zone_proposed_rows": 0
+    },
+    "mega500/coguard2_zone_s": {
+      "decisions": 90,
+      "incomplete_decisions": 0,
+      "pending": 107322,
+      "included": 107322,
+      "urgent": 11184,
+      "urgent_included": 11184,
+      "cross_zone_proposed_rows": 0
+    },
+    "mega1000/coguard2_zone_g": {
+      "decisions": 60,
+      "incomplete_decisions": 0,
+      "pending": 142953,
+      "included": 142953,
+      "urgent": 15024,
+      "urgent_included": 15024,
+      "cross_zone_proposed_rows": 0
+    },
+    "mega1000/coguard2_zone_s": {
+      "decisions": 60,
+      "incomplete_decisions": 0,
+      "pending": 142961,
+      "included": 142961,
+      "urgent": 15081,
+      "urgent_included": 15081,
+      "cross_zone_proposed_rows": 0
+    }
+  },
+  "live": {
+    "episodes": 2400,
+    "distinct_pid_pairs": 2400,
+    "coordinator_pids": [
+      829169,
+      838221
+    ],
+    "events_replayed": 2400,
+    "poses_replayed": 2400,
+    "pose_samples": 33725136,
+    "obstacle_collisions": 0,
+    "certified_bursts": 55,
+    "attempts": 55,
+    "certified_races": 0,
+    "uncertified_races": 0,
+    "timing": {
+      "decision_ms": {
+        "n": 9716,
+        "mean": 13.259757041169205,
+        "median": 4.422423,
+        "p95": 56.25378725
+      },
+      "obs_to_install_ms": {
+        "n": 8852,
+        "mean": 18.09999060760934,
+        "median": 9.478753499999996,
+        "p95": 62.12350399999996
+      },
+      "ipc_overhead_ms": {
+        "n": 9716,
+        "mean": 2.2734211200082335,
+        "median": 2.179989,
+        "p95": 3.1121315
+      },
+      "executor_lag_ms": {
+        "n": 9716,
+        "mean": 1.3535283557532696,
+        "median": 1.2253759999999403,
+        "p95": 2.193505
+      }
+    }
+  },
+  "coupled": {
+    "no_update": {
+      "episodes": 80,
+      "protocol_deadlocks": 0,
+      "hangs": 0,
+      "protocol_invariant_audits": 80,
+      "protocol_safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "robot_steps": 3400336,
+      "grid_vertex_samples": 424253,
+      "fixed_obstacle": 0,
+      "vertex": 0,
+      "edge_swap": 0,
+      "traffic_deadlocks": 0,
+      "redirects": 0,
+      "redirect_packets": 0,
+      "redirect_drops": 0,
+      "outage_start_checks": 6437,
+      "outage_lower_violations": 0,
+      "outages_in_transit": 54,
+      "certified_bursts": 0
+    },
+    "naive_v1_coguard": {
+      "episodes": 80,
+      "protocol_deadlocks": 63,
+      "hangs": 63,
+      "protocol_invariant_audits": 80,
+      "protocol_safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "start_checks": 0,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "robot_steps": 1570016,
+      "grid_vertex_samples": 107310,
+      "fixed_obstacle": 0,
+      "vertex": 0,
+      "edge_swap": 0,
+      "traffic_deadlocks": 0,
+      "redirects": 0,
+      "redirect_packets": 0,
+      "redirect_drops": 0,
+      "outage_start_checks": 901,
+      "outage_lower_violations": 0,
+      "outages_in_transit": 27,
+      "certified_bursts": 0
+    },
+    "atc_rec_lease": {
+      "episodes": 80,
+      "protocol_deadlocks": 0,
+      "hangs": 0,
+      "protocol_invariant_audits": 80,
+      "protocol_safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "start_checks": 1245,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "robot_steps": 2606432,
+      "grid_vertex_samples": 139834,
+      "fixed_obstacle": 0,
+      "vertex": 0,
+      "edge_swap": 0,
+      "traffic_deadlocks": 0,
+      "redirects": 0,
+      "redirect_packets": 0,
+      "redirect_drops": 0,
+      "outage_start_checks": 1337,
+      "outage_lower_violations": 0,
+      "outages_in_transit": 41,
+      "certified_bursts": 0
+    },
+    "lns_rec_lease": {
+      "episodes": 80,
+      "protocol_deadlocks": 0,
+      "hangs": 0,
+      "protocol_invariant_audits": 80,
+      "protocol_safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "start_checks": 1246,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "robot_steps": 2642240,
+      "grid_vertex_samples": 152639,
+      "fixed_obstacle": 0,
+      "vertex": 0,
+      "edge_swap": 0,
+      "traffic_deadlocks": 0,
+      "redirects": 0,
+      "redirect_packets": 0,
+      "redirect_drops": 0,
+      "outage_start_checks": 1251,
+      "outage_lower_violations": 0,
+      "outages_in_transit": 41,
+      "certified_bursts": 0
+    },
+    "coguard2_full": {
+      "episodes": 80,
+      "protocol_deadlocks": 0,
+      "hangs": 0,
+      "protocol_invariant_audits": 80,
+      "protocol_safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "start_checks": 1089,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "robot_steps": 2623216,
+      "grid_vertex_samples": 118593,
+      "fixed_obstacle": 0,
+      "vertex": 0,
+      "edge_swap": 0,
+      "traffic_deadlocks": 0,
+      "redirects": 62,
+      "redirect_packets": 71,
+      "redirect_drops": 6,
+      "outage_start_checks": 1096,
+      "outage_lower_violations": 0,
+      "outages_in_transit": 35,
+      "certified_bursts": 40
+    },
+    "coguard2_no_redirect": {
+      "episodes": 80,
+      "protocol_deadlocks": 0,
+      "hangs": 0,
+      "protocol_invariant_audits": 80,
+      "protocol_safety": {
+        "occupancy_overlaps": 0,
+        "precedence_violations": 0,
+        "guard_bypasses": 0,
+        "invalid_commits": 0
+      },
+      "lease_bound_audit": {
+        "start_checks": 1096,
+        "lower_violations": 0,
+        "covered_start_violations": 0
+      },
+      "robot_steps": 2635328,
+      "grid_vertex_samples": 121316,
+      "fixed_obstacle": 0,
+      "vertex": 0,
+      "edge_swap": 0,
+      "traffic_deadlocks": 0,
+      "redirects": 0,
+      "redirect_packets": 0,
+      "redirect_drops": 0,
+      "outage_start_checks": 1103,
+      "outage_lower_violations": 0,
+      "outages_in_transit": 37,
+      "certified_bursts": 42
+    }
+  },
+  "multiseed": {
+    "g/all/all": {
+      "training_seed_mean_WT": {
+        "42": 2251.9275348751585,
+        "102": 2244.9742410030403,
+        "202": 2206.052606289767
+      },
+      "mean": 2234.318127389322,
+      "sample_SD": 24.72431669814248
+    },
+    "g/medium/balanced": {
+      "training_seed_mean_WT": {
+        "42": 1390.446085442068,
+        "102": 1429.783790873118,
+        "202": 1415.1319114420555
+      },
+      "mean": 1411.7872625857472,
+      "sample_SD": 19.880990270205906
+    },
+    "g/medium/hub": {
+      "training_seed_mean_WT": {
+        "42": 928.0790978963228,
+        "102": 887.5579929593741,
+        "202": 849.7585568791961
+      },
+      "mean": 888.4652159116309,
+      "sample_SD": 39.168151302016796
+    },
+    "g/large/balanced": {
+      "training_seed_mean_WT": {
+        "42": 3127.6209291254077,
+        "102": 3176.8849567925354,
+        "202": 3166.22767615882
+      },
+      "mean": 3156.911187358921,
+      "sample_SD": 25.919757486632935
+    },
+    "g/large/hub": {
+      "training_seed_mean_WT": {
+        "42": 3561.564027036835,
+        "102": 3485.6702233871333,
+        "202": 3393.092280678997
+      },
+      "mean": 3480.108843700988,
+      "sample_SD": 84.37344984190818
+    },
+    "s/all/all": {
+      "training_seed_mean_WT": {
+        "42": 2208.343665761851,
+        "102": 2165.911067845618,
+        "202": 2176.5463564790566
+      },
+      "mean": 2183.6003633621754,
+      "sample_SD": 22.07828347744638
+    },
+    "s/medium/balanced": {
+      "training_seed_mean_WT": {
+        "42": 1335.8366543864058,
+        "102": 1386.742506804486,
+        "202": 1393.339592834834
+      },
+      "mean": 1371.9729180085753,
+      "sample_SD": 31.46827843163893
+    },
+    "s/medium/hub": {
+      "training_seed_mean_WT": {
+        "42": 893.4102277814496,
+        "102": 754.2155571937412,
+        "202": 774.7873427747356
+      },
+      "mean": 807.4710425833088,
+      "sample_SD": 75.13293056235634
+    },
+    "s/large/balanced": {
+      "training_seed_mean_WT": {
+        "42": 3111.3232407531987,
+        "102": 3189.2163466734223,
+        "202": 3095.0498811620623
+      },
+      "mean": 3131.863156196228,
+      "sample_SD": 50.33137094825281
+    },
+    "s/large/hub": {
+      "training_seed_mean_WT": {
+        "42": 3492.8045401263494,
+        "102": 3333.469860710823,
+        "202": 3443.008609144595
+      },
+      "mean": 3423.0943366605893,
+      "sample_SD": 81.51269043859101
+    }
+  },
+  "deterministic_crosschecks": {
+    "outcomes": [
+      "WT",
+      "urgent_on_time_rate",
+      "commits",
+      "aborts",
+      "RT_total",
+      "completed"
+    ],
+    "strict_baseline_repetitions": 500,
+    "strict_baseline_mismatches": 0,
+    "selected_checkpoint_repetitions": 400,
+    "selected_checkpoint_mismatches": 0
+  },
+  "burst_skew": {
+    "episodes": 1800,
+    "bounded": 1500,
+    "hold_checks": 102452,
+    "lease_bound_violations": 0,
+    "bounded_deadlocks": 0,
+    "bounded_hangs": 0,
+    "max_excess_m": 5.329070518200751e-15,
+    "max_skew_overshoot_m": 0.0,
+    "lower_violations": 0,
+    "covered_start_violations": 0
+  },
+  "live_jsa": {
+    "distinct_pairs": 2400,
+    "within_episode_distinct_pids": 2400,
+    "coordinator_count": 2,
+    "clock_summary": [
+      {
+        "clock": 2.0,
+        "episodes": 600,
+        "transactions": 2597,
+        "poses": 8507952,
+        "certified_bursts": 1,
+        "certified_races": 0,
+        "decision_ms": {
+          "n": 2597,
+          "mean": 10.93972861994609,
+          "p50": 3.388418,
+          "p95": 45.848814999999995,
+          "p99": 111.85916803999999,
+          "max": 140.66135
+        },
+        "burst_ms": {
+          "n": 184,
+          "mean": 2.0270240923913034,
+          "p50": 2.024988499999992,
+          "p95": 2.343231699999996,
+          "p99": 2.5516449400000023,
+          "max": 2.948097999999959
+        },
+        "ipc_overhead_ms": {
+          "n": 2597,
+          "mean": 2.1298502448979595,
+          "p50": 2.090087,
+          "p95": 3.1549093999999993,
+          "p99": 3.6459743999999996,
+          "max": 4.831904
+        },
+        "executor_lag_ms": {
+          "n": 2597,
+          "mean": 1.3535164297317355,
+          "p50": 1.157295999999985,
+          "p95": 2.178666600000006,
+          "p99": 2.6177321914950715,
+          "max": 119.4368902602269
+        },
+        "obs_to_install_ms": {
+          "n": 2347,
+          "mean": 15.511530404112756,
+          "p50": 8.25848599999999,
+          "p95": 51.278645940783555,
+          "p99": 119.83766742668827,
+          "max": 144.331127
+        },
+        "slack_ms": {
+          "n": 1,
+          "mean": 4.698748000000023,
+          "p50": 4.698748000000023,
+          "p95": 4.698748000000023,
+          "p99": 4.698748000000023,
+          "max": 4.698748000000023
+        }
+      },
+      {
+        "clock": 4.0,
+        "episodes": 600,
+        "transactions": 2454,
+        "poses": 8441632,
+        "certified_bursts": 3,
+        "certified_races": 0,
+        "decision_ms": {
+          "n": 2454,
+          "mean": 13.153548851263242,
+          "p50": 4.409556,
+          "p95": 53.93354064999998,
+          "p99": 120.5228114899999,
+          "max": 150.108173
+        },
+        "burst_ms": {
+          "n": 183,
+          "mean": 2.1989401256830603,
+          "p50": 2.161363999999999,
+          "p95": 2.5789605000000195,
+          "p99": 2.903724239999972,
+          "max": 3.3998789999999985
+        },
+        "ipc_overhead_ms": {
+          "n": 2454,
+          "mean": 2.2667849295028524,
+          "p50": 2.1600135,
+          "p95": 2.9938006,
+          "p99": 3.3692435499999993,
+          "max": 132.477971
+        },
+        "executor_lag_ms": {
+          "n": 2454,
+          "mean": 1.4354997162332463,
+          "p50": 1.2505244999999925,
+          "p95": 2.156088316555914,
+          "p99": 2.625678461016859,
+          "max": 120.9761102078074
+        },
+        "obs_to_install_ms": {
+          "n": 2246,
+          "mean": 17.97911146944247,
+          "p50": 9.495173499999993,
+          "p95": 60.377269250000026,
+          "p99": 126.1209140435135,
+          "max": 153.41061100000002
+        },
+        "slack_ms": {
+          "n": 3,
+          "mean": 4.940193698126696,
+          "p50": 4.753866124369324,
+          "p95": 5.3059022404338405,
+          "p99": 5.354972117417353,
+          "max": 5.367239586663231
+        }
+      },
+      {
+        "clock": 8.0,
+        "episodes": 600,
+        "transactions": 2350,
+        "poses": 8394176,
+        "certified_bursts": 21,
+        "certified_races": 0,
+        "decision_ms": {
+          "n": 2350,
+          "mean": 14.488906298297875,
+          "p50": 5.2702065000000005,
+          "p95": 62.66713149999999,
+          "p99": 126.39525988999964,
+          "max": 150.573361
+        },
+        "burst_ms": {
+          "n": 201,
+          "mean": 2.293834542288559,
+          "p50": 2.2865690000000143,
+          "p95": 2.690599999999961,
+          "p99": 2.924508000000003,
+          "max": 7.156712000000027
+        },
+        "ipc_overhead_ms": {
+          "n": 2350,
+          "mean": 2.3121493727659574,
+          "p50": 2.241946,
+          "p95": 3.110613399999999,
+          "p99": 3.393526689999999,
+          "max": 4.107244
+        },
+        "executor_lag_ms": {
+          "n": 2350,
+          "mean": 1.3430603631890612,
+          "p50": 1.2532623050235212,
+          "p95": 2.230444399999998,
+          "p99": 2.6064297700000285,
+          "max": 100.71348799999994
+        },
+        "obs_to_install_ms": {
+          "n": 2150,
+          "mean": 19.417058670804394,
+          "p50": 10.256387500000002,
+          "p95": 67.18074524999996,
+          "p99": 131.30087125999987,
+          "max": 155.014196
+        },
+        "slack_ms": {
+          "n": 21,
+          "mean": 13.524965080425835,
+          "p50": 12.333940816296831,
+          "p95": 26.3423567065106,
+          "p99": 27.23491467996328,
+          "max": 27.458054173326445
+        }
+      },
+      {
+        "clock": 12.0,
+        "episodes": 600,
+        "transactions": 2315,
+        "poses": 8381376,
+        "certified_bursts": 30,
+        "certified_races": 0,
+        "decision_ms": {
+          "n": 2315,
+          "mean": 14.727250757667388,
+          "p50": 5.432671,
+          "p95": 62.85092529999999,
+          "p99": 125.18704718000001,
+          "max": 150.978588
+        },
+        "burst_ms": {
+          "n": 211,
+          "mean": 2.3081651137440744,
+          "p50": 2.2671699999999646,
+          "p95": 2.811636999999962,
+          "p99": 2.9555056999998897,
+          "max": 3.0078920000000267
+        },
+        "ipc_overhead_ms": {
+          "n": 2315,
+          "mean": 2.4022018457883365,
+          "p50": 2.269411,
+          "p95": 3.1749745999999996,
+          "p99": 3.4660662800000033,
+          "max": 133.842762
+        },
+        "executor_lag_ms": {
+          "n": 2315,
+          "mean": 1.277274807496661,
+          "p50": 1.2500625838885306,
+          "p95": 2.2061884,
+          "p99": 2.4940089000000008,
+          "max": 2.948463
+        },
+        "obs_to_install_ms": {
+          "n": 2109,
+          "mean": 19.766616641777155,
+          "p50": 10.81214599999997,
+          "p95": 68.12437440000004,
+          "p99": 130.92896652,
+          "max": 155.274249
+        },
+        "slack_ms": {
+          "n": 30,
+          "mean": 19.779801986008653,
+          "p50": 15.426677481802358,
+          "p95": 45.78718644115591,
+          "p99": 47.08055976192482,
+          "max": 47.113992759989685
+        }
+      }
+    ]
+  },
+  "design_counts": {
+    "exp1_main": 7300,
+    "exp1b_strict": 600,
+    "exp2_phase_map": 9000,
+    "exp3_ablation": 1400,
+    "exp3_multiseed": 1400,
+    "exp4_wireless_lease": 1440,
+    "exp4b_burst_skew": 1800,
+    "exp5_lognormal": 540,
+    "exp5_mega_scaling": 1230,
+    "exp5_unseen_topo": 1080,
+    "exp5e_zone_dse": 540,
+    "exp6_live_clock_jsa": 2400,
+    "exp7_coupled_narrow_aisle": 480
+  },
+  "profile": {
+    "architecture_rows": 3410,
+    "zoning_rows": 1800,
+    "validator_equivalence_checks": 380
+  },
+  "zone_dse": {
+    "matched_density_blocks": 30,
+    "ratios": 120,
+    "trends": [
+      {
+        "topology": "balanced",
+        "target_rho": [
+          0.0,
+          0.15,
+          0.35,
+          0.55
+        ],
+        "mean_paired_wt_ratio": [
+          1.112100590974969,
+          1.1534156316249486,
+          1.1742502881776167,
+          1.2204014676614476
+        ],
+        "nondecreasing": true,
+        "nonincreasing": false
+      },
+      {
+        "topology": "hub",
+        "target_rho": [
+          0.0,
+          0.15,
+          0.35,
+          0.55
+        ],
+        "mean_paired_wt_ratio": [
+          0.667483222823424,
+          0.7075588807003302,
+          0.7951760636918729,
+          0.8253635030724547
+        ],
+        "nondecreasing": true,
+        "nonincreasing": false
+      }
+    ],
+    "incomplete_decisions": 0
+  },
+  "extension_safety": {
+    "occupancy_overlaps": 0,
+    "precedence_violations": 0,
+    "guard_bypasses": 0,
+    "invalid_commits": 0
+  },
+  "acceptance": {
+    "held_out_grid": true,
+    "hardware_grid": true,
+    "frozen_checkpoints": true,
+    "core_safety": true,
+    "extension_safety": true,
+    "wireless_bounded": true,
+    "burst_lease": true,
+    "coverage": true,
+    "traffic": true,
+    "coguard_protocol": true,
+    "live": true,
+    "deterministic": true
+  },
+  "all_invariants_pass": true,
+  "historical_core_comparison": {
+    "episodes": 24470,
+    "differing_episodes": 10,
+    "details": "historical_core_crosscheck.json"
+  }
+}

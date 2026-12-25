@@ -1,0 +1,32 @@
+{
+  "coguard_v2_best.pt": {
+    "seed": 102,
+    "epoch": 22,
+    "sha256": "d9060a7de24ddeee1307ed15fbad540434bd84261215dbc5d38f1634a3c39b37",
+    "parameters": 69833
+  },
+  "coguard_v2_seed102.pt": {
+    "seed": 102,
+    "epoch": 22,
+    "sha256": "d9060a7de24ddeee1307ed15fbad540434bd84261215dbc5d38f1634a3c39b37",
+    "parameters": 69833
+  },
+  "coguard_v2_seed202.pt": {
+    "seed": 202,
+    "epoch": 22,
+    "sha256": "2cc9d6c620fd3fd8b54b5477ce09247a2fc609e8d16a68e9e865c9dbef191303",
+    "parameters": 69833
+  },
+  "coguard_v2_seed42.pt": {
+    "seed": 42,
+    "epoch": 16,
+    "sha256": "e8d7835b9553f09c7d32a35e63b172e89dfce09bafa7d22a2428e9be7a411556",
+    "parameters": 69833
+  },
+  "coguard_v2_warm.pt": {
+    "seed": null,
+    "epoch": 0,
+    "sha256": "c65e0578ed9e8f7ab32031cede2a2d6a07a85c33e168938f85efb3fec3b69389",
+    "parameters": 69833
+  }
+}

@@ -1,0 +1,2654 @@
+{
+  "experiment": "exp7_coupled_narrow_aisle",
+  "rows": 480,
+  "methods": {
+    "atc_rec_lease": 80,
+    "coguard2_full": 80,
+    "coguard2_no_redirect": 80,
+    "lns_rec_lease": 80,
+    "naive_v1_coguard": 80,
+    "no_update": 80
+  },
+  "cells": [
+    {
+      "method": "atc_rec_lease",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 9607.684736898244,
+          "median": 8508.380199832223,
+          "p95": 15702.523255458407
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 9607.684736898244,
+          "median": 8508.380199832223,
+          "p95": 15702.523255458407
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.22734679399809296,
+          "median": 0.256578947368421,
+          "p95": 0.3819047619047619
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 929.6239561870786,
+          "median": 839.1620876245379,
+          "p95": 1729.7213049822396
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 929.6239561870786,
+          "median": 839.1620876245379,
+          "p95": 1729.7213049822396
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.9833333333333334,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 0.9722222222222222,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 28.85,
+          "median": 28.0,
+          "p95": 43.2
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 46.9,
+          "median": 49.0,
+          "p95": 66.1
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "atc_rec_lease",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 8773.972805885393,
+          "median": 7036.8031876185905,
+          "p95": 14853.250886399
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 8773.972805885393,
+          "median": 7036.8031876185905,
+          "p95": 14853.250886399
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.3054657760540114,
+          "median": 0.30090497737556565,
+          "p95": 0.5335897435897435
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 677.9540624869393,
+          "median": 443.08479585007535,
+          "p95": 1639.240271717441
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 677.9540624869393,
+          "median": 443.08479585007535,
+          "p95": 1639.240271717441
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 31.8,
+          "median": 30.0,
+          "p95": 45.95000000000002
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 43.95,
+          "median": 42.5,
+          "p95": 62.000000000000014
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "atc_rec_lease",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 4613.498854549847,
+          "median": 4432.758839140986,
+          "p95": 7483.003613510514
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 4613.498854549847,
+          "median": 4432.758839140986,
+          "p95": 7483.003613510514
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.20545454545454547,
+          "median": 0.16666666666666666,
+          "p95": 0.5
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 508.52777902965835,
+          "median": 525.0763117634236,
+          "p95": 710.321975955834
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 508.52777902965835,
+          "median": 525.0763117634236,
+          "p95": 710.321975955834
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.9666666666666666,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 15,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 6.65,
+          "median": 6.0,
+          "p95": 11.250000000000004
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 9.75,
+          "median": 8.5,
+          "p95": 15.200000000000003
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "atc_rec_lease",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 2787.7394236003793,
+          "median": 2223.9318795035297,
+          "p95": 7169.41746042836
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 2787.7394236003793,
+          "median": 2223.9318795035297,
+          "p95": 7169.41746042836
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.4731944444444444,
+          "median": 0.5277777777777778,
+          "p95": 0.8037500000000001
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 365.7100474358972,
+          "median": 318.30177622254115,
+          "p95": 622.1948878688336
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 365.7100474358972,
+          "median": 318.30177622254115,
+          "p95": 622.1948878688336
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 14.0,
+          "median": 13.0,
+          "p95": 27.500000000000007
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 21.45,
+          "median": 18.0,
+          "p95": 43.750000000000014
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_full",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 9819.848370966001,
+          "median": 9208.046628652282,
+          "p95": 15905.108853794705
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 9819.848370966001,
+          "median": 9208.046628652282,
+          "p95": 15905.108853794705
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.21150417628392457,
+          "median": 0.22474747474747475,
+          "p95": 0.35125
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 969.8890630934923,
+          "median": 1012.4807524979074,
+          "p95": 1820.0734771144457
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 969.8890630934923,
+          "median": 1012.4807524979074,
+          "p95": 1820.0734771144457
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 1.9,
+          "median": 2.0,
+          "p95": 4.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 26.75,
+          "median": 24.5,
+          "p95": 44.0
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 44.65,
+          "median": 44.0,
+          "p95": 67.1
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_full",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 6150.177291592623,
+          "median": 5218.570669762268,
+          "p95": 12166.441143600903
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 6150.177291592623,
+          "median": 5218.570669762268,
+          "p95": 12166.441143600903
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.3106069094304388,
+          "median": 0.35294117647058826,
+          "p95": 0.5436813186813187
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 660.1854365311427,
+          "median": 576.8316797111486,
+          "p95": 1271.1186718217084
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 660.1854365311427,
+          "median": 576.8316797111486,
+          "p95": 1271.1186718217084
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 13,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.05,
+          "median": 0.0,
+          "p95": 0.05000000000000071
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 26.75,
+          "median": 23.5,
+          "p95": 41.650000000000006
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 37.75,
+          "median": 37.0,
+          "p95": 58.50000000000001
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_full",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 4813.625922862291,
+          "median": 5151.880973125104,
+          "p95": 6714.243949664429
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 4813.625922862291,
+          "median": 5151.880973125104,
+          "p95": 6714.243949664429
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.21353535353535352,
+          "median": 0.17424242424242425,
+          "p95": 0.6063636363636364
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 477.9337999167436,
+          "median": 488.5395867112244,
+          "p95": 865.8061385563908
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 477.9337999167436,
+          "median": 488.5395867112244,
+          "p95": 865.8061385563908
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 14,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.95,
+          "median": 1.0,
+          "p95": 3.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 6.1,
+          "median": 5.5,
+          "p95": 10.350000000000005
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 9.4,
+          "median": 9.0,
+          "p95": 15.250000000000004
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_full",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 2313.5413176518314,
+          "median": 2036.2527935299818,
+          "p95": 4664.937974594045
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 2313.5413176518314,
+          "median": 2036.2527935299818,
+          "p95": 4664.937974594045
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.47063492063492063,
+          "median": 0.4444444444444444,
+          "p95": 0.875
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 404.7887684174374,
+          "median": 437.2204727382613,
+          "p95": 656.1867988694028
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 404.7887684174374,
+          "median": 437.2204727382613,
+          "p95": 656.1867988694028
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.2,
+          "median": 0.0,
+          "p95": 2.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 10.05,
+          "median": 11.0,
+          "p95": 15.05
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 15.25,
+          "median": 15.5,
+          "p95": 24.0
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_no_redirect",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 10482.369328855693,
+          "median": 9330.542099392249,
+          "p95": 15812.63775143344
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 10482.369328855693,
+          "median": 9330.542099392249,
+          "p95": 15812.63775143344
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.1830052775218679,
+          "median": 0.1539473684210526,
+          "p95": 0.35125
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 979.1509334217347,
+          "median": 1012.4807524979074,
+          "p95": 1799.0260165883697
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 979.1509334217347,
+          "median": 1012.4807524979074,
+          "p95": 1799.0260165883697
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 26.2,
+          "median": 24.0,
+          "p95": 43.150000000000006
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 43.7,
+          "median": 43.5,
+          "p95": 65.2
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_no_redirect",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 6183.330307871655,
+          "median": 5218.570669762268,
+          "p95": 12166.441143600903
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 6183.330307871655,
+          "median": 5218.570669762268,
+          "p95": 12166.441143600903
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.30346405228758166,
+          "median": 0.35294117647058826,
+          "p95": 0.5019230769230769
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 664.1053904963782,
+          "median": 583.0989481965072,
+          "p95": 1271.1186718217084
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 664.1053904963782,
+          "median": 583.0989481965072,
+          "p95": 1271.1186718217084
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 13,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 26.7,
+          "median": 23.5,
+          "p95": 41.650000000000006
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 37.65,
+          "median": 37.0,
+          "p95": 58.50000000000001
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_no_redirect",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 5250.423802146015,
+          "median": 5259.52661456756,
+          "p95": 7812.057262744313
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 5250.423802146015,
+          "median": 5259.52661456756,
+          "p95": 7812.057262744313
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.18436868686868688,
+          "median": 0.1,
+          "p95": 0.5113636363636366
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 491.52322013288887,
+          "median": 486.9951432780151,
+          "p95": 868.679578530119
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 491.52322013288887,
+          "median": 486.9951432780151,
+          "p95": 868.679578530119
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.9833333333333332,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 14,
+          "mean": 0.9642857142857143,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 6.1,
+          "median": 5.5,
+          "p95": 10.300000000000004
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 9.4,
+          "median": 9.0,
+          "p95": 15.200000000000003
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_no_redirect",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 2316.3893472826076,
+          "median": 2036.2527935299818,
+          "p95": 4664.937974594045
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 2316.3893472826076,
+          "median": 2036.2527935299818,
+          "p95": 4664.937974594045
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.46438492063492065,
+          "median": 0.4444444444444444,
+          "p95": 0.7562500000000001
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 404.5876848862135,
+          "median": 437.2204727382613,
+          "p95": 656.1867988694028
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 404.5876848862135,
+          "median": 437.2204727382613,
+          "p95": 656.1867988694028
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 10.0,
+          "median": 11.0,
+          "p95": 15.05
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 15.1,
+          "median": 15.5,
+          "p95": 24.0
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec_lease",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 9855.734425621002,
+          "median": 9175.001637490464,
+          "p95": 15076.202970224707
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 9855.734425621002,
+          "median": 9175.001637490464,
+          "p95": 15076.202970224707
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.2098162212669549,
+          "median": 0.15789473684210525,
+          "p95": 0.41390374331550805
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 1027.1846311820232,
+          "median": 1010.6733614386826,
+          "p95": 1721.0569905086127
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 1027.1846311820232,
+          "median": 1010.6733614386826,
+          "p95": 1721.0569905086127
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.9833333333333332,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 0.9583333333333334,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 28.8,
+          "median": 28.0,
+          "p95": 44.300000000000004
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 46.6,
+          "median": 48.5,
+          "p95": 66.25
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec_lease",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 8228.877028810828,
+          "median": 6511.814964081481,
+          "p95": 16241.928355154188
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 8228.877028810828,
+          "median": 6511.814964081481,
+          "p95": 16241.928355154188
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.28788421137685843,
+          "median": 0.26244343891402716,
+          "p95": 0.4683333333333334
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 927.9898392268093,
+          "median": 937.0632942061835,
+          "p95": 1999.322349721419
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 927.9898392268093,
+          "median": 937.0632942061835,
+          "p95": 1999.322349721419
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 35.1,
+          "median": 32.0,
+          "p95": 49.750000000000014
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 47.05,
+          "median": 42.0,
+          "p95": 65.85000000000001
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec_lease",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 5339.822573524585,
+          "median": 5285.680054657925,
+          "p95": 6742.687374081055
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 5339.822573524585,
+          "median": 5285.680054657925,
+          "p95": 6742.687374081055
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.16042929292929292,
+          "median": 0.1388888888888889,
+          "p95": 0.44494949494949493
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 547.698093956046,
+          "median": 537.566919673896,
+          "p95": 850.9820734460683
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 547.698093956046,
+          "median": 537.566919673896,
+          "p95": 850.9820734460683
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.9833333333333332,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 13,
+          "mean": 0.9743589743589743,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 6.7,
+          "median": 6.0,
+          "p95": 11.250000000000004
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 9.75,
+          "median": 9.0,
+          "p95": 15.200000000000003
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec_lease",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 2356.968488583943,
+          "median": 1777.6447553229161,
+          "p95": 6496.591172217486
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 2356.968488583943,
+          "median": 1777.6447553229161,
+          "p95": 6496.591172217486
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.4608730158730158,
+          "median": 0.4444444444444444,
+          "p95": 0.778888888888889
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 448.51928304919363,
+          "median": 446.82190397463796,
+          "p95": 810.6913663306387
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 448.51928304919363,
+          "median": 446.82190397463796,
+          "p95": 810.6913663306387
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 12.9,
+          "median": 14.0,
+          "p95": 17.70000000000001
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 19.25,
+          "median": 18.0,
+          "p95": 36.400000000000006
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "naive_v1_coguard",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 3,
+          "mean": 8236.262439946411,
+          "median": 7318.92988395807,
+          "p95": 10026.53471740122
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 155870.9187024908,
+          "median": 213243.36360074434,
+          "p95": 281526.5022897358
+        },
+        "urgent_on_time_rate": {
+          "n": 3,
+          "mean": 0.27296650717703347,
+          "median": 0.35,
+          "p95": 0.3622727272727273
+        },
+        "RT_total": {
+          "n": 3,
+          "mean": 438.017228890692,
+          "median": 460.6228309161217,
+          "p95": 466.0674289582753
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 18911.24687581263,
+          "median": 29317.92093053244,
+          "p95": 32839.70150374527
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.85,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.4666666666666666,
+          "median": 0.6666666666666666,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 13,
+          "mean": 0.038461538461538464,
+          "median": 0.0,
+          "p95": 0.1999999999999993
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 24.1,
+          "median": 24.5,
+          "p95": 33.50000000000001
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 40.4,
+          "median": 44.0,
+          "p95": 54.300000000000004
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "naive_v1_coguard",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 4,
+          "mean": 5214.308174436248,
+          "median": 5158.309524752388,
+          "p95": 7088.9620306910165
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 668357.5692698122,
+          "median": 706390.3973574043,
+          "p95": 1290484.988661497
+        },
+        "urgent_on_time_rate": {
+          "n": 4,
+          "mean": 0.3810708898944193,
+          "median": 0.4072398190045249,
+          "p95": 0.5225641025641026
+        },
+        "RT_total": {
+          "n": 4,
+          "mean": 368.19209126551095,
+          "median": 371.23728224537876,
+          "p95": 401.4814268666381
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 73997.55181956833,
+          "median": 74674.41949989257,
+          "p95": 172006.0777982924
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.8,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.4833333333333332,
+          "median": 0.6666666666666666,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 11,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 25.8,
+          "median": 23.0,
+          "p95": 41.60000000000001
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 36.85,
+          "median": 35.5,
+          "p95": 58.35000000000001
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "naive_v1_coguard",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 4,
+          "mean": 3529.581976747134,
+          "median": 2825.5976288463453,
+          "p95": 6150.57730887365
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 89638.7228014613,
+          "median": 114533.5632181591,
+          "p95": 137023.12450132772
+        },
+        "urgent_on_time_rate": {
+          "n": 4,
+          "mean": 0.39444444444444443,
+          "median": 0.38888888888888884,
+          "p95": 0.5766666666666665
+        },
+        "RT_total": {
+          "n": 4,
+          "mean": 218.10685456509714,
+          "median": 217.8701865953818,
+          "p95": 247.42855058514382
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 10902.026783893954,
+          "median": 15262.649960940254,
+          "p95": 16415.947126220133
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.8,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.4999999999999999,
+          "median": 0.6666666666666666,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 12,
+          "mean": 0.08333333333333333,
+          "median": 0.0,
+          "p95": 0.4499999999999993
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 6.4,
+          "median": 6.0,
+          "p95": 10.250000000000004
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 9.3,
+          "median": 9.0,
+          "p95": 15.150000000000002
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "naive_v1_coguard",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 6,
+          "mean": 1225.7454734894764,
+          "median": 1287.8560351978585,
+          "p95": 2430.995682609231
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 159242.4675962642,
+          "median": 179460.26171471408,
+          "p95": 308226.1919246483
+        },
+        "urgent_on_time_rate": {
+          "n": 6,
+          "mean": 0.5773148148148147,
+          "median": 0.5722222222222222,
+          "p95": 0.84375
+        },
+        "RT_total": {
+          "n": 6,
+          "mean": 176.74385421079566,
+          "median": 169.35579361541812,
+          "p95": 213.9616314104716
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 21936.608086919638,
+          "median": 26228.137054072475,
+          "p95": 42922.79411307882
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.7,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.5333333333333332,
+          "median": 0.6666666666666666,
+          "p95": 1.0
+        },
+        "recovery_fraction": {
+          "n": 9,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 9.35,
+          "median": 8.5,
+          "p95": 16.05
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 14.1,
+          "median": 15.5,
+          "p95": 23.150000000000002
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 35491.1370369867,
+          "median": 35135.11602519846,
+          "p95": 43721.45044023881
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 35491.1370369867,
+          "median": 35135.11602519846,
+          "p95": 43721.45044023881
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.08280184362421204,
+          "median": 0.05,
+          "p95": 0.1948412698412699
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "recovery_fraction": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 81.45,
+          "median": 77.0,
+          "p95": 102.9
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 127.45,
+          "median": 123.0,
+          "p95": 158.60000000000002
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 34739.12786909941,
+          "median": 33868.6284035462,
+          "p95": 50799.71532587564
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 34739.12786909941,
+          "median": 33868.6284035462,
+          "p95": 50799.71532587564
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.09976206391647567,
+          "median": 0.07738095238095238,
+          "p95": 0.300625
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "recovery_fraction": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 42.95,
+          "median": 42.5,
+          "p95": 61.300000000000004
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 56.05,
+          "median": 54.0,
+          "p95": 75.70000000000002
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 17822.59395970821,
+          "median": 18279.95389827229,
+          "p95": 21853.299821609864
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 17822.59395970821,
+          "median": 18279.95389827229,
+          "p95": 21853.299821609864
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.08169191919191919,
+          "median": 0.09090909090909091,
+          "p95": 0.22361111111111112
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "recovery_fraction": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 28.35,
+          "median": 27.0,
+          "p95": 37.000000000000014
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 38.35,
+          "median": 37.5,
+          "p95": 53.55000000000001
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.1,
+      "clock": 0.0,
+      "episodes": 20,
+      "metrics": {
+        "WT": {
+          "n": 20,
+          "mean": 7933.680174596215,
+          "median": 7886.588583750107,
+          "p95": 11811.831738687959
+        },
+        "WT_censored_lower": {
+          "n": 20,
+          "mean": 7933.680174596215,
+          "median": 7886.588583750107,
+          "p95": 11811.831738687959
+        },
+        "urgent_on_time_rate": {
+          "n": 20,
+          "mean": 0.21577380952380948,
+          "median": 0.16666666666666666,
+          "p95": 0.3875000000000002
+        },
+        "RT_total": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "RT_censored": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "deadlock": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "traffic_deadlocks": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wave_commit_fraction": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "recovery_fraction": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "redirects": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "wait_steps": {
+          "n": 20,
+          "mean": 22.55,
+          "median": 23.5,
+          "p95": 29.05
+        },
+        "yield_detour_steps": {
+          "n": 20,
+          "mean": 31.6,
+          "median": 29.5,
+          "p95": 45.1
+        },
+        "fixed_obstacle": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "vertex": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "edge_swap": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "outage_lower_violations": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "comparisons": 10427,
+  "families": 29,
+  "total": {
+    "valid": 9466,
+    "p_changed": 2860,
+    "holm_changed": 941,
+    "crossed": 5
+  },
+  "detail": {
+    "exp1_main urgent_on_time_rate": {
+      "valid": 894,
+      "p_changed": 423,
+      "holm_changed": 232,
+      "crossed": 1
+    },
+    "exp1_main commit_rate": {
+      "valid": 748,
+      "p_changed": 25,
+      "holm_changed": 8,
+      "crossed": 0
+    },
+    "exp1b_strict urgent_on_time_rate": {
+      "valid": 45,
+      "p_changed": 41,
+      "holm_changed": 23,
+      "crossed": 0
+    },
+    "exp1b_strict commit_rate": {
+      "valid": 45,
+      "p_changed": 13,
+      "holm_changed": 12,
+      "crossed": 0
+    },
+    "exp2_phase_map urgent_on_time_rate": {
+      "valid": 1985,
+      "p_changed": 1452,
+      "holm_changed": 362,
+      "crossed": 2
+    },
+    "exp2_phase_map commit_rate": {
+      "valid": 1985,
+      "p_changed": 39,
+      "holm_changed": 31,
+      "crossed": 0
+    },
+    "exp3_ablation urgent_on_time_rate": {
+      "valid": 105,
+      "p_changed": 51,
+      "holm_changed": 35,
+      "crossed": 0
+    },
+    "exp3_ablation commit_rate": {
+      "valid": 105,
+      "p_changed": 1,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp3_multiseed urgent_on_time_rate": {
+      "valid": 180,
+      "p_changed": 157,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp3_multiseed commit_rate": {
+      "valid": 180,
+      "p_changed": 0,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp4_wireless_lease wave_commit_fraction": {
+      "valid": 213,
+      "p_changed": 7,
+      "holm_changed": 1,
+      "crossed": 0
+    },
+    "exp4_wireless_lease recovery_fraction": {
+      "valid": 197,
+      "p_changed": 5,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp4_wireless_lease urgent_on_time_rate": {
+      "valid": 197,
+      "p_changed": 71,
+      "holm_changed": 12,
+      "crossed": 0
+    },
+    "exp5_lognormal urgent_on_time_rate": {
+      "valid": 108,
+      "p_changed": 59,
+      "holm_changed": 38,
+      "crossed": 1
+    },
+    "exp5_lognormal commit_rate": {
+      "valid": 84,
+      "p_changed": 2,
+      "holm_changed": 2,
+      "crossed": 0
+    },
+    "exp5_mega_scaling urgent_on_time_rate": {
+      "valid": 307,
+      "p_changed": 20,
+      "holm_changed": 8,
+      "crossed": 0
+    },
+    "exp5_mega_scaling commit_rate": {
+      "valid": 235,
+      "p_changed": 0,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp5_mega_scaling pending_fraction": {
+      "valid": 9,
+      "p_changed": 0,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp5_mega_scaling urgent_fraction": {
+      "valid": 9,
+      "p_changed": 0,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp5_unseen_topo urgent_on_time_rate": {
+      "valid": 180,
+      "p_changed": 57,
+      "holm_changed": 25,
+      "crossed": 0
+    },
+    "exp5_unseen_topo commit_rate": {
+      "valid": 140,
+      "p_changed": 0,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp7_coupled_narrow_aisle urgent_on_time_rate": {
+      "valid": 75,
+      "p_changed": 23,
+      "holm_changed": 6,
+      "crossed": 0
+    },
+    "exp7_coupled_narrow_aisle wave_commit_fraction": {
+      "valid": 75,
+      "p_changed": 0,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp7_coupled_narrow_aisle recovery_fraction": {
+      "valid": 50,
+      "p_changed": 0,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp4b_burst_skew wave_commit_fraction": {
+      "valid": 246,
+      "p_changed": 23,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp4b_burst_skew recovery_fraction": {
+      "valid": 246,
+      "p_changed": 20,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp4b_burst_skew urgent_on_time_rate": {
+      "valid": 220,
+      "p_changed": 91,
+      "holm_changed": 14,
+      "crossed": 0
+    },
+    "exp5e_zone_dse urgent_on_time_rate": {
+      "valid": 72,
+      "p_changed": 2,
+      "holm_changed": 0,
+      "crossed": 0
+    },
+    "exp6_live_clock_jsa urgent_on_time_rate": {
+      "valid": 531,
+      "p_changed": 278,
+      "holm_changed": 132,
+      "crossed": 1
+    }
+  },
+  "crossings": [
+    {
+      "index": 1380,
+      "experiment": "exp1_main",
+      "contrast": "methods",
+      "scope": "{\"c\": 0.55, \"clock\": 0.0, \"disturbance\": \"single_wave\", \"drop\": 0.0, \"size\": \"large\", \"tail\": \"bounded\", \"topology\": \"hub\", \"w_wait\": 0.85}",
+      "metric": "urgent_on_time_rate",
+      "lhs": "atc_resident_rec",
+      "rhs": "coguard2_g",
+      "seed_blocks": 50,
+      "p_pratt": 9.469385258853436e-05,
+      "holm_p": 0.04782039555720985,
+      "zero_blocks": 17,
+      "exact_p": 0.00010395236313343048,
+      "exact_holm": 0.05249594338238239,
+      "crosses_0.05": 1
+    },
+    {
+      "index": 4929,
+      "experiment": "exp2_phase_map",
+      "contrast": "methods",
+      "scope": "{\"c\": 0.4, \"clock\": 0.0, \"disturbance\": \"multi_wave\", \"drop\": 0.0, \"size\": \"medium\", \"tail\": \"bounded\", \"topology\": \"hub\", \"w_wait\": 0.6}",
+      "metric": "urgent_on_time_rate",
+      "lhs": "always_guard",
+      "rhs": "occ_retry",
+      "seed_blocks": 30,
+      "p_pratt": 2.543628215789795e-05,
+      "holm_p": 0.04306362569332123,
+      "zero_blocks": 3,
+      "exact_p": 3.2708048820495605e-05,
+      "exact_holm": 0.0550803542137146,
+      "crosses_0.05": 1
+    },
+    {
+      "index": 9321,
+      "experiment": "exp5_lognormal",
+      "contrast": "methods",
+      "scope": "{\"c\": 0.55, \"clock\": 0.0, \"disturbance\": \"multi_wave\", \"drop\": 0.0, \"size\": \"medium\", \"tail\": \"lognormal\", \"topology\": \"hub\", \"w_wait\": 0.85}",
+      "metric": "urgent_on_time_rate",
+      "lhs": "atc_resident_rec",
+      "rhs": "occ_retry",
+      "seed_blocks": 30,
+      "p_pratt": 0.0011022165417671204,
+      "holm_p": 0.047395311295986176,
+      "zero_blocks": 2,
+      "exact_p": 0.0011987760663032532,
+      "exact_holm": 0.051547370851039886,
+      "crosses_0.05": 1
+    },
+    {
+      "index": 16701,
+      "experiment": "exp2_phase_map",
+      "contrast": "phase map w_wait",
+      "scope": "{\"c\": 0.4, \"policy\": \"coguard2_g\", \"topology\": \"balanced\"}",
+      "metric": "urgent_on_time_rate",
+      "lhs": "w_wait=0.3",
+      "rhs": "w_wait=1.3",
+      "seed_blocks": 30,
+      "p_pratt": 3.0994415283203125e-05,
+      "holm_p": 0.052318572998046875,
+      "zero_blocks": 8,
+      "exact_p": 2.8133392333984375e-05,
+      "exact_holm": 0.04757356643676758,
+      "crosses_0.05": 1
+    },
+    {
+      "index": 60865,
+      "experiment": "exp6_live_clock_jsa",
+      "contrast": "methods at fixed clock",
+      "scope": "{\"clock\": 8.0, \"topology\": \"hub\"}",
+      "metric": "urgent_on_time_rate",
+      "lhs": "atc_resident_rec",
+      "rhs": "rollout_mpc",
+      "seed_blocks": 30,
+      "p_pratt": 0.0001500844955444336,
+      "holm_p": 0.046526193618774414,
+      "zero_blocks": 4,
+      "exact_p": 0.0001741349697113037,
+      "exact_holm": 0.05363357067108154,
+      "crosses_0.05": 1
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "witnesses": [
+    {
+      "length": 10,
+      "checks": [
+        [
+          2.0,
+          [
+            1,
+            5
+          ],
+          11.0,
+          10.0
+        ],
+        [
+          3.0,
+          [
+            1,
+            5
+          ],
+          11.0,
+          10.0
+        ]
+      ],
+      "keep_WT": 1.0,
+      "publish_WT": 10.0,
+      "starts_keep": [
+        0.0,
+        5.0,
+        0.0,
+        1.0,
+        6.0,
+        5.0,
+        6.0
+      ],
+      "starts_publish": [
+        0.0,
+        15.0,
+        0.0,
+        1.0,
+        5.0,
+        6.0,
+        5.0
+      ]
+    },
+    {
+      "length": 1000,
+      "checks": [
+        [
+          2.0,
+          [
+            1,
+            5
+          ],
+          1001.0,
+          1000.0
+        ],
+        [
+          3.0,
+          [
+            1,
+            5
+          ],
+          1001.0,
+          1000.0
+        ]
+      ],
+      "keep_WT": 1.0,
+      "publish_WT": 1000.0,
+      "starts_keep": [
+        0.0,
+        5.0,
+        0.0,
+        1.0,
+        6.0,
+        5.0,
+        6.0
+      ],
+      "starts_publish": [
+        0.0,
+        1005.0,
+        0.0,
+        1.0,
+        5.0,
+        6.0,
+        5.0
+      ]
+    }
+  ],
+  "paths": {
+    "always_guard": {
+      "attempts": 607,
+      "guarded": 607,
+      "max_k": 8,
+      "same_snapshot": 82,
+      "saved_attempts": 496,
+      "saved_rows": 1230,
+      "saved_teams": 526,
+      "lost_attempts": 0,
+      "lost_rows": 0,
+      "lost_teams": 0,
+      "prepare_helped": 1,
+      "prepare_hurt": 3,
+      "commits": 600,
+      "unedited_reserved": 196,
+      "unedited_outside": 1,
+      "publish_keep": {
+        "n": 200,
+        "lower": 195,
+        "ties": 3,
+        "higher": 2,
+        "mean_difference": -2896.8870162471203
+      },
+      "partial_keep": {
+        "n": 132,
+        "lower": 131,
+        "ties": 0,
+        "higher": 1,
+        "mean_difference": -2218.2865589252465
+      },
+      "clear_keep": {
+        "n": 200,
+        "lower": 105,
+        "ties": 74,
+        "higher": 21,
+        "mean_difference": -463.9495861364439
+      },
+      "publish_clear": {
+        "n": 200,
+        "lower": 192,
+        "ties": 3,
+        "higher": 5,
+        "mean_difference": -2432.9374301106764
+      }
+    },
+    "coguard2_g": {
+      "attempts": 609,
+      "guarded": 276,
+      "max_k": 1,
+      "same_snapshot": 104,
+      "saved_attempts": 157,
+      "saved_rows": 161,
+      "saved_teams": 67,
+      "lost_attempts": 0,
+      "lost_rows": 0,
+      "lost_teams": 0,
+      "prepare_helped": 0,
+      "prepare_hurt": 1,
+      "commits": 599,
+      "unedited_reserved": 200,
+      "unedited_outside": 3,
+      "publish_keep": {
+        "n": 199,
+        "lower": 191,
+        "ties": 4,
+        "higher": 4,
+        "mean_difference": -2666.0843303998654
+      },
+      "partial_keep": {
+        "n": 161,
+        "lower": 156,
+        "ties": 1,
+        "higher": 4,
+        "mean_difference": -2653.616193581144
+      },
+      "clear_keep": {
+        "n": 199,
+        "lower": 105,
+        "ties": 69,
+        "higher": 25,
+        "mean_difference": -414.38439203232235
+      },
+      "publish_clear": {
+        "n": 199,
+        "lower": 188,
+        "ties": 5,
+        "higher": 6,
+        "mean_difference": -2251.699938367543
+      }
+    }
+  }
+}
