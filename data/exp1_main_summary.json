@@ -1,0 +1,5569 @@
+{
+  "experiment": "exp1_main",
+  "rows": 7300,
+  "methods": {
+    "atc_resident_rec": 600,
+    "coguard2_g": 600,
+    "coguard2_s": 600,
+    "direct_atomic": 600,
+    "greedy_rec": 600,
+    "lns_rec": 600,
+    "no_update": 600,
+    "occ_retry": 600,
+    "old_edge": 600,
+    "rescue_pause": 600,
+    "rollout_mpc": 100,
+    "static_d": 600,
+    "unit_min": 600
+  },
+  "cells": [
+    {
+      "method": "atc_resident_rec",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2928.13043199243,
+          "median": 2881.5234928006603,
+          "p95": 5263.675850013847
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.49793276752487275,
+          "median": 0.5,
+          "p95": 0.7078571428571429
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 89.57999999999998,
+          "median": 87.99999999999984,
+          "p95": 112.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 7115.156358182951,
+          "median": 6860.124590015401,
+          "p95": 15477.48598153252
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.448580506095212,
+          "median": 0.46153846153846156,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 72.68,
+          "median": 72.5,
+          "p95": 98.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1555.5358173476861,
+          "median": 1406.9721584630893,
+          "p95": 3104.263941130316
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5139805194805195,
+          "median": 0.5,
+          "p95": 0.7652777777777777
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 44.8,
+          "median": 44.0,
+          "p95": 57.55
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.97,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1585.3280086919701,
+          "median": 1112.1392991492369,
+          "p95": 4025.86748677345
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5914350649350648,
+          "median": 0.6333333333333333,
+          "p95": 0.8333333333333334
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 40.92,
+          "median": 43.0,
+          "p95": 55.55
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1039.7570210125077,
+          "median": 895.6097685338034,
+          "p95": 2205.0237065173815
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.46099999999999997,
+          "median": 0.5,
+          "p95": 0.8
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 29.72,
+          "median": 32.0,
+          "p95": 33.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.975,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 461.2118435503957,
+          "median": 328.6469132755195,
+          "p95": 1061.651418471849
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.616,
+          "median": 0.6666666666666666,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 21.38,
+          "median": 22.0,
+          "p95": 32.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9316666666666665,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3129.071835332642,
+          "median": 2882.5526935207017,
+          "p95": 5488.859454439618
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.46972561751973513,
+          "median": 0.474937343358396,
+          "p95": 0.688235294117647
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 114.80645419077044,
+          "median": 113.86555276558346,
+          "p95": 127.9701364576927
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9885714285714287,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3752.1722352764978,
+          "median": 3171.789673469476,
+          "p95": 8030.12646675622
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.417071617924559,
+          "median": 0.39230769230769236,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 85.72495563271379,
+          "median": 83.87128208633692,
+          "p95": 101.87706486804703
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1352.0543403053214,
+          "median": 1251.319375846174,
+          "p95": 2877.6907786673073
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5222020202020201,
+          "median": 0.5555555555555556,
+          "p95": 0.7652777777777777
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 62.67131020707698,
+          "median": 62.63335091701792,
+          "p95": 70.25798050295431
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.987,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 568.8160673015904,
+          "median": 539.1491628497361,
+          "p95": 1550.1167370362311
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6813044733044734,
+          "median": 0.7071428571428571,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 56.81149254659613,
+          "median": 56.88716030697018,
+          "p95": 71.04862660150523
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.99,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 961.8451830072709,
+          "median": 809.2279621128785,
+          "p95": 1968.0225228957956
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.38799999999999996,
+          "median": 0.4,
+          "p95": 0.8874999999999993
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 47.639788205624264,
+          "median": 46.97489376492852,
+          "p95": 53.720231839877165
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9440000000000001,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 321.8589781364003,
+          "median": 215.7059102078216,
+          "p95": 1036.4607704089199
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.7186666666666666,
+          "median": 0.775,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 44.423221178040166,
+          "median": 43.45892978769805,
+          "p95": 55.707283380555815
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8776428571428572,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3058.2252605847516,
+          "median": 2895.933707075719,
+          "p95": 5881.908826408648
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4616207765402812,
+          "median": 0.46029411764705885,
+          "p95": 0.6591666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 118.01417942092614,
+          "median": 117.38901795516384,
+          "p95": 127.05136864269772
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9885714285714287,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3840.6382112215406,
+          "median": 3285.811577975267,
+          "p95": 8365.895774782113
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.40977236772515413,
+          "median": 0.3981900452488688,
+          "p95": 0.6807692307692307
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 93.15398415786849,
+          "median": 93.46160256236632,
+          "p95": 109.95555534572425
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1360.2893045566097,
+          "median": 1293.0272816512302,
+          "p95": 2763.2799000502796
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5052272727272727,
+          "median": 0.5227272727272727,
+          "p95": 0.7272727272727273
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 64.55906510327085,
+          "median": 64.5697568842125,
+          "p95": 73.05235737589643
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.982,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 596.436941762669,
+          "median": 431.2935291749106,
+          "p95": 1692.7883083334937
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6800981240981241,
+          "median": 0.7071428571428571,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 57.41373393623419,
+          "median": 58.15165098508518,
+          "p95": 70.56495641453665
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.995,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 932.1541505900807,
+          "median": 791.7404187544598,
+          "p95": 1990.5271668359032
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.408,
+          "median": 0.4,
+          "p95": 0.8
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 48.030882200144795,
+          "median": 46.885977089212915,
+          "p95": 59.97450988237592
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9421428571428572,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 322.44876351402564,
+          "median": 207.3165230640526,
+          "p95": 943.3692486576757
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.718,
+          "median": 0.775,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 44.771446143788395,
+          "median": 42.580881278490764,
+          "p95": 56.925573858882146
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8781428571428571,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2509.4279160380147,
+          "median": 2331.923921551409,
+          "p95": 3960.9164096363206
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5701244890300617,
+          "median": 0.575187969924812,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 7077.6761163320125,
+          "median": 6439.261035764883,
+          "p95": 14899.587539005934
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5115504025558205,
+          "median": 0.5470085470085471,
+          "p95": 0.6961300309597523
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1208.9153655722473,
+          "median": 1136.998437557963,
+          "p95": 2458.715858388993
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5865656565656566,
+          "median": 0.5916666666666667,
+          "p95": 0.7899999999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.995,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1546.4644471677998,
+          "median": 1186.80633498425,
+          "p95": 4083.968849283139
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6072287157287157,
+          "median": 0.625,
+          "p95": 0.8826388888888889
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 813.8184512410668,
+          "median": 643.4083136130287,
+          "p95": 1851.4257786974283
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6186666666666667,
+          "median": 0.6,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9853333333333333,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 295.04373512646055,
+          "median": 262.7410352164319,
+          "p95": 735.5264203287858
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6983333333333333,
+          "median": 0.75,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9766666666666666,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6132.382518287373,
+          "median": 5868.504092028367,
+          "p95": 9958.821781271394
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4810057880304885,
+          "median": 0.5,
+          "p95": 0.6688157894736841
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 119.66,
+          "median": 119.99999999999993,
+          "p95": 120.00000000000014
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 8041.1708099676725,
+          "median": 7368.703815348039,
+          "p95": 16197.006893685966
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.476035153185308,
+          "median": 0.4852941176470588,
+          "p95": 0.6435897435897434
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 74.02,
+          "median": 73.5,
+          "p95": 92.55
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3133.151317048096,
+          "median": 2839.090611788245,
+          "p95": 5436.855140077147
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5098831168831169,
+          "median": 0.5,
+          "p95": 0.7652777777777777
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 59.66,
+          "median": 60.0,
+          "p95": 60.00000000000014
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.995,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2162.2408802954988,
+          "median": 1621.0299269168318,
+          "p95": 4931.192480431432
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6031082251082251,
+          "median": 0.6,
+          "p95": 0.8562499999999998
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 41.74,
+          "median": 44.0,
+          "p95": 54.099999999999994
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1310.1944094058426,
+          "median": 1071.5233513940466,
+          "p95": 2995.639450016654
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4486666666666666,
+          "median": 0.45,
+          "p95": 0.8183333333333332
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 31.28,
+          "median": 33.0,
+          "p95": 33.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9565714285714286,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 534.2295345239387,
+          "median": 393.7749806140448,
+          "p95": 1414.8501991050264
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6413333333333333,
+          "median": 0.7083333333333333,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 21.54,
+          "median": 21.0,
+          "p95": 32.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.905,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3037.5668122415295,
+          "median": 3005.8325199431347,
+          "p95": 5481.148155734885
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4689364912693087,
+          "median": 0.45,
+          "p95": 0.7339285714285714
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 111.18,
+          "median": 113.50000000000007,
+          "p95": 120.00000000000007
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6978.577527915997,
+          "median": 5712.575419248582,
+          "p95": 16314.322243325872
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4036836546666268,
+          "median": 0.4142156862745098,
+          "p95": 0.6470588235294118
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 87.38,
+          "median": 88.0,
+          "p95": 114.19999999999999
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1427.6595462164032,
+          "median": 1228.7344807467657,
+          "p95": 3028.3390004400753
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4761183261183261,
+          "median": 0.45454545454545453,
+          "p95": 0.7149999999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 55.29999999999999,
+          "median": 57.0,
+          "p95": 60.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.975,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1368.9942985078603,
+          "median": 810.6441638996791,
+          "p95": 3544.143650107767
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5752236652236653,
+          "median": 0.625,
+          "p95": 0.8183333333333332
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 44.1,
+          "median": 44.5,
+          "p95": 58.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 932.0158928196413,
+          "median": 795.232941015828,
+          "p95": 1884.4172951343546
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.3509999999999999,
+          "median": 0.3666666666666667,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 32.2,
+          "median": 33.0,
+          "p95": 33.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9419999999999998,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 286.2493333701089,
+          "median": 176.26545028780902,
+          "p95": 912.9121298782178
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6423333333333333,
+          "median": 0.75,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 22.66,
+          "median": 22.0,
+          "p95": 32.55
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9216666666666665,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 11435.578343512265,
+          "median": 11263.67635553913,
+          "p95": 15581.064196207253
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.19909371579572815,
+          "median": 0.20526315789473684,
+          "p95": 0.33460526315789463
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 27341.764864072924,
+          "median": 25308.715649585065,
+          "p95": 39308.697251828475
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.12329731542966839,
+          "median": 0.09307359307359307,
+          "p95": 0.34642857142857136
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6071.2162978764545,
+          "median": 5666.098475164161,
+          "p95": 10041.629231788207
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.15998989898989896,
+          "median": 0.1534090909090909,
+          "p95": 0.35624999999999984
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6405.772952936899,
+          "median": 6156.961660942571,
+          "p95": 10133.88734825267
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.2060108225108225,
+          "median": 0.2,
+          "p95": 0.4749999999999998
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2368.8014350026283,
+          "median": 2231.301787319897,
+          "p95": 3946.9808439327376
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.21633333333333332,
+          "median": 0.2,
+          "p95": 0.5
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1141.617114165264,
+          "median": 1045.686060874469,
+          "p95": 2130.3223948797986
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.3696666666666666,
+          "median": 0.3333333333333333,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 11220.323639981189,
+          "median": 11044.65055109892,
+          "p95": 15180.126474013177
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.1948831894799387,
+          "median": 0.2,
+          "p95": 0.33460526315789463
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 3.96,
+          "median": 0.0,
+          "p95": 40.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.007190476190476191,
+          "median": 0.0,
+          "p95": 0.06928571428571427
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 8440.244811030925,
+          "median": 7358.735043052515,
+          "p95": 16598.27221921502
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.420382811718725,
+          "median": 0.4201680672268907,
+          "p95": 0.5947058823529412
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 71.64,
+          "median": 71.5,
+          "p95": 87.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7337857142857142,
+          "median": 0.75,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 5414.301735119384,
+          "median": 5117.3338399027925,
+          "p95": 8450.611545574238
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.15728571428571425,
+          "median": 0.13392857142857142,
+          "p95": 0.3333333333333333
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 17.08,
+          "median": 20.0,
+          "p95": 39.55
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.08187678987678985,
+          "median": 0.07142857142857142,
+          "p95": 0.2222222222222222
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2322.659985201798,
+          "median": 1831.9643779785856,
+          "p95": 5575.685435967481
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.488472582972583,
+          "median": 0.5,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 36.519999999999996,
+          "median": 37.0,
+          "p95": 53.099999999999994
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.4918968253968254,
+          "median": 0.5,
+          "p95": 0.75
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1498.006114298508,
+          "median": 1296.07819126417,
+          "p95": 2833.6608779208705
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.3550000000000001,
+          "median": 0.3333333333333333,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 23.64,
+          "median": 25.5,
+          "p95": 33.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.42837662337662336,
+          "median": 0.35416666666666663,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 610.776086032596,
+          "median": 523.404548891262,
+          "p95": 1618.4811761605756
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5576666666666665,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 18.52,
+          "median": 20.0,
+          "p95": 29.549999999999997
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.5586190476190476,
+          "median": 0.5,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 25323.218045941223,
+          "median": 25060.749576406604,
+          "p95": 33593.08285105205
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.11761241163825628,
+          "median": 0.1111111111111111,
+          "p95": 0.21695906432748532
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 4723.711772247277,
+          "median": 4754.550989403851,
+          "p95": 5176.806651176936
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.00841025641025641,
+          "median": 0.0,
+          "p95": 0.06666666666666667
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 9715.894131773419,
+          "median": 9795.499432220771,
+          "p95": 17938.03939332711
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.35419250288754933,
+          "median": 0.3333333333333333,
+          "p95": 0.5662878787878787
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 916.2821263309861,
+          "median": 823.5785663211086,
+          "p95": 1699.9362278380684
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7538095238095238,
+          "median": 0.75,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 9302.659960177096,
+          "median": 9345.85741490158,
+          "p95": 13017.240403711858
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.17266017316017318,
+          "median": 0.15476190476190477,
+          "p95": 0.4795454545454544
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 1770.2133239249963,
+          "median": 1878.7181086796604,
+          "p95": 2130.4061466415824
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.08648384948384948,
+          "median": 0.0,
+          "p95": 0.2857142857142857
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3626.962906449902,
+          "median": 3499.4691370615774,
+          "p95": 7453.348451285635
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4474906204906205,
+          "median": 0.4444444444444444,
+          "p95": 0.7652777777777777
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 625.0621612320812,
+          "median": 640.4682038441866,
+          "p95": 1064.1772220782232
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.5741031746031746,
+          "median": 0.5,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2153.6142062473155,
+          "median": 2127.975207904606,
+          "p95": 3826.809765644134
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.2753333333333333,
+          "median": 0.25,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 325.3410198510997,
+          "median": 287.4508454318889,
+          "p95": 577.7991221020737
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.6383124098124099,
+          "median": 0.6333333333333333,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 762.6750309436505,
+          "median": 564.0750941277703,
+          "p95": 1962.508717258032
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6256666666666666,
+          "median": 0.6666666666666666,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 200.41106660803908,
+          "median": 178.53492753940483,
+          "p95": 430.060043335974
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8056363636363636,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 13993.415360834226,
+          "median": 14333.382110744287,
+          "p95": 18896.907997224527
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.17605710912754255,
+          "median": 0.17647058823529413,
+          "p95": 0.325438596491228
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 2957.0036182339886,
+          "median": 3058.5684283974388,
+          "p95": 3226.8885801205156
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.02346919746919747,
+          "median": 0.0,
+          "p95": 0.09090909090909091
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 8461.636759390165,
+          "median": 7301.467393743595,
+          "p95": 16897.542170209217
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4767000866350712,
+          "median": 0.47058823529411764,
+          "p95": 0.6674922600619194
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 828.6887104763643,
+          "median": 707.2542178764713,
+          "p95": 1321.2769477770332
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8452857142857142,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 5891.4417166195835,
+          "median": 6189.301438775894,
+          "p95": 9353.191179983087
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.2553831168831169,
+          "median": 0.2,
+          "p95": 0.6999999999999998
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 1072.578927604796,
+          "median": 1073.7695068276366,
+          "p95": 1580.0049075044444
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.24868198468198466,
+          "median": 0.16233766233766234,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2668.6465321269957,
+          "median": 2063.5115362189863,
+          "p95": 6489.762296273211
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5295468975468975,
+          "median": 0.5277777777777778,
+          "p95": 0.8083333333333332
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 536.6074994741782,
+          "median": 513.3680649637824,
+          "p95": 854.2869434555669
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.6430562770562771,
+          "median": 0.6,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1659.162169658122,
+          "median": 1589.3854579269096,
+          "p95": 3323.646334563965
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.406,
+          "median": 0.3666666666666667,
+          "p95": 0.8
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 249.71007007823155,
+          "median": 202.88720229434165,
+          "p95": 453.966239414633
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7912857142857144,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 592.2290340566786,
+          "median": 396.2911148048798,
+          "p95": 1660.522183439122
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.65,
+          "median": 0.6666666666666666,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 214.71627451822195,
+          "median": 197.4460953781084,
+          "p95": 401.62330262839777
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8191190476190476,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rollout_mpc",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1473.223985586387,
+          "median": 1352.667638131384,
+          "p95": 2731.8133115170635
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5442568542568543,
+          "median": 0.5454545454545454,
+          "p95": 0.7652777777777777
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 62.705772334221194,
+          "median": 58.36669040714398,
+          "p95": 104.77684687540794
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.9736666666666666,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rollout_mpc",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1454.4931719897502,
+          "median": 1080.508072029632,
+          "p95": 3188.8652303243703
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.6011414141414141,
+          "median": 0.6458333333333333,
+          "p95": 0.8333333333333334
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 50.82892934757185,
+          "median": 48.78854509113147,
+          "p95": 82.69669613157633
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 15233.77975517227,
+          "median": 15423.913804543226,
+          "p95": 19681.035669298813
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.15077774092092977,
+          "median": 0.15789473684210525,
+          "p95": 0.2867647058823529
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 684.3750552759143,
+          "median": 688.7318125221096,
+          "p95": 721.4453167098
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.0031515151515151517,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 8850.724303131447,
+          "median": 7787.226628491779,
+          "p95": 17027.156955351296
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.44065334175628296,
+          "median": 0.458041958041958,
+          "p95": 0.6578431372549018
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 165.31894819161798,
+          "median": 147.686149950518,
+          "p95": 233.82876904498363
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7904285714285715,
+          "median": 0.75,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6651.10030902701,
+          "median": 6716.9296908633605,
+          "p95": 10177.14302071891
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.20864069264069263,
+          "median": 0.19090909090909092,
+          "p95": 0.5999999999999998
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 285.7626633290269,
+          "median": 309.2237217719336,
+          "p95": 352.26992943554416
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.13237462537462538,
+          "median": 0.07417582417582418,
+          "p95": 0.6374999999999993
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2800.787234646366,
+          "median": 2364.5068052214247,
+          "p95": 6317.79474471655
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4888975468975469,
+          "median": 0.5,
+          "p95": 0.7899999999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 134.27503361024722,
+          "median": 140.27278438585813,
+          "p95": 208.83469658554978
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.5870649350649351,
+          "median": 0.5,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1676.047437427126,
+          "median": 1520.8427456643262,
+          "p95": 3085.158703119138
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.39000000000000007,
+          "median": 0.4,
+          "p95": 0.7774999999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 86.83266449998227,
+          "median": 77.95101539370249,
+          "p95": 133.17978361061287
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.738404761904762,
+          "median": 0.75,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 653.7065249726351,
+          "median": 435.30706581818504,
+          "p95": 1544.4584730526249
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.591,
+          "median": 0.55,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 59.59474325535982,
+          "median": 60.383709616108376,
+          "p95": 93.01947239061943
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7882380952380953,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 15141.499694869512,
+          "median": 15238.988389933502,
+          "p95": 19681.035669298813
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.1518888520320409,
+          "median": 0.15789473684210525,
+          "p95": 0.2867647058823529
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 684.268508924456,
+          "median": 688.7318125221096,
+          "p95": 721.4453167098
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.0031515151515151517,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 8850.724303131447,
+          "median": 7787.226628491779,
+          "p95": 17027.156955351296
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.44065334175628296,
+          "median": 0.458041958041958,
+          "p95": 0.6578431372549018
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 165.31894819161798,
+          "median": 147.686149950518,
+          "p95": 233.82876904498363
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7904285714285715,
+          "median": 0.75,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6672.376618324749,
+          "median": 6716.9296908633605,
+          "p95": 10177.14302071891
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.20864069264069263,
+          "median": 0.19090909090909092,
+          "p95": 0.5999999999999998
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 286.25859105165654,
+          "median": 309.2237217719336,
+          "p95": 354.51230123082513
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.1337079587079587,
+          "median": 0.07417582417582418,
+          "p95": 0.6374999999999993
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2791.6513265270896,
+          "median": 2364.5068052214247,
+          "p95": 6317.79474471655
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.49223088023088024,
+          "median": 0.5,
+          "p95": 0.7899999999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 134.15660945032587,
+          "median": 140.27278438585813,
+          "p95": 208.83469658554978
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.5870649350649351,
+          "median": 0.5,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1687.1957476193284,
+          "median": 1520.8427456643262,
+          "p95": 3231.5162913799263
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.38500000000000006,
+          "median": 0.4,
+          "p95": 0.7774999999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 88.26800919763024,
+          "median": 76.76752074886112,
+          "p95": 138.40981822443783
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7198492063492065,
+          "median": 0.75,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "multi_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 654.2654824127966,
+          "median": 488.04535927095526,
+          "p95": 1544.4584730526249
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5923333333333333,
+          "median": 0.6,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 60.64257916657208,
+          "median": 59.848083195722126,
+          "p95": 105.01078831898037
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7807380952380951,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2449.2428147395954,
+          "median": 2303.975665944371,
+          "p95": 4287.236694803211
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.3836904761904762,
+          "median": 0.375,
+          "p95": 0.7339285714285714
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 40.0,
+          "median": 40.0,
+          "p95": 40.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 8104.835579118363,
+          "median": 6257.935274166202,
+          "p95": 21427.077569555102
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.390047619047619,
+          "median": 0.4,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 34.68,
+          "median": 36.5,
+          "p95": 40.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1174.4655828532257,
+          "median": 1099.1544029194263,
+          "p95": 2751.095051159997
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4133333333333333,
+          "median": 0.5,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 20.0,
+          "median": 20.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3028.2195453190648,
+          "median": 2712.664193893469,
+          "p95": 5390.233340591074
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5016666666666666,
+          "median": 0.5,
+          "p95": 0.8874999999999993
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 17.82,
+          "median": 20.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 793.4382982957954,
+          "median": 682.5577104352531,
+          "p95": 1840.4646413057844
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.42,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 10.96,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "atc_resident_rec",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 449.3758016180303,
+          "median": 201.2193104770827,
+          "p95": 1161.7069810805679
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.58,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 9.32,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.98,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2893.331057398749,
+          "median": 2664.930213371551,
+          "p95": 4846.232262264364
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.384047619047619,
+          "median": 0.375,
+          "p95": 0.7142857142857143
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 41.87504514048643,
+          "median": 40.0,
+          "p95": 44.84945752844363
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3540.9908518437674,
+          "median": 1995.7635081087442,
+          "p95": 10325.00968512432
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.29323809523809524,
+          "median": 0.2857142857142857,
+          "p95": 0.6137499999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 43.76222030866772,
+          "median": 43.833678369012915,
+          "p95": 44.84946175131434
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1222.738117600556,
+          "median": 1113.8710721222376,
+          "p95": 2797.6304756349255
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.38166666666666665,
+          "median": 0.5,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 24.448407862669963,
+          "median": 24.730816355716144,
+          "p95": 25.128675931340805
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 837.0538586522448,
+          "median": 249.56419741505565,
+          "p95": 2866.4592382554647
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.48499999999999993,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 24.72857209051218,
+          "median": 24.74327385588299,
+          "p95": 25.128675931340805
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 643.7335863414536,
+          "median": 485.0595575246828,
+          "p95": 1553.2245841911777
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.38,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 15.720896779417883,
+          "median": 15.646560019859452,
+          "p95": 16.376187534877026
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_g",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 354.6449026176524,
+          "median": 88.88763927225173,
+          "p95": 1041.1516652954683
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.66,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 15.720896779417885,
+          "median": 15.646560019859452,
+          "p95": 16.37618753487702
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2955.387918979862,
+          "median": 2665.701678125156,
+          "p95": 5350.510186592264
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.37785714285714284,
+          "median": 0.375,
+          "p95": 0.6741071428571426
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 41.87504514048643,
+          "median": 40.0,
+          "p95": 44.84945752844363
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 4109.731405544115,
+          "median": 2632.5011913203443,
+          "p95": 11793.231604812907
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.2937142857142857,
+          "median": 0.2857142857142857,
+          "p95": 0.6137499999999999
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 43.76222030866772,
+          "median": 43.833678369012915,
+          "p95": 44.84946175131434
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1230.1977896312774,
+          "median": 1101.908946965842,
+          "p95": 2592.7830501731773
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.38166666666666665,
+          "median": 0.41666666666666663,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 24.358776072996726,
+          "median": 24.730816355716144,
+          "p95": 25.128675931340805
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 826.2281253189608,
+          "median": 249.56419741505565,
+          "p95": 2880.660035072458
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.49999999999999994,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 24.72857209051218,
+          "median": 24.74327385588299,
+          "p95": 25.128675931340805
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 590.8652837468192,
+          "median": 439.18364588410793,
+          "p95": 1478.7521014442955
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.39,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 15.720896779417883,
+          "median": 15.646560019859452,
+          "p95": 16.376187534877026
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "coguard2_s",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 348.0790859992251,
+          "median": 88.88763927225173,
+          "p95": 1048.3751268844524
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.67,
+          "median": 0.75,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 15.720896779417885,
+          "median": 15.646560019859452,
+          "p95": 16.37618753487702
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2249.099612162816,
+          "median": 2135.45633670776,
+          "p95": 4307.269655443056
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5338095238095238,
+          "median": 0.5,
+          "p95": 0.8571428571428571
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 8091.8217692757535,
+          "median": 5906.638635860076,
+          "p95": 19550.35856684977
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4684047619047619,
+          "median": 0.5,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1137.1812691698624,
+          "median": 997.4553170613699,
+          "p95": 2650.254332124442
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5466666666666666,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3361.516841549422,
+          "median": 2897.1722574972064,
+          "p95": 5927.9236133035365
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.5166666666666666,
+          "median": 0.5,
+          "p95": 0.8874999999999993
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 753.6302748418192,
+          "median": 681.3790280599881,
+          "p95": 1589.4452568147167
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.53,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "direct_atomic",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 447.18212532575177,
+          "median": 314.14498838436975,
+          "p95": 1155.9679464935152
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.59,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 4232.607701835697,
+          "median": 4023.8977357805625,
+          "p95": 6969.352728875086
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.43797619047619046,
+          "median": 0.375,
+          "p95": 0.7339285714285714
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 40.0,
+          "median": 40.0,
+          "p95": 40.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 9321.984170885806,
+          "median": 8387.07069234405,
+          "p95": 21427.077569555102
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.40469047619047616,
+          "median": 0.4,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 33.9,
+          "median": 35.5,
+          "p95": 39.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2142.4200501601103,
+          "median": 1842.2329059079234,
+          "p95": 4144.221186136481
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4383333333333333,
+          "median": 0.5,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 20.0,
+          "median": 20.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2862.236729966021,
+          "median": 2672.0417567927298,
+          "p95": 5172.564678580462
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.51,
+          "median": 0.5,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 19.6,
+          "median": 20.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 828.2935298951035,
+          "median": 712.1343083398605,
+          "p95": 1914.2173237858688
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.44,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 10.96,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "greedy_rec",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 442.5984301739943,
+          "median": 229.94502902396516,
+          "p95": 1331.6736425231277
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.57,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 10.42,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2465.4396380385133,
+          "median": 2348.47316106011,
+          "p95": 4306.0471855408505
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.3786904761904762,
+          "median": 0.375,
+          "p95": 0.7339285714285714
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 40.0,
+          "median": 40.0,
+          "p95": 40.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 7112.870201797345,
+          "median": 5986.528688217732,
+          "p95": 19577.33044107628
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.32183333333333336,
+          "median": 0.2857142857142857,
+          "p95": 0.6479166666666665
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 37.9,
+          "median": 39.0,
+          "p95": 40.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1147.8656531832978,
+          "median": 1094.254080170716,
+          "p95": 2833.239663290638
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.39833333333333326,
+          "median": 0.5,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 20.0,
+          "median": 20.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1885.7872078682503,
+          "median": 1427.4406561925998,
+          "p95": 5321.341582765899
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.4483333333333333,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 19.92,
+          "median": 20.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 614.0756664026936,
+          "median": 464.19711485059605,
+          "p95": 1504.3570615753406
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.33,
+          "median": 0.0,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 11.0,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "lns_rec",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 300.961563308457,
+          "median": 95.2726060687832,
+          "p95": 945.733247116551
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.66,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 10.48,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6379.152493983633,
+          "median": 6235.97128116959,
+          "p95": 9148.430419534208
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.1326190476190476,
+          "median": 0.125,
+          "p95": 0.269642857142857
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 16735.32914028117,
+          "median": 16552.890266301703,
+          "p95": 24132.987890476878
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.06173809523809524,
+          "median": 0.0,
+          "p95": 0.269642857142857
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3380.122117380772,
+          "median": 3125.157095019302,
+          "p95": 5150.9484133853475
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.11333333333333333,
+          "median": 0.0,
+          "p95": 0.5
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3848.136660771018,
+          "median": 4197.767988558655,
+          "p95": 6453.508267297409
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.15,
+          "median": 0.0,
+          "p95": 0.5
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1274.7635533902185,
+          "median": 1308.181793420681,
+          "p95": 2217.670414745921
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.18,
+          "median": 0.0,
+          "p95": 0.5
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "no_update",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 717.501293610758,
+          "median": 701.6122814378359,
+          "p95": 1421.7538713692759
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.3,
+          "median": 0.25,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 6363.717943878333,
+          "median": 6273.105026458219,
+          "p95": 9148.306523771269
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.1326190476190476,
+          "median": 0.125,
+          "p95": 0.269642857142857
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 0.8,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.01,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 9226.65970301373,
+          "median": 7208.604505620429,
+          "p95": 20209.518736577313
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.29004761904761905,
+          "median": 0.2857142857142857,
+          "p95": 0.539285714285714
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 32.6,
+          "median": 35.0,
+          "p95": 38.55
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.6206666666666667,
+          "median": 0.5,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3169.763262919693,
+          "median": 2970.3731189229043,
+          "p95": 5086.553202023588
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.13333333333333333,
+          "median": 0.0,
+          "p95": 0.5
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 4.0,
+          "median": 0.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.09133333333333332,
+          "median": 0.0,
+          "p95": 0.4249999999999995
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 2686.416482327944,
+          "median": 2666.6630718010456,
+          "p95": 5357.0834395072725
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.24666666666666665,
+          "median": 0.25,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 13.42,
+          "median": 18.0,
+          "p95": 20.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.26233333333333336,
+          "median": 0.25,
+          "p95": 0.5
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 877.8427875190876,
+          "median": 823.4402236162919,
+          "p95": 1837.521078541607
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.32,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 8.56,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.5206666666666666,
+          "median": 0.41666666666666663,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "occ_retry",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 450.1234605119701,
+          "median": 270.04146971882227,
+          "p95": 1331.6736425231277
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.46,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 8.18,
+          "median": 11.0,
+          "p95": 11.0
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.5496666666666666,
+          "median": 0.5,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 10740.837358025301,
+          "median": 10791.865281768572,
+          "p95": 13771.595319645598
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.08333333333333331,
+          "median": 0.125,
+          "p95": 0.25
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 1811.2017739145388,
+          "median": 1806.0049364583751,
+          "p95": 1907.8201050153748
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 10259.18303677978,
+          "median": 9043.398045543503,
+          "p95": 23283.86173689121
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.1774047619047619,
+          "median": 0.16666666666666666,
+          "p95": 0.42857142857142855
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 536.4060735102076,
+          "median": 374.7536550173593,
+          "p95": 1336.3480589804142
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.6823333333333332,
+          "median": 0.75,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 4477.793227459843,
+          "median": 4410.204205247739,
+          "p95": 7236.132176754887
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.09833333333333333,
+          "median": 0.0,
+          "p95": 0.5
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 679.1073231159847,
+          "median": 707.1739249124232,
+          "p95": 775.2075681042024
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.065,
+          "median": 0.0,
+          "p95": 0.6624999999999979
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3532.8303636733353,
+          "median": 3520.835627742009,
+          "p95": 6586.921767280558
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.21166666666666667,
+          "median": 0.0,
+          "p95": 0.7124999999999997
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 456.80443245232925,
+          "median": 521.9634530467165,
+          "p95": 715.2858383125573
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.3686666666666667,
+          "median": 0.225,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 1019.3981723814572,
+          "median": 999.0302968101607,
+          "p95": 2211.729924519404
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.37,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 125.3795293652354,
+          "median": 75.52850411985743,
+          "p95": 344.09351528546864
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7856666666666666,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "old_edge",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 532.1719031660296,
+          "median": 340.9784890277982,
+          "p95": 1524.930886607695
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.53,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 116.77919810155701,
+          "median": 77.6703109180369,
+          "p95": 255.15330372366213
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7273333333333334,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 7114.19778692254,
+          "median": 7046.652914590779,
+          "p95": 9312.413227497205
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.11976190476190475,
+          "median": 0.125,
+          "p95": 0.2857142857142857
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 996.9501571637165,
+          "median": 1026.5271356601845,
+          "p95": 1078.7748737574186
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.04,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 9705.194687610827,
+          "median": 8398.633999911139,
+          "p95": 22224.896014733353
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.3773333333333333,
+          "median": 0.375,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 337.0236942262082,
+          "median": 233.40823007456947,
+          "p95": 860.851298518023
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8190000000000001,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3291.2811880573586,
+          "median": 3196.3964975609706,
+          "p95": 5333.258084454343
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.19833333333333333,
+          "median": 0.0,
+          "p95": 0.7124999999999997
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 420.9094541091851,
+          "median": 499.0060966984799,
+          "p95": 561.3591382245082
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.24700000000000003,
+          "median": 0.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3281.942109275976,
+          "median": 3125.2307662872126,
+          "p95": 5379.072920077775
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.33333333333333326,
+          "median": 0.3333333333333333,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 309.62609872743735,
+          "median": 303.5805648776422,
+          "p95": 554.7826468293291
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.48866666666666675,
+          "median": 0.3333333333333333,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 884.969401900562,
+          "median": 919.6443709956102,
+          "p95": 1823.9514433059542
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.44,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 85.9688504802716,
+          "median": 62.24127713807124,
+          "p95": 241.50715076379433
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8906666666666666,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "rescue_pause",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 501.9573928038847,
+          "median": 368.39568635669366,
+          "p95": 1401.3637301529316
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.56,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 101.0408721707882,
+          "median": 66.20965303853136,
+          "p95": 243.5874559811124
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7706666666666666,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 7319.777038103221,
+          "median": 7190.058897274926,
+          "p95": 10267.738603916576
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.1094047619047619,
+          "median": 0.125,
+          "p95": 0.25
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 231.29125626023995,
+          "median": 233.91876514507214,
+          "p95": 245.98184585281535
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.025,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 9823.02671232103,
+          "median": 8472.776362694616,
+          "p95": 22145.50800643755
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.32221428571428573,
+          "median": 0.2857142857142857,
+          "p95": 0.5871428571428571
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 89.36949388600858,
+          "median": 75.6605792443846,
+          "p95": 171.52048304330455
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.765,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3690.117205466705,
+          "median": 3860.5006911908217,
+          "p95": 5303.654778694394
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.15166666666666667,
+          "median": 0.0,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 99.83967222155322,
+          "median": 108.64074358827887,
+          "p95": 119.03981623904939
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.15,
+          "median": 0.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3055.410645294069,
+          "median": 2867.309273516905,
+          "p95": 5945.987510537572
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.29833333333333334,
+          "median": 0.3333333333333333,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 82.83493272208361,
+          "median": 96.32286914186922,
+          "p95": 129.46961868943052
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.4303333333333333,
+          "median": 0.25,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 913.3547948520896,
+          "median": 930.8121783607432,
+          "p95": 1651.77903543349
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.42,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 33.24600279249058,
+          "median": 25.956213596373228,
+          "p95": 76.58812437438655
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8446666666666667,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "static_d",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 551.8128364335045,
+          "median": 467.7649719489888,
+          "p95": 1557.9469545346744
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.53,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 31.219252729052506,
+          "median": 26.22523434980213,
+          "p95": 62.51655233908899
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7490000000000001,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "large",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 7319.777038103221,
+          "median": 7190.058897274926,
+          "p95": 10267.738603916576
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.1094047619047619,
+          "median": 0.125,
+          "p95": 0.25
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 231.29125626023995,
+          "median": 233.91876514507214,
+          "p95": 245.98184585281535
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.025,
+          "median": 0.0,
+          "p95": 0.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "large",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 9823.02671232103,
+          "median": 8472.776362694616,
+          "p95": 22145.50800643755
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.32221428571428573,
+          "median": 0.2857142857142857,
+          "p95": 0.5871428571428571
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 89.36949388600858,
+          "median": 75.6605792443846,
+          "p95": 171.52048304330455
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.765,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "medium",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3690.117205466705,
+          "median": 3860.5006911908217,
+          "p95": 5303.654778694394
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.15166666666666667,
+          "median": 0.0,
+          "p95": 0.6666666666666666
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 99.83967222155322,
+          "median": 108.64074358827887,
+          "p95": 119.03981623904939
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.15,
+          "median": 0.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "medium",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 3051.5440294962214,
+          "median": 2867.309273516905,
+          "p95": 5945.987510537572
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.29833333333333334,
+          "median": 0.3333333333333333,
+          "p95": 0.75
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 82.83493272208361,
+          "median": 96.32286914186922,
+          "p95": 129.46961868943052
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.4303333333333333,
+          "median": 0.25,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "small",
+      "topology": "balanced",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 901.8996585251986,
+          "median": 909.4131680419243,
+          "p95": 1651.77903543349
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.43,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 33.24600279249058,
+          "median": 25.956213596373228,
+          "p95": 76.58812437438655
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.8446666666666667,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    },
+    {
+      "method": "unit_min",
+      "size": "small",
+      "topology": "hub",
+      "disturbance": "single_wave",
+      "c": 0.55,
+      "w_wait": 0.85,
+      "tail": "bounded",
+      "drop": 0.0,
+      "clock": 0.0,
+      "episodes": 50,
+      "metrics": {
+        "WT": {
+          "n": 50,
+          "mean": 559.1359783321147,
+          "median": 467.7649719489888,
+          "p95": 1557.9469545346744
+        },
+        "urgent_on_time_rate": {
+          "n": 50,
+          "mean": 0.54,
+          "median": 0.5,
+          "p95": 1.0
+        },
+        "RT_total": {
+          "n": 50,
+          "mean": 31.12814004379168,
+          "median": 26.22523434980213,
+          "p95": 62.51655233908899
+        },
+        "commit_rate": {
+          "n": 50,
+          "mean": 0.7440000000000001,
+          "median": 1.0,
+          "p95": 1.0
+        }
+      }
+    }
+  ]
+}

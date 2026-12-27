@@ -1,0 +1,1 @@
+Adaptive candidates {"action_changes": 0, "candidates": 5700, "different_limits": 5700, "different_membership": 0, "different_uncovered": 0, "episodes": 1240, "gate_cover": 0, "incomplete_at_full_precision": 5, "incomplete_cover_chosen": 0, "issued_cover_mode": 0, "issued_positive_count": 1549, "missed_rows": 6, "positive_guard_count_on_miss": 0}

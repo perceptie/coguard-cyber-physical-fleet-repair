@@ -1,0 +1,2017 @@
+{
+  "difference": "policy minus reference",
+  "draws": 10000,
+  "exp1_main": {
+    "atc_check": 12,
+    "audit_sha256": "d51ee67cbb6a3476c0660e4449382c94bfd8c407523150f9920d89fa7e6d4956",
+    "groups": {
+      "large.balanced.multi_wave": {
+        "calendar": {
+          "RT_total": 133.50559995559018,
+          "WT": 3374.402473545767,
+          "commit_rate": 0.9857142857142857,
+          "urgent_on_time_rate": 0.48497358128627477
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 49,
+            "blocks_tied": 0,
+            "diff": -18.69914576481974,
+            "hi": -16.575038772430513,
+            "lo": -20.610291089888843,
+            "mean": 114.80645419077044,
+            "pairs_lower": 49,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 28,
+            "blocks_tied": 0,
+            "diff": -245.33063821312507,
+            "hi": -20.90044288255766,
+            "lo": -476.44683452333857,
+            "mean": 3129.071835332642,
+            "pairs_lower": 28,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 49,
+            "diff": 0.002857142857142857,
+            "hi": 0.00857142857142857,
+            "lo": 0.0,
+            "mean": 0.9885714285714287,
+            "pairs_lower": 0,
+            "pairs_tied": 49
+          },
+          "different_urgent_counts": 25,
+          "urgent_on_time_rate": {
+            "blocks_lower": 25,
+            "blocks_tied": 9,
+            "diff": -0.01524796376653962,
+            "hi": 0.002773693875783656,
+            "lo": -0.03330056363055589,
+            "mean": 0.46972561751973513,
+            "pairs_lower": 25,
+            "pairs_tied": 9
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 49,
+            "blocks_tied": 0,
+            "diff": -15.491420534664028,
+            "hi": -13.152654801526667,
+            "lo": -17.54980036645414,
+            "mean": 118.01417942092615,
+            "pairs_lower": 49,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 34,
+            "blocks_tied": 0,
+            "diff": -316.1772129610157,
+            "hi": -89.66085889765111,
+            "lo": -538.2796278623425,
+            "mean": 3058.2252605847516,
+            "pairs_lower": 34,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 49,
+            "diff": 0.002857142857142857,
+            "hi": 0.00857142857142857,
+            "lo": 0.0,
+            "mean": 0.9885714285714287,
+            "pairs_lower": 0,
+            "pairs_tied": 49
+          },
+          "different_urgent_counts": 26,
+          "urgent_on_time_rate": {
+            "blocks_lower": 28,
+            "blocks_tied": 6,
+            "diff": -0.0233528047459936,
+            "hi": -0.004190462253175127,
+            "lo": -0.04391719338453084,
+            "mean": 0.46162077654028116,
+            "pairs_lower": 28,
+            "pairs_tied": 6
+          }
+        },
+        "pairs": 50
+      },
+      "large.balanced.single_wave": {
+        "calendar": {
+          "RT_total": 44.64222030866773,
+          "WT": 3038.1064379202912,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.3970238095238095
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 30,
+            "blocks_tied": 20,
+            "diff": -2.7671751681812964,
+            "hi": -2.1300315959847307,
+            "lo": -3.4079977436474445,
+            "mean": 41.87504514048643,
+            "pairs_lower": 30,
+            "pairs_tied": 20
+          },
+          "WT": {
+            "blocks_lower": 29,
+            "blocks_tied": 0,
+            "diff": -144.77538052154222,
+            "hi": 123.71639967652146,
+            "lo": -396.4894834404939,
+            "mean": 2893.331057398749,
+            "pairs_lower": 29,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 16,
+            "blocks_tied": 24,
+            "diff": -0.012976190476190474,
+            "hi": 0.014880952380952382,
+            "lo": -0.04023809523809524,
+            "mean": 0.384047619047619,
+            "pairs_lower": 16,
+            "pairs_tied": 24
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 30,
+            "blocks_tied": 20,
+            "diff": -2.7671751681812964,
+            "hi": -2.1300315959847307,
+            "lo": -3.4079977436474445,
+            "mean": 41.87504514048643,
+            "pairs_lower": 30,
+            "pairs_tied": 20
+          },
+          "WT": {
+            "blocks_lower": 27,
+            "blocks_tied": 0,
+            "diff": -82.71851894042953,
+            "hi": 210.8403665480843,
+            "lo": -374.2497552273388,
+            "mean": 2955.387918979862,
+            "pairs_lower": 27,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 16,
+            "blocks_tied": 25,
+            "diff": -0.01916666666666667,
+            "hi": 0.006074404761904719,
+            "lo": -0.0444047619047619,
+            "mean": 0.37785714285714284,
+            "pairs_lower": 16,
+            "pairs_tied": 25
+          }
+        },
+        "pairs": 50
+      },
+      "large.hub.multi_wave": {
+        "calendar": {
+          "RT_total": 126.66666092600319,
+          "WT": 3077.105005396571,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.4306700868790652
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -40.94170529328939,
+            "hi": -38.50317218117877,
+            "lo": -43.336404171652056,
+            "mean": 85.72495563271379,
+            "pairs_lower": 50,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 19,
+            "blocks_tied": 0,
+            "diff": 675.0672298799269,
+            "hi": 1242.5761282373624,
+            "lo": 159.7183183504317,
+            "mean": 3752.1722352764978,
+            "pairs_lower": 19,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 4,
+          "urgent_on_time_rate": {
+            "blocks_lower": 18,
+            "blocks_tied": 18,
+            "diff": -0.013598468954506109,
+            "hi": 0.015637472952314276,
+            "lo": -0.043492522634744006,
+            "mean": 0.41707161792455905,
+            "pairs_lower": 18,
+            "pairs_tied": 18
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -33.51267676813471,
+            "hi": -31.019002910173562,
+            "lo": -36.061379576048495,
+            "mean": 93.15398415786848,
+            "pairs_lower": 50,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 17,
+            "blocks_tied": 0,
+            "diff": 763.5332058249696,
+            "hi": 1382.0396061064973,
+            "lo": 179.691491001171,
+            "mean": 3840.6382112215406,
+            "pairs_lower": 17,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 5,
+          "urgent_on_time_rate": {
+            "blocks_lower": 19,
+            "blocks_tied": 18,
+            "diff": -0.0208977191539111,
+            "hi": 0.003273783053891411,
+            "lo": -0.04664132268874917,
+            "mean": 0.40977236772515413,
+            "pairs_lower": 19,
+            "pairs_tied": 18
+          }
+        },
+        "pairs": 50
+      },
+      "large.hub.single_wave": {
+        "calendar": {
+          "RT_total": 43.80222030866773,
+          "WT": 2670.0192666406924,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.2660238095238095
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 2,
+            "blocks_tied": 48,
+            "diff": -0.04,
+            "hi": 0.0,
+            "lo": -0.1,
+            "mean": 43.76222030866773,
+            "pairs_lower": 2,
+            "pairs_tied": 48
+          },
+          "WT": {
+            "blocks_lower": 17,
+            "blocks_tied": 0,
+            "diff": 870.9715852030755,
+            "hi": 2037.0599804214235,
+            "lo": -134.28241028962904,
+            "mean": 3540.9908518437674,
+            "pairs_lower": 17,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 11,
+            "blocks_tied": 23,
+            "diff": 0.027214285714285715,
+            "hi": 0.07661964285714286,
+            "lo": -0.02340654761904761,
+            "mean": 0.29323809523809524,
+            "pairs_lower": 11,
+            "pairs_tied": 23
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 2,
+            "blocks_tied": 48,
+            "diff": -0.04,
+            "hi": 0.0,
+            "lo": -0.1,
+            "mean": 43.76222030866773,
+            "pairs_lower": 2,
+            "pairs_tied": 48
+          },
+          "WT": {
+            "blocks_lower": 14,
+            "blocks_tied": 0,
+            "diff": 1439.7121389034219,
+            "hi": 2300.738432951023,
+            "lo": 591.4537801438344,
+            "mean": 4109.731405544114,
+            "pairs_lower": 14,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 9,
+            "blocks_tied": 26,
+            "diff": 0.02769047619047619,
+            "hi": 0.07442857142857143,
+            "lo": -0.02033333333333333,
+            "mean": 0.2937142857142857,
+            "pairs_lower": 9,
+            "pairs_tied": 26
+          }
+        },
+        "pairs": 50
+      },
+      "medium.balanced.multi_wave": {
+        "calendar": {
+          "RT_total": 73.82614496889667,
+          "WT": 1380.3492327481924,
+          "commit_rate": 0.987,
+          "urgent_on_time_rate": 0.5313679653679654
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 46,
+            "blocks_tied": 1,
+            "diff": -11.154834761819691,
+            "hi": -9.515398596765985,
+            "lo": -12.681434890716963,
+            "mean": 62.67131020707698,
+            "pairs_lower": 46,
+            "pairs_tied": 1
+          },
+          "WT": {
+            "blocks_lower": 28,
+            "blocks_tied": 0,
+            "diff": -28.294892442871106,
+            "hi": 66.13206942306114,
+            "lo": -114.62502439846574,
+            "mean": 1352.0543403053214,
+            "pairs_lower": 28,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 2,
+            "blocks_tied": 46,
+            "diff": 0.0,
+            "hi": 0.026000000000000002,
+            "lo": -0.026000000000000002,
+            "mean": 0.987,
+            "pairs_lower": 2,
+            "pairs_tied": 46
+          },
+          "different_urgent_counts": 9,
+          "urgent_on_time_rate": {
+            "blocks_lower": 18,
+            "blocks_tied": 15,
+            "diff": -0.009165945165945157,
+            "hi": 0.02140059523809524,
+            "lo": -0.04003465007215006,
+            "mean": 0.5222020202020201,
+            "pairs_lower": 18,
+            "pairs_tied": 15
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 45,
+            "blocks_tied": 0,
+            "diff": -9.26707986562581,
+            "hi": -7.826310344570593,
+            "lo": -10.592044046658911,
+            "mean": 64.55906510327085,
+            "pairs_lower": 45,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 26,
+            "blocks_tied": 0,
+            "diff": -20.05992819158272,
+            "hi": 84.68142598472089,
+            "lo": -120.62813748161979,
+            "mean": 1360.2893045566097,
+            "pairs_lower": 26,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 3,
+            "blocks_tied": 45,
+            "diff": -0.005,
+            "hi": 0.023,
+            "lo": -0.033,
+            "mean": 0.982,
+            "pairs_lower": 3,
+            "pairs_tied": 45
+          },
+          "different_urgent_counts": 11,
+          "urgent_on_time_rate": {
+            "blocks_lower": 21,
+            "blocks_tied": 13,
+            "diff": -0.02614069264069264,
+            "hi": 0.007551966089466077,
+            "lo": -0.06011147186147187,
+            "mean": 0.5052272727272727,
+            "pairs_lower": 21,
+            "pairs_tied": 13
+          }
+        },
+        "pairs": 50
+      },
+      "medium.balanced.single_wave": {
+        "calendar": {
+          "RT_total": 24.728572090512174,
+          "WT": 1185.1732303320987,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.3983333333333334
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 3,
+            "blocks_tied": 47,
+            "diff": -0.280164227842218,
+            "hi": 0.0,
+            "lo": -0.6458783795810015,
+            "mean": 24.44840786266996,
+            "pairs_lower": 3,
+            "pairs_tied": 47
+          },
+          "WT": {
+            "blocks_lower": 22,
+            "blocks_tied": 0,
+            "diff": 37.56488726845741,
+            "hi": 127.23607910244156,
+            "lo": -47.677232565965944,
+            "mean": 1222.738117600556,
+            "pairs_lower": 22,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 8,
+            "blocks_tied": 36,
+            "diff": -0.016666666666666666,
+            "hi": 0.025,
+            "lo": -0.05833333333333333,
+            "mean": 0.38166666666666665,
+            "pairs_lower": 8,
+            "pairs_tied": 36
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 4,
+            "blocks_tied": 46,
+            "diff": -0.3697960175154573,
+            "hi": -0.08898643052554292,
+            "lo": -0.7430285416598921,
+            "mean": 24.35877607299672,
+            "pairs_lower": 4,
+            "pairs_tied": 46
+          },
+          "WT": {
+            "blocks_lower": 25,
+            "blocks_tied": 1,
+            "diff": 45.0245592991785,
+            "hi": 154.93946913731915,
+            "lo": -60.59111431871435,
+            "mean": 1230.1977896312774,
+            "pairs_lower": 25,
+            "pairs_tied": 1
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 9,
+            "blocks_tied": 34,
+            "diff": -0.016666666666666666,
+            "hi": 0.025,
+            "lo": -0.06166666666666666,
+            "mean": 0.38166666666666665,
+            "pairs_lower": 9,
+            "pairs_tied": 34
+          }
+        },
+        "pairs": 50
+      },
+      "medium.hub.multi_wave": {
+        "calendar": {
+          "RT_total": 71.49913037949828,
+          "WT": 728.9873224814582,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.6504704184704185
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 49,
+            "blocks_tied": 0,
+            "diff": -14.687637832902155,
+            "hi": -12.706328890332472,
+            "lo": -16.65233279114415,
+            "mean": 56.81149254659613,
+            "pairs_lower": 49,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 31,
+            "blocks_tied": 5,
+            "diff": -160.17125517986776,
+            "hi": -36.90361814154154,
+            "lo": -291.481880416539,
+            "mean": 568.8160673015905,
+            "pairs_lower": 31,
+            "pairs_tied": 5
+          },
+          "commit_rate": {
+            "blocks_lower": 1,
+            "blocks_tied": 49,
+            "diff": -0.01,
+            "hi": 0.0,
+            "lo": -0.03,
+            "mean": 0.99,
+            "pairs_lower": 1,
+            "pairs_tied": 49
+          },
+          "different_urgent_counts": 2,
+          "urgent_on_time_rate": {
+            "blocks_lower": 10,
+            "blocks_tied": 20,
+            "diff": 0.030834054834054835,
+            "hi": 0.07206608946608946,
+            "lo": -0.009586291486291485,
+            "mean": 0.6813044733044733,
+            "pairs_lower": 10,
+            "pairs_tied": 20
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 49,
+            "blocks_tied": 0,
+            "diff": -14.085396443264099,
+            "hi": -12.075682932028105,
+            "lo": -16.11976708521625,
+            "mean": 57.41373393623419,
+            "pairs_lower": 49,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 30,
+            "blocks_tied": 5,
+            "diff": -132.55038071878914,
+            "hi": -2.4216881558629524,
+            "lo": -273.5757521020194,
+            "mean": 596.436941762669,
+            "pairs_lower": 30,
+            "pairs_tied": 5
+          },
+          "commit_rate": {
+            "blocks_lower": 1,
+            "blocks_tied": 49,
+            "diff": -0.005,
+            "hi": 0.0,
+            "lo": -0.015,
+            "mean": 0.995,
+            "pairs_lower": 1,
+            "pairs_tied": 49
+          },
+          "different_urgent_counts": 3,
+          "urgent_on_time_rate": {
+            "blocks_lower": 9,
+            "blocks_tied": 22,
+            "diff": 0.029627705627705628,
+            "hi": 0.07083445165945165,
+            "lo": -0.009825288600288596,
+            "mean": 0.6800981240981241,
+            "pairs_lower": 9,
+            "pairs_tied": 22
+          }
+        },
+        "pairs": 50
+      },
+      "medium.hub.single_wave": {
+        "calendar": {
+          "RT_total": 24.728572090512174,
+          "WT": 1857.8375500577686,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.4766666666666666
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 24.728572090512174,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "WT": {
+            "blocks_lower": 33,
+            "blocks_tied": 1,
+            "diff": -1020.7836914055238,
+            "hi": -488.3718017953917,
+            "lo": -1608.2867312342282,
+            "mean": 837.0538586522448,
+            "pairs_lower": 33,
+            "pairs_tied": 1
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 7,
+            "blocks_tied": 36,
+            "diff": 0.008333333333333333,
+            "hi": 0.05833333333333334,
+            "lo": -0.04,
+            "mean": 0.485,
+            "pairs_lower": 7,
+            "pairs_tied": 36
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 24.728572090512174,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "WT": {
+            "blocks_lower": 31,
+            "blocks_tied": 1,
+            "diff": -1031.6094247388078,
+            "hi": -444.5328835886374,
+            "lo": -1653.5416572583065,
+            "mean": 826.2281253189608,
+            "pairs_lower": 31,
+            "pairs_tied": 1
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 6,
+            "blocks_tied": 35,
+            "diff": 0.02333333333333333,
+            "hi": 0.07333333333333333,
+            "lo": -0.02666666666666667,
+            "mean": 0.5,
+            "pairs_lower": 6,
+            "pairs_tied": 35
+          }
+        },
+        "pairs": 50
+      },
+      "multi_wave": {
+        "calendar": {
+          "RT_total": 83.36923431780775,
+          "WT": 1627.4249633142317,
+          "commit_rate": 0.9608492063492063,
+          "urgent_on_time_rate": 0.5465247864450651
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -14.68969732433746,
+            "hi": -13.958869765328913,
+            "lo": -15.390715966000093,
+            "mean": 68.6795369934703,
+            "pairs_lower": 242,
+            "pairs_tied": 12
+          },
+          "WT": {
+            "blocks_lower": 18,
+            "blocks_tied": 0,
+            "diff": 53.544809912388764,
+            "hi": 168.47424193326663,
+            "lo": -55.600383832934874,
+            "mean": 1680.9697732266206,
+            "pairs_lower": 148,
+            "pairs_tied": 5
+          },
+          "commit_rate": {
+            "blocks_lower": 20,
+            "blocks_tied": 14,
+            "diff": 0.003686507936507936,
+            "hi": 0.019091567460317458,
+            "lo": -0.011401388888888885,
+            "mean": 0.9645357142857143,
+            "pairs_lower": 24,
+            "pairs_tied": 254
+          },
+          "different_urgent_counts": 53,
+          "urgent_on_time_rate": {
+            "blocks_lower": 30,
+            "blocks_tied": 0,
+            "diff": -0.013696387175489343,
+            "hi": 0.004900237350082548,
+            "lo": -0.032636302129529685,
+            "mean": 0.5328283992695757,
+            "pairs_lower": 103,
+            "pairs_tied": 109
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -12.378685824102277,
+            "hi": -11.52396311941801,
+            "lo": -13.16318864744735,
+            "mean": 70.99054849370548,
+            "pairs_lower": 241,
+            "pairs_tied": 15
+          },
+          "WT": {
+            "blocks_lower": 26,
+            "blocks_tied": 0,
+            "diff": 57.60714205738113,
+            "hi": 189.86329286257867,
+            "lo": -62.13099138633452,
+            "mean": 1685.032105371613,
+            "pairs_lower": 151,
+            "pairs_tied": 5
+          },
+          "commit_rate": {
+            "blocks_lower": 17,
+            "blocks_tied": 17,
+            "diff": 0.003460317460317461,
+            "hi": 0.018913293650793642,
+            "lo": -0.012048214285714284,
+            "mean": 0.9643095238095238,
+            "pairs_lower": 23,
+            "pairs_tied": 256
+          },
+          "different_urgent_counts": 63,
+          "urgent_on_time_rate": {
+            "blocks_lower": 28,
+            "blocks_tied": 1,
+            "diff": -0.01607169626325973,
+            "hi": 0.0040230318772501335,
+            "lo": -0.03627709793932704,
+            "mean": 0.5304530901818054,
+            "pairs_lower": 107,
+            "pairs_tied": 104
+          }
+        },
+        "pairs": 300
+      },
+      "single_wave": {
+        "calendar": {
+          "RT_total": 28.223896392865928,
+          "WT": 1608.0403126256874,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.4413412698412698
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 33,
+            "blocks_tied": 17,
+            "diff": -0.5145565660039191,
+            "hi": -0.4037352838584604,
+            "lo": -0.6246243034219613,
+            "mean": 27.70933982686201,
+            "pairs_lower": 35,
+            "pairs_tied": 265
+          },
+          "WT": {
+            "blocks_lower": 26,
+            "blocks_tied": 0,
+            "diff": -25.958250216616733,
+            "hi": 206.70103049151714,
+            "lo": -236.6062558211168,
+            "mean": 1582.0820624090707,
+            "pairs_lower": 139,
+            "pairs_tied": 4
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 300
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 24,
+            "blocks_tied": 5,
+            "diff": -0.010682539682539682,
+            "hi": 0.011936706349206346,
+            "lo": -0.03207628968253969,
+            "mean": 0.43065873015873013,
+            "pairs_lower": 56,
+            "pairs_tied": 196
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 34,
+            "blocks_tied": 16,
+            "diff": -0.5294951976161255,
+            "hi": -0.4203127365064893,
+            "lo": -0.6367390970634442,
+            "mean": 27.694401195249807,
+            "pairs_lower": 36,
+            "pairs_tied": 264
+          },
+          "WT": {
+            "blocks_lower": 20,
+            "blocks_tied": 0,
+            "diff": 68.707955577689,
+            "hi": 262.7339644686033,
+            "lo": -133.13437799569732,
+            "mean": 1676.7482682033765,
+            "pairs_lower": 136,
+            "pairs_tied": 5
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 300
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 24,
+            "blocks_tied": 2,
+            "diff": -0.005801587301587302,
+            "hi": 0.014044841269841254,
+            "lo": -0.026472817460317457,
+            "mean": 0.43553968253968256,
+            "pairs_lower": 51,
+            "pairs_tied": 201
+          }
+        },
+        "pairs": 300
+      },
+      "small.balanced.multi_wave": {
+        "calendar": {
+          "RT_total": 46.53492799051138,
+          "WT": 973.2903111518233,
+          "commit_rate": 0.9296666666666666,
+          "urgent_on_time_rate": 0.4143333333333333
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 15,
+            "blocks_tied": 11,
+            "diff": 1.10486021511288,
+            "hi": 2.5070349516424155,
+            "lo": -0.31239868152664685,
+            "mean": 47.63978820562426,
+            "pairs_lower": 15,
+            "pairs_tied": 11
+          },
+          "WT": {
+            "blocks_lower": 26,
+            "blocks_tied": 0,
+            "diff": -11.445128144552239,
+            "hi": 128.70282001731428,
+            "lo": -152.89334070697277,
+            "mean": 961.845183007271,
+            "pairs_lower": 26,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 6,
+            "blocks_tied": 35,
+            "diff": 0.014333333333333335,
+            "hi": 0.056333333333333326,
+            "lo": -0.02767499999999999,
+            "mean": 0.9440000000000001,
+            "pairs_lower": 6,
+            "pairs_tied": 35
+          },
+          "different_urgent_counts": 4,
+          "urgent_on_time_rate": {
+            "blocks_lower": 17,
+            "blocks_tied": 19,
+            "diff": -0.026333333333333334,
+            "hi": 0.040999999999999995,
+            "lo": -0.09466666666666666,
+            "mean": 0.38799999999999996,
+            "pairs_lower": 17,
+            "pairs_tied": 19
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 15,
+            "blocks_tied": 14,
+            "diff": 1.495954209633429,
+            "hi": 3.287762299764016,
+            "lo": -0.20876491680154674,
+            "mean": 48.03088220014481,
+            "pairs_lower": 15,
+            "pairs_tied": 14
+          },
+          "WT": {
+            "blocks_lower": 26,
+            "blocks_tied": 0,
+            "diff": -41.13616056174249,
+            "hi": 74.58228139254868,
+            "lo": -162.38747053764425,
+            "mean": 932.1541505900807,
+            "pairs_lower": 26,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 6,
+            "blocks_tied": 36,
+            "diff": 0.012476190476190481,
+            "hi": 0.06481190476190474,
+            "lo": -0.04000357142857142,
+            "mean": 0.9421428571428571,
+            "pairs_lower": 6,
+            "pairs_tied": 36
+          },
+          "different_urgent_counts": 7,
+          "urgent_on_time_rate": {
+            "blocks_lower": 16,
+            "blocks_tied": 16,
+            "diff": -0.006333333333333331,
+            "hi": 0.05800000000000001,
+            "lo": -0.071675,
+            "mean": 0.408,
+            "pairs_lower": 16,
+            "pairs_tied": 16
+          }
+        },
+        "pairs": 50
+      },
+      "small.balanced.single_wave": {
+        "calendar": {
+          "RT_total": 15.720896779417883,
+          "WT": 576.0423834800506,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.41
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 15.720896779417883,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "WT": {
+            "blocks_lower": 21,
+            "blocks_tied": 0,
+            "diff": 67.69120286140289,
+            "hi": 156.55220177016395,
+            "lo": -16.793466741732097,
+            "mean": 643.7335863414535,
+            "pairs_lower": 21,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 7,
+            "blocks_tied": 39,
+            "diff": -0.03,
+            "hi": 0.03,
+            "lo": -0.09,
+            "mean": 0.38,
+            "pairs_lower": 7,
+            "pairs_tied": 39
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 15.720896779417883,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "WT": {
+            "blocks_lower": 23,
+            "blocks_tied": 0,
+            "diff": 14.822900266768517,
+            "hi": 95.19284354742551,
+            "lo": -68.82853778731923,
+            "mean": 590.8652837468192,
+            "pairs_lower": 23,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 5,
+            "blocks_tied": 42,
+            "diff": -0.02,
+            "hi": 0.03,
+            "lo": -0.07,
+            "mean": 0.39,
+            "pairs_lower": 5,
+            "pairs_tied": 42
+          }
+        },
+        "pairs": 50
+      },
+      "small.hub.multi_wave": {
+        "calendar": {
+          "RT_total": 48.18294168634683,
+          "WT": 230.41543456157837,
+          "commit_rate": 0.8627142857142858,
+          "urgent_on_time_rate": 0.7673333333333333
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 33,
+            "blocks_tied": 0,
+            "diff": -3.7597205083066685,
+            "hi": -1.4733632560930052,
+            "lo": -6.097727639043603,
+            "mean": 44.423221178040166,
+            "pairs_lower": 33,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 16,
+            "blocks_tied": 0,
+            "diff": 91.4435435748219,
+            "hi": 157.79517596861146,
+            "lo": 24.95617846052367,
+            "mean": 321.8589781364003,
+            "pairs_lower": 16,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 15,
+            "blocks_tied": 25,
+            "diff": 0.014928571428571428,
+            "hi": 0.08528571428571428,
+            "lo": -0.05465,
+            "mean": 0.8776428571428572,
+            "pairs_lower": 15,
+            "pairs_tied": 25
+          },
+          "different_urgent_counts": 9,
+          "urgent_on_time_rate": {
+            "blocks_lower": 15,
+            "blocks_tied": 28,
+            "diff": -0.048666666666666664,
+            "hi": 0.002000000000000006,
+            "lo": -0.10066666666666664,
+            "mean": 0.7186666666666668,
+            "pairs_lower": 15,
+            "pairs_tied": 28
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 33,
+            "blocks_tied": 1,
+            "diff": -3.4114955425584386,
+            "hi": -1.1348862813014446,
+            "lo": -5.630637441926658,
+            "mean": 44.77144614378839,
+            "pairs_lower": 33,
+            "pairs_tied": 1
+          },
+          "WT": {
+            "blocks_lower": 18,
+            "blocks_tied": 0,
+            "diff": 92.03332895244725,
+            "hi": 158.55887201796702,
+            "lo": 28.1732353129953,
+            "mean": 322.44876351402564,
+            "pairs_lower": 18,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 13,
+            "blocks_tied": 27,
+            "diff": 0.015428571428571427,
+            "hi": 0.08442857142857144,
+            "lo": -0.051003571428571426,
+            "mean": 0.8781428571428571,
+            "pairs_lower": 13,
+            "pairs_tied": 27
+          },
+          "different_urgent_counts": 11,
+          "urgent_on_time_rate": {
+            "blocks_lower": 14,
+            "blocks_tied": 29,
+            "diff": -0.049333333333333326,
+            "hi": -0.00033333333333332985,
+            "lo": -0.09966666666666667,
+            "mean": 0.718,
+            "pairs_lower": 14,
+            "pairs_tied": 29
+          }
+        },
+        "pairs": 50
+      },
+      "small.hub.single_wave": {
+        "calendar": {
+          "RT_total": 15.720896779417883,
+          "WT": 321.06300732322256,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.7
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 15.720896779417883,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "WT": {
+            "blocks_lower": 17,
+            "blocks_tied": 3,
+            "diff": 33.58189529442979,
+            "hi": 144.60687999961905,
+            "lo": -79.106415081446,
+            "mean": 354.64490261765235,
+            "pairs_lower": 17,
+            "pairs_tied": 3
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 7,
+            "blocks_tied": 38,
+            "diff": -0.04,
+            "hi": 0.04,
+            "lo": -0.12,
+            "mean": 0.66,
+            "pairs_lower": 7,
+            "pairs_tied": 38
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 15.720896779417883,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "WT": {
+            "blocks_lower": 16,
+            "blocks_tied": 3,
+            "diff": 27.01607867600254,
+            "hi": 130.6824006636834,
+            "lo": -77.3494351131784,
+            "mean": 348.0790859992251,
+            "pairs_lower": 16,
+            "pairs_tied": 3
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 0,
+          "urgent_on_time_rate": {
+            "blocks_lower": 6,
+            "blocks_tied": 39,
+            "diff": -0.03,
+            "hi": 0.05,
+            "lo": -0.11,
+            "mean": 0.67,
+            "pairs_lower": 6,
+            "pairs_tied": 39
+          }
+        },
+        "pairs": 50
+      }
+    },
+    "pooled": {
+      "calendar": {
+        "RT_total": 55.79656535533684,
+        "WT": 1617.7326379699596,
+        "commit_rate": 0.9804246031746032,
+        "urgent_on_time_rate": 0.4939330281431675
+      },
+      "coguard2_g": {
+        "RT_total": {
+          "blocks_lower": 50,
+          "blocks_tied": 0,
+          "diff": -7.602126945170689,
+          "hi": -7.224498165200218,
+          "lo": -7.967157460509635,
+          "mean": 48.19443841016615,
+          "pairs_lower": 277,
+          "pairs_tied": 277
+        },
+        "WT": {
+          "blocks_lower": 25,
+          "blocks_tied": 0,
+          "diff": 13.793279847886005,
+          "hi": 177.43172667232417,
+          "lo": -133.2050670604852,
+          "mean": 1631.5259178178455,
+          "pairs_lower": 287,
+          "pairs_tied": 9
+        },
+        "commit_rate": {
+          "blocks_lower": 20,
+          "blocks_tied": 14,
+          "diff": 0.001843253968253968,
+          "hi": 0.009545783730158729,
+          "lo": -0.005700694444444442,
+          "mean": 0.9822678571428571,
+          "pairs_lower": 24,
+          "pairs_tied": 554
+        },
+        "different_urgent_counts": 53,
+        "urgent_on_time_rate": {
+          "blocks_lower": 31,
+          "blocks_tied": 0,
+          "diff": -0.01218946342901451,
+          "hi": 0.004998139509018957,
+          "lo": -0.02897477325019894,
+          "mean": 0.48174356471415297,
+          "pairs_lower": 159,
+          "pairs_tied": 305
+        }
+      },
+      "coguard2_s": {
+        "RT_total": {
+          "blocks_lower": 50,
+          "blocks_tied": 0,
+          "diff": -6.4540905108592,
+          "hi": -6.021818925024116,
+          "lo": -6.856334724418949,
+          "mean": 49.342474844477636,
+          "pairs_lower": 277,
+          "pairs_tied": 279
+        },
+        "WT": {
+          "blocks_lower": 22,
+          "blocks_tied": 0,
+          "diff": 63.15754881753506,
+          "hi": 205.8385735392881,
+          "lo": -78.93921699214755,
+          "mean": 1680.8901867874947,
+          "pairs_lower": 287,
+          "pairs_tied": 10
+        },
+        "commit_rate": {
+          "blocks_lower": 17,
+          "blocks_tied": 17,
+          "diff": 0.0017301587301587304,
+          "hi": 0.009456646825396821,
+          "lo": -0.006024107142857142,
+          "mean": 0.9821547619047618,
+          "pairs_lower": 23,
+          "pairs_tied": 556
+        },
+        "different_urgent_counts": 63,
+        "urgent_on_time_rate": {
+          "blocks_lower": 26,
+          "blocks_tied": 0,
+          "diff": -0.010936641782423515,
+          "hi": 0.005785073631648707,
+          "lo": -0.027558935926868394,
+          "mean": 0.48299638636074393,
+          "pairs_lower": 158,
+          "pairs_tied": 305
+        }
+      },
+      "pairs": 600
+    }
+  },
+  "exp3_ablation": {
+    "atc_check": 0,
+    "audit_sha256": "b724d39e507d40ca997862165e972304940bc5ef17e2c58fb6ff7a2d6d8bb47a",
+    "groups": {
+      "large.balanced.multi_wave": {
+        "calendar": {
+          "RT_total": 133.99957780275608,
+          "WT": 3509.493762873882,
+          "commit_rate": 0.995,
+          "urgent_on_time_rate": 0.4615807143604963
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -20.253066415178033,
+            "hi": -18.788647883986982,
+            "lo": -21.714311456346334,
+            "mean": 113.74651138757805,
+            "pairs_lower": 50,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 34,
+            "blocks_tied": 0,
+            "diff": -332.60880608134653,
+            "hi": -101.53762179519487,
+            "lo": -560.7075410939843,
+            "mean": 3176.884956792536,
+            "pairs_lower": 34,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 1,
+            "blocks_tied": 49,
+            "diff": -0.005,
+            "hi": 0.0,
+            "lo": -0.015,
+            "mean": 0.99,
+            "pairs_lower": 1,
+            "pairs_tied": 49
+          },
+          "different_urgent_counts": 19,
+          "urgent_on_time_rate": {
+            "blocks_lower": 15,
+            "blocks_tied": 13,
+            "diff": 0.013583666494287036,
+            "hi": 0.037298491085797573,
+            "lo": -0.010318176428049903,
+            "mean": 0.47516438085478335,
+            "pairs_lower": 15,
+            "pairs_tied": 13
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -15.54854754501102,
+            "hi": -13.629177798256828,
+            "lo": -17.45497687965544,
+            "mean": 118.45103025774506,
+            "pairs_lower": 50,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 32,
+            "blocks_tied": 0,
+            "diff": -320.27741620046015,
+            "hi": -85.92200832934732,
+            "lo": -554.1051041572892,
+            "mean": 3189.2163466734223,
+            "pairs_lower": 32,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 1,
+            "blocks_tied": 48,
+            "diff": 0.0,
+            "hi": 0.015,
+            "lo": -0.015,
+            "mean": 0.995,
+            "pairs_lower": 1,
+            "pairs_tied": 48
+          },
+          "different_urgent_counts": 25,
+          "urgent_on_time_rate": {
+            "blocks_lower": 22,
+            "blocks_tied": 8,
+            "diff": -0.0015562331657364697,
+            "hi": 0.026595701168083033,
+            "lo": -0.02952188539538116,
+            "mean": 0.46002448119475986,
+            "pairs_lower": 22,
+            "pairs_tied": 8
+          }
+        },
+        "pairs": 50
+      },
+      "large.hub.multi_wave": {
+        "calendar": {
+          "RT_total": 126.62192834875812,
+          "WT": 3125.7599615147947,
+          "commit_rate": 1.0,
+          "urgent_on_time_rate": 0.43881658735141704
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -39.53501166291871,
+            "hi": -36.98555487592563,
+            "lo": -42.086692151938486,
+            "mean": 87.08691668583943,
+            "pairs_lower": 50,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 18,
+            "blocks_tied": 0,
+            "diff": 359.9102618723384,
+            "hi": 849.051063172039,
+            "lo": -116.24816912983748,
+            "mean": 3485.6702233871333,
+            "pairs_lower": 18,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 50,
+            "diff": 0.0,
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 50
+          },
+          "different_urgent_counts": 5,
+          "urgent_on_time_rate": {
+            "blocks_lower": 22,
+            "blocks_tied": 12,
+            "diff": -0.007919371821848598,
+            "hi": 0.02036395386304442,
+            "lo": -0.037179585823103614,
+            "mean": 0.43089721552956844,
+            "pairs_lower": 22,
+            "pairs_tied": 12
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -31.230893930012552,
+            "hi": -28.315100603588306,
+            "lo": -34.23187730697496,
+            "mean": 95.39103441874556,
+            "pairs_lower": 50,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 19,
+            "blocks_tied": 0,
+            "diff": 207.70989919602843,
+            "hi": 684.0083402218945,
+            "lo": -278.56906769563244,
+            "mean": 3333.4698607108235,
+            "pairs_lower": 19,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 1,
+            "blocks_tied": 49,
+            "diff": -0.005,
+            "hi": 0.0,
+            "lo": -0.015,
+            "mean": 0.995,
+            "pairs_lower": 1,
+            "pairs_tied": 49
+          },
+          "different_urgent_counts": 2,
+          "urgent_on_time_rate": {
+            "blocks_lower": 18,
+            "blocks_tied": 12,
+            "diff": -0.0017188643829510691,
+            "hi": 0.02597175997592019,
+            "lo": -0.030153730827995526,
+            "mean": 0.437097722968466,
+            "pairs_lower": 18,
+            "pairs_tied": 12
+          }
+        },
+        "pairs": 50
+      },
+      "medium.balanced.multi_wave": {
+        "calendar": {
+          "RT_total": 73.604497974658,
+          "WT": 1333.1797525061338,
+          "commit_rate": 0.985,
+          "urgent_on_time_rate": 0.5331067821067821
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 49,
+            "blocks_tied": 0,
+            "diff": -12.847905233005827,
+            "hi": -11.08221564559622,
+            "lo": -14.613241171991271,
+            "mean": 60.75659274165216,
+            "pairs_lower": 49,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 21,
+            "blocks_tied": 0,
+            "diff": 96.60403836698387,
+            "hi": 239.1948367842594,
+            "lo": -35.38618187888339,
+            "mean": 1429.7837908731176,
+            "pairs_lower": 21,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 3,
+            "blocks_tied": 46,
+            "diff": -0.012285714285714287,
+            "hi": 0.02,
+            "lo": -0.05043214285714285,
+            "mean": 0.9727142857142858,
+            "pairs_lower": 3,
+            "pairs_tied": 46
+          },
+          "different_urgent_counts": 11,
+          "urgent_on_time_rate": {
+            "blocks_lower": 18,
+            "blocks_tied": 13,
+            "diff": -0.0022489177489177447,
+            "hi": 0.029241612554112544,
+            "lo": -0.03385501443001442,
+            "mean": 0.5308578643578644,
+            "pairs_lower": 18,
+            "pairs_tied": 13
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 47,
+            "blocks_tied": 0,
+            "diff": -9.499089611394602,
+            "hi": -7.60467647831261,
+            "lo": -11.452799367848632,
+            "mean": 64.1054083632634,
+            "pairs_lower": 47,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 26,
+            "blocks_tied": 0,
+            "diff": 53.56275429835211,
+            "hi": 202.71478319767158,
+            "lo": -85.4044009804618,
+            "mean": 1386.742506804486,
+            "pairs_lower": 26,
+            "pairs_tied": 0
+          },
+          "commit_rate": {
+            "blocks_lower": 2,
+            "blocks_tied": 46,
+            "diff": -0.004285714285714286,
+            "hi": 0.03,
+            "lo": -0.04285714285714286,
+            "mean": 0.9807142857142856,
+            "pairs_lower": 2,
+            "pairs_tied": 46
+          },
+          "different_urgent_counts": 11,
+          "urgent_on_time_rate": {
+            "blocks_lower": 20,
+            "blocks_tied": 12,
+            "diff": -0.0034646464646464615,
+            "hi": 0.0262679292929293,
+            "lo": -0.033875252525252524,
+            "mean": 0.5296421356421357,
+            "pairs_lower": 20,
+            "pairs_tied": 12
+          }
+        },
+        "pairs": 50
+      },
+      "medium.hub.multi_wave": {
+        "calendar": {
+          "RT_total": 71.56067208255185,
+          "WT": 924.3769643242767,
+          "commit_rate": 0.987,
+          "urgent_on_time_rate": 0.6825101010101009
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 49,
+            "blocks_tied": 0,
+            "diff": -14.44072473744618,
+            "hi": -12.664524727290534,
+            "lo": -16.2216667754397,
+            "mean": 57.119947345105665,
+            "pairs_lower": 49,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 30,
+            "blocks_tied": 3,
+            "diff": -36.818971364902794,
+            "hi": 171.98479505439118,
+            "lo": -232.67166222742816,
+            "mean": 887.5579929593739,
+            "pairs_lower": 30,
+            "pairs_tied": 3
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 48,
+            "diff": 0.013000000000000001,
+            "hi": 0.034,
+            "lo": 0.0,
+            "mean": 1.0,
+            "pairs_lower": 0,
+            "pairs_tied": 48
+          },
+          "different_urgent_counts": 7,
+          "urgent_on_time_rate": {
+            "blocks_lower": 14,
+            "blocks_tied": 22,
+            "diff": 0.005013708513708518,
+            "hi": 0.041196897546897544,
+            "lo": -0.031411075036075035,
+            "mean": 0.6875238095238094,
+            "pairs_lower": 14,
+            "pairs_tied": 22
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 49,
+            "blocks_tied": 0,
+            "diff": -12.888355389734242,
+            "hi": -11.011211798550898,
+            "lo": -14.815471617340382,
+            "mean": 58.6723166928176,
+            "pairs_lower": 49,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 31,
+            "blocks_tied": 3,
+            "diff": -170.16140713053545,
+            "hi": 27.074027080959812,
+            "lo": -366.78219390475374,
+            "mean": 754.2155571937412,
+            "pairs_lower": 31,
+            "pairs_tied": 3
+          },
+          "commit_rate": {
+            "blocks_lower": 0,
+            "blocks_tied": 49,
+            "diff": 0.008,
+            "hi": 0.024000000000000004,
+            "lo": 0.0,
+            "mean": 0.995,
+            "pairs_lower": 0,
+            "pairs_tied": 49
+          },
+          "different_urgent_counts": 6,
+          "urgent_on_time_rate": {
+            "blocks_lower": 12,
+            "blocks_tied": 23,
+            "diff": 0.013365800865800867,
+            "hi": 0.04514415584415584,
+            "lo": -0.018610768398268394,
+            "mean": 0.6958759018759018,
+            "pairs_lower": 12,
+            "pairs_tied": 23
+          }
+        },
+        "pairs": 50
+      },
+      "multi_wave": {
+        "calendar": {
+          "RT_total": 101.44666905218101,
+          "WT": 2223.202610304772,
+          "commit_rate": 0.99175,
+          "urgent_on_time_rate": 0.5290035462071991
+        },
+        "coguard2_g": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -21.769177012137188,
+            "hi": -20.79206178980621,
+            "lo": -22.756378049761803,
+            "mean": 79.67749204004383,
+            "pairs_lower": 198,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 25,
+            "blocks_tied": 0,
+            "diff": 21.77163069826825,
+            "hi": 155.57034771740365,
+            "lo": -107.26371608124944,
+            "mean": 2244.9742410030403,
+            "pairs_lower": 103,
+            "pairs_tied": 3
+          },
+          "commit_rate": {
+            "blocks_lower": 4,
+            "blocks_tied": 43,
+            "diff": -0.0010714285714285715,
+            "hi": 0.00875,
+            "lo": -0.011714285714285715,
+            "mean": 0.9906785714285714,
+            "pairs_lower": 4,
+            "pairs_tied": 193
+          },
+          "different_urgent_counts": 42,
+          "urgent_on_time_rate": {
+            "blocks_lower": 23,
+            "blocks_tied": 0,
+            "diff": 0.0021072713593073035,
+            "hi": 0.01461324319427488,
+            "lo": -0.010634145635972508,
+            "mean": 0.5311108175665065,
+            "pairs_lower": 69,
+            "pairs_tied": 60
+          }
+        },
+        "coguard2_s": {
+          "RT_total": {
+            "blocks_lower": 50,
+            "blocks_tied": 0,
+            "diff": -17.291721619038107,
+            "hi": -16.24210331603025,
+            "lo": -18.368965965541623,
+            "mean": 84.15494743314292,
+            "pairs_lower": 196,
+            "pairs_tied": 0
+          },
+          "WT": {
+            "blocks_lower": 28,
+            "blocks_tied": 0,
+            "diff": -57.29154245915378,
+            "hi": 88.23835754247706,
+            "lo": -200.56587885151276,
+            "mean": 2165.911067845618,
+            "pairs_lower": 108,
+            "pairs_tied": 3
+          },
+          "commit_rate": {
+            "blocks_lower": 4,
+            "blocks_tied": 42,
+            "diff": -0.0003214285714285714,
+            "hi": 0.01,
+            "lo": -0.011536607142857142,
+            "mean": 0.9914285714285714,
+            "pairs_lower": 4,
+            "pairs_tied": 192
+          },
+          "different_urgent_counts": 44,
+          "urgent_on_time_rate": {
+            "blocks_lower": 20,
+            "blocks_tied": 0,
+            "diff": 0.0016565142131167172,
+            "hi": 0.013936086859136096,
+            "lo": -0.011418060679332594,
+            "mean": 0.5306600604203158,
+            "pairs_lower": 72,
+            "pairs_tied": 55
+          }
+        },
+        "pairs": 200
+      }
+    },
+    "pooled": {
+      "calendar": {
+        "RT_total": 101.44666905218101,
+        "WT": 2223.202610304772,
+        "commit_rate": 0.99175,
+        "urgent_on_time_rate": 0.5290035462071991
+      },
+      "coguard2_g": {
+        "RT_total": {
+          "blocks_lower": 50,
+          "blocks_tied": 0,
+          "diff": -21.769177012137188,
+          "hi": -20.79206178980621,
+          "lo": -22.756378049761803,
+          "mean": 79.67749204004383,
+          "pairs_lower": 198,
+          "pairs_tied": 0
+        },
+        "WT": {
+          "blocks_lower": 25,
+          "blocks_tied": 0,
+          "diff": 21.77163069826825,
+          "hi": 155.57034771740365,
+          "lo": -107.26371608124944,
+          "mean": 2244.9742410030403,
+          "pairs_lower": 103,
+          "pairs_tied": 3
+        },
+        "commit_rate": {
+          "blocks_lower": 4,
+          "blocks_tied": 43,
+          "diff": -0.0010714285714285715,
+          "hi": 0.00875,
+          "lo": -0.011714285714285715,
+          "mean": 0.9906785714285714,
+          "pairs_lower": 4,
+          "pairs_tied": 193
+        },
+        "different_urgent_counts": 42,
+        "urgent_on_time_rate": {
+          "blocks_lower": 23,
+          "blocks_tied": 0,
+          "diff": 0.0021072713593073035,
+          "hi": 0.01461324319427488,
+          "lo": -0.010634145635972508,
+          "mean": 0.5311108175665065,
+          "pairs_lower": 69,
+          "pairs_tied": 60
+        }
+      },
+      "coguard2_s": {
+        "RT_total": {
+          "blocks_lower": 50,
+          "blocks_tied": 0,
+          "diff": -17.291721619038107,
+          "hi": -16.24210331603025,
+          "lo": -18.368965965541623,
+          "mean": 84.15494743314292,
+          "pairs_lower": 196,
+          "pairs_tied": 0
+        },
+        "WT": {
+          "blocks_lower": 28,
+          "blocks_tied": 0,
+          "diff": -57.29154245915378,
+          "hi": 88.23835754247706,
+          "lo": -200.56587885151276,
+          "mean": 2165.911067845618,
+          "pairs_lower": 108,
+          "pairs_tied": 3
+        },
+        "commit_rate": {
+          "blocks_lower": 4,
+          "blocks_tied": 42,
+          "diff": -0.0003214285714285714,
+          "hi": 0.01,
+          "lo": -0.011536607142857142,
+          "mean": 0.9914285714285714,
+          "pairs_lower": 4,
+          "pairs_tied": 192
+        },
+        "different_urgent_counts": 44,
+        "urgent_on_time_rate": {
+          "blocks_lower": 20,
+          "blocks_tied": 0,
+          "diff": 0.0016565142131167172,
+          "hi": 0.013936086859136096,
+          "lo": -0.011418060679332594,
+          "mean": 0.5306600604203158,
+          "pairs_lower": 72,
+          "pairs_tied": 55
+        }
+      },
+      "pairs": 200
+    }
+  },
+  "reference": "dynamic_rec",
+  "seed": 20261210,
+  "training_choices": {
+    "0": 342,
+    "1": 458
+  }
+}

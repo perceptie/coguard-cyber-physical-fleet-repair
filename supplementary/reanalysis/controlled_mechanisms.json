@@ -1,0 +1,3259 @@
+{
+  "hub_timeline": {
+    "finish_57": 37.80949079331543,
+    "other_participant_count": 19,
+    "participant_count": 20,
+    "participant_hold": 3.9941746370252034,
+    "prepare": 37.968470703092336,
+    "prepare_ack_delivered": 40.11322378819356,
+    "release_delivered": 41.96264534011754,
+    "s0_early_hold": 4.5747119305955835,
+    "s0_total_hold": 8.568886567620787,
+    "start_44": 30.5,
+    "start_57": 34.63405166430677
+  },
+  "provenance": {
+    "arms": [
+      "strict",
+      "prio_only",
+      "filter_only",
+      "reconcile",
+      "reconcile_guard",
+      "reconcile_frontier",
+      "immediate"
+    ],
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261210,
+    "elapsed_seconds": 8.43,
+    "machine": "arm64",
+    "matched_frozen_scope_orders": 600,
+    "planners": "dynamic_rec (calendar rule) and atc_resident_rec (localized ATC), deterministic pure Python",
+    "python": "3.12.14",
+    "regimes": [
+      "random_init",
+      "calendar_init",
+      "atc_calendar_init"
+    ],
+    "timing": {
+      "c": 0.55,
+      "delta_phase": 0.5,
+      "g": 0.075,
+      "max_retries": 4,
+      "w_wait": 0.85
+    },
+    "total_episodes": 4200,
+    "workloads": "Exp 3A 200 three-wave cases (seeds 32000-32049, Medium/Large x Balanced/Hub)"
+  },
+  "regimes": {
+    "atc_calendar_init": {
+      "arms": {
+        "filter_only": {
+          "RT_participant": 54.345,
+          "RT_selected": 0.0,
+          "RT_total": 54.345,
+          "WT": 3473.754556019677,
+          "aborts_sum": 0,
+          "attempts_sum": 582,
+          "commit_rate": 1.0,
+          "commits_sum": 582,
+          "first_ot_rate": 0.4512202380952381,
+          "intact_sum": 374,
+          "n": 200,
+          "partial_sum": 208,
+          "urgent_on_time_rate": 0.5304498085894304,
+          "w0_edit_frac": 0.1842292377701934,
+          "w0_team_frac": 0.06598407281001138,
+          "w1_edit_frac": 0.3207331042382589,
+          "w1_team_frac": 0.19807178312332951,
+          "w2_edit_frac": 0.31481201872263326,
+          "w2_team_frac": 0.18239468518798127
+        },
+        "immediate": {
+          "RT_participant": 0.0,
+          "RT_selected": 0.0,
+          "RT_total": 0.0,
+          "WT": 3304.889254362158,
+          "aborts_sum": 3,
+          "attempts_sum": 589,
+          "commit_rate": 0.9954166666666667,
+          "commits_sum": 586,
+          "first_ot_rate": 0.5034940476190477,
+          "intact_sum": 466,
+          "n": 200,
+          "partial_sum": 120,
+          "urgent_on_time_rate": 0.5671749601102223,
+          "w0_edit_frac": 0.1842292377701934,
+          "w0_team_frac": 0.06598407281001138,
+          "w1_edit_frac": 0.2924105011933174,
+          "w1_team_frac": 0.17384248210023867,
+          "w2_edit_frac": 0.3155780389822943,
+          "w2_team_frac": 0.1908942121708079
+        },
+        "prio_only": {
+          "RT_participant": 43.845,
+          "RT_selected": 0.0,
+          "RT_total": 43.845,
+          "WT": 4202.73261823756,
+          "aborts_sum": 387,
+          "attempts_sum": 923,
+          "commit_rate": 0.7597707986457987,
+          "commits_sum": 536,
+          "first_ot_rate": 0.4269940476190476,
+          "intact_sum": 415,
+          "n": 200,
+          "partial_sum": 121,
+          "urgent_on_time_rate": 0.4789137520826342,
+          "w0_edit_frac": 0.1842292377701934,
+          "w0_team_frac": 0.06598407281001138,
+          "w1_edit_frac": 0.31198606945922414,
+          "w1_team_frac": 0.18486988487955885,
+          "w2_edit_frac": 0.4108175707362826,
+          "w2_team_frac": 0.27809910895732376
+        },
+        "reconcile": {
+          "RT_participant": 54.16,
+          "RT_selected": 0.0,
+          "RT_total": 54.16,
+          "WT": 3476.75726669737,
+          "aborts_sum": 3,
+          "attempts_sum": 582,
+          "commit_rate": 0.995,
+          "commits_sum": 579,
+          "first_ot_rate": 0.4512202380952381,
+          "intact_sum": 372,
+          "n": 200,
+          "partial_sum": 207,
+          "urgent_on_time_rate": 0.5287831419227637,
+          "w0_edit_frac": 0.1842292377701934,
+          "w0_team_frac": 0.06598407281001138,
+          "w1_edit_frac": 0.3207331042382589,
+          "w1_team_frac": 0.19807178312332951,
+          "w2_edit_frac": 0.31481201872263326,
+          "w2_team_frac": 0.18239468518798127
+        },
+        "reconcile_frontier": {
+          "RT_participant": 56.32,
+          "RT_selected": 57.639114499767764,
+          "RT_total": 104.58411449976776,
+          "WT": 3534.1234665531288,
+          "aborts_sum": 6,
+          "attempts_sum": 592,
+          "commit_rate": 0.99125,
+          "commits_sum": 586,
+          "first_ot_rate": 0.46627380952380953,
+          "intact_sum": 437,
+          "n": 200,
+          "partial_sum": 149,
+          "urgent_on_time_rate": 0.532883299460295,
+          "w0_edit_frac": 0.1842292377701934,
+          "w0_team_frac": 0.06598407281001138,
+          "w1_edit_frac": 0.3285928143712575,
+          "w1_team_frac": 0.21744011976047903,
+          "w2_edit_frac": 0.3254462432544624,
+          "w2_team_frac": 0.19593192195931922
+        },
+        "reconcile_guard": {
+          "RT_participant": 55.295,
+          "RT_selected": 12.230232378210601,
+          "RT_total": 65.3702323782106,
+          "WT": 3452.1716715675757,
+          "aborts_sum": 2,
+          "attempts_sum": 584,
+          "commit_rate": 0.9970833333333333,
+          "commits_sum": 582,
+          "first_ot_rate": 0.4615714285714286,
+          "intact_sum": 388,
+          "n": 200,
+          "partial_sum": 194,
+          "urgent_on_time_rate": 0.5359217649433021,
+          "w0_edit_frac": 0.1842292377701934,
+          "w0_team_frac": 0.06598407281001138,
+          "w1_edit_frac": 0.3160892263882297,
+          "w1_team_frac": 0.1984812529663028,
+          "w2_edit_frac": 0.3359045262698297,
+          "w2_team_frac": 0.2049192257313346
+        },
+        "strict": {
+          "RT_participant": 35.92,
+          "RT_selected": 0.0,
+          "RT_total": 35.92,
+          "WT": 4511.085139743432,
+          "aborts_sum": 691,
+          "attempts_sum": 1164,
+          "commit_rate": 0.6209789516039517,
+          "commits_sum": 473,
+          "first_ot_rate": 0.36752380952380953,
+          "intact_sum": 473,
+          "n": 200,
+          "partial_sum": 0,
+          "urgent_on_time_rate": 0.43575434116107487,
+          "w0_edit_frac": 0.1842292377701934,
+          "w0_team_frac": 0.06598407281001138,
+          "w1_edit_frac": 0.3583710407239819,
+          "w1_team_frac": 0.21940673705379587,
+          "w2_edit_frac": 0.37939958592132506,
+          "w2_team_frac": 0.23671497584541062
+        }
+      },
+      "contrasts": {
+        "filter_only_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              47,
+              3
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.7400000000000029,
+              "medium_hub": 0.0
+            },
+            "diff": 0.18500000000000072,
+            "hi": 0.4550000000000021,
+            "lhs_mean": 54.345,
+            "lo": 0.0,
+            "pratt_p": 0.25,
+            "rhs_mean": 54.16
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              3,
+              47,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": -12.010842710771042,
+              "medium_hub": 0.0
+            },
+            "diff": -3.0027106776927606,
+            "hi": 0.0,
+            "lhs_mean": 3473.754556019677,
+            "lo": -7.155326913043882,
+            "pratt_p": 0.25,
+            "rhs_mean": 3476.75726669737
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              47,
+              3
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.02,
+              "medium_hub": 0.0
+            },
+            "diff": 0.005,
+            "hi": 0.011666666666666665,
+            "lhs_mean": 1.0,
+            "lo": 0.0,
+            "pratt_p": 0.25,
+            "rhs_mean": 0.995
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              50,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0,
+              "medium_hub": 0.0
+            },
+            "diff": 0.0,
+            "hi": 0.0,
+            "lhs_mean": 0.4512202380952381,
+            "lo": 0.0,
+            "pratt_p": 1.0,
+            "rhs_mean": 0.4512202380952381
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              47,
+              3
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.006666666666666666,
+              "medium_hub": 0.0
+            },
+            "diff": 0.0016666666666666666,
+            "hi": 0.0038888888888888883,
+            "lhs_mean": 0.5304498085894304,
+            "lo": 0.0,
+            "pratt_p": 0.25,
+            "rhs_mean": 0.5287831419227637
+          }
+        },
+        "immediate_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -88.0,
+              "large_hub": -60.08,
+              "medium_balanced": -38.019999999999996,
+              "medium_hub": -30.54
+            },
+            "diff": -54.16,
+            "hi": -52.175,
+            "lhs_mean": 0.0,
+            "lo": -56.185,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 54.16
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              37,
+              0,
+              13
+            ],
+            "by_cell": {
+              "large_balanced": -256.2621664232557,
+              "large_hub": -226.9299151328136,
+              "medium_balanced": -190.3339501123159,
+              "medium_hub": -13.94601767246148
+            },
+            "diff": -171.8680123352117,
+            "hi": -14.464852716783387,
+            "lhs_mean": 3304.889254362158,
+            "lo": -336.5871277549911,
+            "pratt_p": 0.011200519477185367,
+            "rhs_mean": 3476.75726669737
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              3,
+              44,
+              3
+            ],
+            "by_cell": {
+              "large_balanced": -0.006666666666666666,
+              "large_hub": 0.0,
+              "medium_balanced": 0.008333333333333333,
+              "medium_hub": 0.0
+            },
+            "diff": 0.00041666666666666686,
+            "hi": 0.008333333333333333,
+            "lhs_mean": 0.9954166666666666,
+            "lo": -0.007499999999999999,
+            "pratt_p": 1.0,
+            "rhs_mean": 0.995
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              8,
+              9,
+              33
+            ],
+            "by_cell": {
+              "large_balanced": 0.08607142857142858,
+              "large_hub": 0.048023809523809524,
+              "medium_balanced": 0.055,
+              "medium_hub": 0.02
+            },
+            "diff": 0.05227380952380953,
+            "hi": 0.07223883928571427,
+            "lhs_mean": 0.5034940476190476,
+            "lo": 0.03182708333333333,
+            "pratt_p": 8.687027730047703e-06,
+            "rhs_mean": 0.4512202380952381
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              11,
+              0,
+              39
+            ],
+            "by_cell": {
+              "large_balanced": 0.04859929516498369,
+              "large_hub": 0.06008774670461976,
+              "medium_balanced": 0.026213564213564213,
+              "medium_hub": 0.018666666666666668
+            },
+            "diff": 0.03839181818745859,
+            "hi": 0.05268008651558149,
+            "lhs_mean": 0.5671749601102223,
+            "lo": 0.023703923147846452,
+            "pratt_p": 2.990325514318215e-06,
+            "rhs_mean": 0.5287831419227637
+          }
+        },
+        "immediate_minus_reconcile_guard": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -103.72080243137691,
+              "large_hub": -72.57635480510814,
+              "medium_balanced": -46.44225416967625,
+              "medium_hub": -38.74151810668113
+            },
+            "diff": -65.37023237821062,
+            "hi": -63.106347820043744,
+            "lhs_mean": 0.0,
+            "lo": -67.61918096458231,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 65.3702323782106
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              33,
+              0,
+              17
+            ],
+            "by_cell": {
+              "large_balanced": -229.5052808481358,
+              "large_hub": -89.99938763679774,
+              "medium_balanced": -258.1973939256751,
+              "medium_hub": -11.427606411059134
+            },
+            "diff": -147.28241720541698,
+            "hi": -3.7969754098003254,
+            "lhs_mean": 3304.889254362158,
+            "lo": -293.36211166592597,
+            "pratt_p": 0.02616696817119646,
+            "rhs_mean": 3452.1716715675757
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              3,
+              45,
+              2
+            ],
+            "by_cell": {
+              "large_balanced": -0.006666666666666666,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0,
+              "medium_hub": 0.0
+            },
+            "diff": -0.0016666666666666666,
+            "hi": 0.004999999999999999,
+            "lhs_mean": 0.9954166666666666,
+            "lo": -0.008749999999999999,
+            "pratt_p": 0.8125,
+            "rhs_mean": 0.9970833333333333
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              9,
+              10,
+              31
+            ],
+            "by_cell": {
+              "large_balanced": 0.08607142857142858,
+              "large_hub": 0.031619047619047616,
+              "medium_balanced": 0.045,
+              "medium_hub": 0.004999999999999999
+            },
+            "diff": 0.04192261904761905,
+            "hi": 0.05954166666666666,
+            "lhs_mean": 0.5034940476190476,
+            "lo": 0.02465208333333333,
+            "pratt_p": 5.098559267935343e-05,
+            "rhs_mean": 0.4615714285714286
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              14,
+              0,
+              36
+            ],
+            "by_cell": {
+              "large_balanced": 0.039756683909261646,
+              "large_hub": 0.03976836227068425,
+              "medium_balanced": 0.02059090909090909,
+              "medium_hub": 0.024896825396825396
+            },
+            "diff": 0.03125319516692009,
+            "hi": 0.04493938678528251,
+            "lhs_mean": 0.5671749601102223,
+            "lo": 0.01781516066308413,
+            "pratt_p": 0.00014253035612021847,
+            "rhs_mean": 0.5359217649433021
+          }
+        },
+        "prio_only_minus_strict": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              5,
+              7,
+              38
+            ],
+            "by_cell": {
+              "large_balanced": 24.58,
+              "large_hub": 0.4,
+              "medium_balanced": 5.480000000000002,
+              "medium_hub": 1.24
+            },
+            "diff": 7.925,
+            "hi": 10.175125000000003,
+            "lhs_mean": 43.845,
+            "lo": 5.755000000000003,
+            "pratt_p": 2.269189280923456e-10,
+            "rhs_mean": 35.92
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              36,
+              4,
+              10
+            ],
+            "by_cell": {
+              "large_balanced": -758.594096615263,
+              "large_hub": -49.841133699996405,
+              "medium_balanced": -205.33803972717553,
+              "medium_hub": -219.63681598104978
+            },
+            "diff": -308.35252150587115,
+            "hi": -185.22815437079095,
+            "lhs_mean": 4202.73261823756,
+            "lo": -443.1725577491082,
+            "pratt_p": 7.437923727593443e-06,
+            "rhs_mean": 4511.085139743432
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              2,
+              4,
+              44
+            ],
+            "by_cell": {
+              "large_balanced": 0.19744588744588742,
+              "large_hub": 0.05703968253968254,
+              "medium_balanced": 0.19945959595959598,
+              "medium_hub": 0.10122222222222221
+            },
+            "diff": 0.13879184704184705,
+            "hi": 0.16668317689255188,
+            "lhs_mean": 0.7597707986457987,
+            "lo": 0.11110928932178933,
+            "pratt_p": 5.968558980384842e-13,
+            "rhs_mean": 0.6209789516039516
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              22,
+              27
+            ],
+            "by_cell": {
+              "large_balanced": 0.115,
+              "large_hub": 0.01788095238095238,
+              "medium_balanced": 0.09,
+              "medium_hub": 0.015
+            },
+            "diff": 0.0594702380952381,
+            "hi": 0.07964389880952379,
+            "lhs_mean": 0.42699404761904763,
+            "lo": 0.04033913690476191,
+            "pratt_p": 8.195638656616211e-08,
+            "rhs_mean": 0.36752380952380953
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              4,
+              9,
+              37
+            ],
+            "by_cell": {
+              "large_balanced": 0.07514142181385418,
+              "large_hub": 0.01548323485939585,
+              "medium_balanced": 0.06712409812409813,
+              "medium_hub": 0.014888888888888889
+            },
+            "diff": 0.04315941092155926,
+            "hi": 0.057489081505561264,
+            "lhs_mean": 0.47891375208263415,
+            "lo": 0.030214717354663218,
+            "pratt_p": 4.596586222760379e-09,
+            "rhs_mean": 0.4357543411610749
+          }
+        },
+        "reconcile_frontier_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 107.24804372278888,
+              "large_hub": 26.043525262968473,
+              "medium_balanced": 46.63831165034428,
+              "medium_hub": 21.76657736296941
+            },
+            "diff": 50.424114499767754,
+            "hi": 52.326350922337156,
+            "lhs_mean": 104.58411449976776,
+            "lo": 48.46466551295696,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 54.16
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              24,
+              0,
+              26
+            ],
+            "by_cell": {
+              "large_balanced": 134.16597400654905,
+              "large_hub": -146.34188815088262,
+              "medium_balanced": 152.59683096608612,
+              "medium_hub": 89.04388260128246
+            },
+            "diff": 57.366199855758744,
+            "hi": 192.10329434823626,
+            "lhs_mean": 3534.1234665531288,
+            "lo": -75.92993697238956,
+            "pratt_p": 0.31366564109611517,
+            "rhs_mean": 3476.75726669737
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              5,
+              42,
+              3
+            ],
+            "by_cell": {
+              "large_balanced": -0.005,
+              "large_hub": 0.0,
+              "medium_balanced": -0.01,
+              "medium_hub": 0.0
+            },
+            "diff": -0.00375,
+            "hi": 0.004166666666666667,
+            "lhs_mean": 0.99125,
+            "lo": -0.012083333333333333,
+            "pratt_p": 0.4921875,
+            "rhs_mean": 0.995
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              8,
+              22,
+              20
+            ],
+            "by_cell": {
+              "large_balanced": 0.022857142857142857,
+              "large_hub": 0.010690476190476188,
+              "medium_balanced": 0.02,
+              "medium_hub": 0.006666666666666666
+            },
+            "diff": 0.015053571428571428,
+            "hi": 0.027374999999999997,
+            "lhs_mean": 0.46627380952380953,
+            "lo": 0.002499553571428572,
+            "pratt_p": 0.01500682532787323,
+            "rhs_mean": 0.4512202380952381
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              21,
+              1,
+              28
+            ],
+            "by_cell": {
+              "large_balanced": 0.01005371562674026,
+              "large_hub": 0.014051820728291316,
+              "medium_balanced": 0.006747474747474747,
+              "medium_hub": -0.014452380952380953
+            },
+            "diff": 0.0041001575375313425,
+            "hi": 0.017007174498674008,
+            "lhs_mean": 0.532883299460295,
+            "lo": -0.00957787263753936,
+            "pratt_p": 0.3459563085255759,
+            "rhs_mean": 0.5287831419227637
+          }
+        },
+        "reconcile_guard_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              1,
+              0,
+              49
+            ],
+            "by_cell": {
+              "large_balanced": 15.7208024313769,
+              "large_hub": 12.496354805108135,
+              "medium_balanced": 8.422254169676245,
+              "medium_hub": 8.201518106681126
+            },
+            "diff": 11.2102323782106,
+            "hi": 12.599904441688045,
+            "lhs_mean": 65.3702323782106,
+            "lo": 9.81760400636602,
+            "pratt_p": 3.552713678800501e-15,
+            "rhs_mean": 54.16
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              28,
+              0,
+              22
+            ],
+            "by_cell": {
+              "large_balanced": -26.756885575119835,
+              "large_hub": -136.93052749601586,
+              "medium_balanced": 67.86344381335923,
+              "medium_hub": -2.5184112614023353
+            },
+            "diff": -24.58559512979471,
+            "hi": 94.85726883971637,
+            "lhs_mean": 3452.1716715675757,
+            "lo": -143.0578261898276,
+            "pratt_p": 0.5852066143769612,
+            "rhs_mean": 3476.75726669737
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              47,
+              2
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.008333333333333333,
+              "medium_hub": 0.0
+            },
+            "diff": 0.0020833333333333333,
+            "hi": 0.008333333333333333,
+            "lhs_mean": 0.9970833333333333,
+            "lo": -0.0025,
+            "pratt_p": 0.5,
+            "rhs_mean": 0.995
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              3,
+              35,
+              12
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.016404761904761905,
+              "medium_balanced": 0.01,
+              "medium_hub": 0.015
+            },
+            "diff": 0.010351190476190477,
+            "hi": 0.019607142857142854,
+            "lhs_mean": 0.4615714285714286,
+            "lo": 0.001654613095238095,
+            "pratt_p": 0.013916015625,
+            "rhs_mean": 0.4512202380952381
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              16,
+              7,
+              27
+            ],
+            "by_cell": {
+              "large_balanced": 0.008842611255722038,
+              "large_hub": 0.02031938443393552,
+              "medium_balanced": 0.005622655122655123,
+              "medium_hub": -0.00623015873015873
+            },
+            "diff": 0.007138623020538486,
+            "hi": 0.01808564394934869,
+            "lhs_mean": 0.5359217649433021,
+            "lo": -0.0038019456191981083,
+            "pratt_p": 0.17196625889300776,
+            "rhs_mean": 0.5287831419227637
+          }
+        },
+        "reconcile_guard_minus_reconcile_frontier": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -91.527241291412,
+              "large_hub": -13.54717045786034,
+              "medium_balanced": -38.216057480668034,
+              "medium_hub": -13.565059256288285
+            },
+            "diff": -39.213882121557155,
+            "hi": -36.96013980595595,
+            "lhs_mean": 65.3702323782106,
+            "lo": -41.434404805555204,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 104.58411449976776
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              27,
+              0,
+              23
+            ],
+            "by_cell": {
+              "large_balanced": -160.9228595816689,
+              "large_hub": 9.411360654866776,
+              "medium_balanced": -84.7333871527269,
+              "medium_hub": -91.56229386268478
+            },
+            "diff": -81.95179498555346,
+            "hi": -16.50182207949908,
+            "lhs_mean": 3452.1716715675757,
+            "lo": -149.49020015377238,
+            "pratt_p": 0.03048635454688231,
+            "rhs_mean": 3534.1234665531288
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              43,
+              6
+            ],
+            "by_cell": {
+              "large_balanced": 0.005,
+              "large_hub": 0.0,
+              "medium_balanced": 0.018333333333333333,
+              "medium_hub": 0.0
+            },
+            "diff": 0.005833333333333333,
+            "hi": 0.01333333333333333,
+            "lhs_mean": 0.9970833333333333,
+            "lo": -0.0008333333333333334,
+            "pratt_p": 0.125,
+            "rhs_mean": 0.99125
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              15,
+              23,
+              12
+            ],
+            "by_cell": {
+              "large_balanced": -0.022857142857142857,
+              "large_hub": 0.005714285714285714,
+              "medium_balanced": -0.01,
+              "medium_hub": 0.008333333333333333
+            },
+            "diff": -0.004702380952380953,
+            "hi": 0.0038095238095238087,
+            "lhs_mean": 0.4615714285714286,
+            "lo": -0.013006696428571428,
+            "pratt_p": 0.4307424873113632,
+            "rhs_mean": 0.46627380952380953
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              23,
+              6,
+              21
+            ],
+            "by_cell": {
+              "large_balanced": -0.001211104371018223,
+              "large_hub": 0.006267563705644201,
+              "medium_balanced": -0.0011248196248196244,
+              "medium_hub": 0.008222222222222221
+            },
+            "diff": 0.003038465483007144,
+            "hi": 0.011962685561478083,
+            "lhs_mean": 0.5359217649433021,
+            "lo": -0.005684587784866044,
+            "pratt_p": 0.8163170655315071,
+            "rhs_mean": 0.532883299460295
+          }
+        },
+        "reconcile_minus_prio_only": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              2,
+              7,
+              41
+            ],
+            "by_cell": {
+              "large_balanced": 33.300000000000004,
+              "large_hub": 3.46,
+              "medium_balanced": 4.139999999999994,
+              "medium_hub": 0.36
+            },
+            "diff": 10.315,
+            "hi": 12.454999999999995,
+            "lhs_mean": 54.16,
+            "lo": 8.260000000000002,
+            "pratt_p": 3.865352482534945e-12,
+            "rhs_mean": 43.845
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              43,
+              6,
+              1
+            ],
+            "by_cell": {
+              "large_balanced": -1833.2783713367319,
+              "large_hub": -760.5437411786005,
+              "medium_balanced": -179.0126438641263,
+              "medium_hub": -131.06664978130127
+            },
+            "diff": -725.97535154019,
+            "hi": -543.537782793717,
+            "lhs_mean": 3476.75726669737,
+            "lo": -945.619723026219,
+            "pratt_p": 3.410605131648481e-13,
+            "rhs_mean": 4202.73261823756
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              6,
+              44
+            ],
+            "by_cell": {
+              "large_balanced": 0.5751469641469642,
+              "large_hub": 0.12084126984126983,
+              "medium_balanced": 0.1725,
+              "medium_hub": 0.07242857142857143
+            },
+            "diff": 0.23522920135420133,
+            "hi": 0.2738014929514929,
+            "lhs_mean": 0.995,
+            "lo": 0.1978317717005217,
+            "pratt_p": 1.1368683772161603e-13,
+            "rhs_mean": 0.7597707986457987
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              34,
+              16
+            ],
+            "by_cell": {
+              "large_balanced": 0.0575,
+              "large_hub": 0.019404761904761904,
+              "medium_balanced": 0.005,
+              "medium_hub": 0.015
+            },
+            "diff": 0.024226190476190474,
+            "hi": 0.03634002976190475,
+            "lhs_mean": 0.4512202380952381,
+            "lo": 0.013333333333333332,
+            "pratt_p": 3.0517578125e-05,
+            "rhs_mean": 0.42699404761904763
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              3,
+              9,
+              38
+            ],
+            "by_cell": {
+              "large_balanced": 0.12320181790211404,
+              "large_hub": 0.02474832443098697,
+              "medium_balanced": 0.04023232323232323,
+              "medium_hub": 0.011295093795093795
+            },
+            "diff": 0.049869389840129515,
+            "hi": 0.06338158241332034,
+            "lhs_mean": 0.5287831419227637,
+            "lo": 0.03666452288069725,
+            "pratt_p": 2.455635694786906e-10,
+            "rhs_mean": 0.47891375208263415
+          }
+        },
+        "reconcile_minus_strict": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              3,
+              47
+            ],
+            "by_cell": {
+              "large_balanced": 57.88000000000001,
+              "large_hub": 3.86,
+              "medium_balanced": 9.619999999999997,
+              "medium_hub": 1.6
+            },
+            "diff": 18.24,
+            "hi": 21.134999999999994,
+            "lhs_mean": 54.16,
+            "lo": 15.274875,
+            "pratt_p": 1.4210854715202004e-14,
+            "rhs_mean": 35.92
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              48,
+              2,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -2591.872467951995,
+              "large_hub": -810.3848748785971,
+              "medium_balanced": -384.35068359130184,
+              "medium_hub": -350.703465762351
+            },
+            "diff": -1034.327873046061,
+            "hi": -811.498899070029,
+            "lhs_mean": 3476.75726669737,
+            "lo": -1324.4973672941264,
+            "pratt_p": 7.105427357601002e-15,
+            "rhs_mean": 4511.085139743432
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              2,
+              48
+            ],
+            "by_cell": {
+              "large_balanced": 0.7725928515928515,
+              "large_hub": 0.1778809523809524,
+              "medium_balanced": 0.37195959595959593,
+              "medium_hub": 0.17365079365079364
+            },
+            "diff": 0.3740210483960484,
+            "hi": 0.41992929917304916,
+            "lhs_mean": 0.995,
+            "lo": 0.327646833028083,
+            "pratt_p": 7.105427357601002e-15,
+            "rhs_mean": 0.6209789516039516
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              12,
+              37
+            ],
+            "by_cell": {
+              "large_balanced": 0.1725,
+              "large_hub": 0.03728571428571428,
+              "medium_balanced": 0.095,
+              "medium_hub": 0.03
+            },
+            "diff": 0.08369642857142857,
+            "hi": 0.10639925595238092,
+            "lhs_mean": 0.4512202380952381,
+            "lo": 0.06267782738095239,
+            "pratt_p": 1.2369127944111824e-10,
+            "rhs_mean": 0.36752380952380953
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              2,
+              3,
+              45
+            ],
+            "by_cell": {
+              "large_balanced": 0.1983432397159682,
+              "large_hub": 0.04023155929038282,
+              "medium_balanced": 0.10735642135642136,
+              "medium_hub": 0.026183982683982684
+            },
+            "diff": 0.09302880076168876,
+            "hi": 0.1105368141248334,
+            "lhs_mean": 0.5287831419227637,
+            "lo": 0.07619479636998167,
+            "pratt_p": 4.263256414560601e-13,
+            "rhs_mean": 0.4357543411610749
+          }
+        }
+      }
+    },
+    "calendar_init": {
+      "arms": {
+        "filter_only": {
+          "RT_participant": 87.39,
+          "RT_selected": 0.0,
+          "RT_total": 87.39,
+          "WT": 2001.4931976079347,
+          "aborts_sum": 0,
+          "attempts_sum": 600,
+          "commit_rate": 1.0,
+          "commits_sum": 600,
+          "first_ot_rate": 0.3702440476190476,
+          "intact_sum": 34,
+          "n": 200,
+          "partial_sum": 566,
+          "urgent_on_time_rate": 0.5120855195482417,
+          "w0_edit_frac": 0.9527161547212741,
+          "w0_team_frac": 0.7989192263936291,
+          "w1_edit_frac": 0.9446241674595623,
+          "w1_team_frac": 0.7906755470980019,
+          "w2_edit_frac": 0.9284916201117318,
+          "w2_team_frac": 0.7353351955307262
+        },
+        "immediate": {
+          "RT_participant": 0.0,
+          "RT_selected": 0.0,
+          "RT_total": 0.0,
+          "WT": 1768.4564085987402,
+          "aborts_sum": 1,
+          "attempts_sum": 601,
+          "commit_rate": 0.99875,
+          "commits_sum": 600,
+          "first_ot_rate": 0.4642559523809524,
+          "intact_sum": 205,
+          "n": 200,
+          "partial_sum": 395,
+          "urgent_on_time_rate": 0.5895372641895728,
+          "w0_edit_frac": 0.9527161547212741,
+          "w0_team_frac": 0.7989192263936291,
+          "w1_edit_frac": 0.9345374617737003,
+          "w1_team_frac": 0.7888952599388379,
+          "w2_edit_frac": 0.9210115073163802,
+          "w2_team_frac": 0.719704503480608
+        },
+        "prio_only": {
+          "RT_participant": 38.73,
+          "RT_selected": 0.0,
+          "RT_total": 38.73,
+          "WT": 7162.303608382903,
+          "aborts_sum": 1833,
+          "attempts_sum": 2167,
+          "commit_rate": 0.19802067377067378,
+          "commits_sum": 334,
+          "first_ot_rate": 0.11262499999999999,
+          "intact_sum": 120,
+          "n": 200,
+          "partial_sum": 214,
+          "urgent_on_time_rate": 0.2459682081334558,
+          "w0_edit_frac": 0.9527161547212741,
+          "w0_team_frac": 0.7989192263936291,
+          "w1_edit_frac": 0.9491250810110174,
+          "w1_team_frac": 0.7740332685245194,
+          "w2_edit_frac": 0.9177812745869394,
+          "w2_team_frac": 0.7354445318646735
+        },
+        "reconcile": {
+          "RT_participant": 87.575,
+          "RT_selected": 0.0,
+          "RT_total": 87.575,
+          "WT": 1999.0023108267415,
+          "aborts_sum": 6,
+          "attempts_sum": 606,
+          "commit_rate": 0.9934999999999999,
+          "commits_sum": 600,
+          "first_ot_rate": 0.3702440476190476,
+          "intact_sum": 34,
+          "n": 200,
+          "partial_sum": 566,
+          "urgent_on_time_rate": 0.5118223616535048,
+          "w0_edit_frac": 0.9527161547212741,
+          "w0_team_frac": 0.7989192263936291,
+          "w1_edit_frac": 0.9446241674595623,
+          "w1_team_frac": 0.7906755470980019,
+          "w2_edit_frac": 0.9284916201117318,
+          "w2_team_frac": 0.7353351955307262
+        },
+        "reconcile_frontier": {
+          "RT_participant": 87.445,
+          "RT_selected": 87.04585879649791,
+          "RT_total": 160.3908587964979,
+          "WT": 1974.806116009297,
+          "aborts_sum": 1,
+          "attempts_sum": 601,
+          "commit_rate": 0.99875,
+          "commits_sum": 600,
+          "first_ot_rate": 0.4126845238095238,
+          "intact_sum": 157,
+          "n": 200,
+          "partial_sum": 443,
+          "urgent_on_time_rate": 0.5486879229787427,
+          "w0_edit_frac": 0.9527161547212741,
+          "w0_team_frac": 0.7989192263936291,
+          "w1_edit_frac": 0.92577224527432,
+          "w1_team_frac": 0.7835869064084832,
+          "w2_edit_frac": 0.9098811197750224,
+          "w2_team_frac": 0.7318164387063786
+        },
+        "reconcile_guard": {
+          "RT_participant": 87.515,
+          "RT_selected": 16.989491675560313,
+          "RT_total": 101.52449167556031,
+          "WT": 1955.2089684912364,
+          "aborts_sum": 6,
+          "attempts_sum": 606,
+          "commit_rate": 0.9934999999999999,
+          "commits_sum": 600,
+          "first_ot_rate": 0.3813392857142857,
+          "intact_sum": 119,
+          "n": 200,
+          "partial_sum": 481,
+          "urgent_on_time_rate": 0.5300222047689153,
+          "w0_edit_frac": 0.9527161547212741,
+          "w0_team_frac": 0.7989192263936291,
+          "w1_edit_frac": 0.9401491551024261,
+          "w1_team_frac": 0.7873123760974228,
+          "w2_edit_frac": 0.9228041462084016,
+          "w2_team_frac": 0.7322695035460993
+        },
+        "strict": {
+          "RT_participant": 17.935,
+          "RT_selected": 0.0,
+          "RT_total": 17.935,
+          "WT": 8545.264991571825,
+          "aborts_sum": 2473,
+          "attempts_sum": 2602,
+          "commit_rate": 0.062994338994339,
+          "commits_sum": 129,
+          "first_ot_rate": 0.079375,
+          "intact_sum": 129,
+          "n": 200,
+          "partial_sum": 0,
+          "urgent_on_time_rate": 0.20367306985669986,
+          "w0_edit_frac": 0.9527161547212741,
+          "w0_team_frac": 0.7989192263936291,
+          "w1_edit_frac": 0.9847828501610574,
+          "w1_team_frac": 0.7887370876374542,
+          "w2_edit_frac": 0.9867206842223722,
+          "w2_team_frac": 0.7958586540625703
+        }
+      },
+      "contrasts": {
+        "filter_only_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              2,
+              47,
+              1
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": -0.35999999999999943,
+              "medium_hub": -0.38
+            },
+            "diff": -0.18499999999999986,
+            "hi": 0.01,
+            "lhs_mean": 87.39,
+            "lo": -0.4749999999999996,
+            "pratt_p": 0.5,
+            "rhs_mean": 87.575
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              1,
+              46,
+              3
+            ],
+            "by_cell": {
+              "large_balanced": 4.368372597146145,
+              "large_hub": 0.0,
+              "medium_balanced": 5.678918385429451,
+              "medium_hub": -0.08374385780247394
+            },
+            "diff": 2.4908867811932804,
+            "hi": 6.260647415322336,
+            "lhs_mean": 2001.4931976079347,
+            "lo": -0.020935964450618485,
+            "pratt_p": 0.25,
+            "rhs_mean": 1999.0023108267415
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              46,
+              4
+            ],
+            "by_cell": {
+              "large_balanced": 0.008,
+              "large_hub": 0.0,
+              "medium_balanced": 0.013000000000000001,
+              "medium_hub": 0.005
+            },
+            "diff": 0.006500000000000001,
+            "hi": 0.013250000000000001,
+            "lhs_mean": 1.0,
+            "lo": 0.00125,
+            "pratt_p": 0.125,
+            "rhs_mean": 0.9935
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              50,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0,
+              "medium_hub": 0.0
+            },
+            "diff": 0.0,
+            "hi": 0.0,
+            "lhs_mean": 0.3702440476190476,
+            "lo": 0.0,
+            "pratt_p": 1.0,
+            "rhs_mean": 0.3702440476190476
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              49,
+              1
+            ],
+            "by_cell": {
+              "large_balanced": 0.0010526315789473684,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0,
+              "medium_hub": 0.0
+            },
+            "diff": 0.0002631578947368421,
+            "hi": 0.0007894736842105263,
+            "lhs_mean": 0.5120855195482417,
+            "lo": 0.0,
+            "pratt_p": 1.0,
+            "rhs_mean": 0.5118223616535048
+          }
+        },
+        "immediate_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -119.92,
+              "large_hub": -112.62,
+              "medium_balanced": -59.68000000000001,
+              "medium_hub": -58.08
+            },
+            "diff": -87.575,
+            "hi": -87.29,
+            "lhs_mean": 0.0,
+            "lo": -87.895,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 87.575
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              40,
+              0,
+              10
+            ],
+            "by_cell": {
+              "large_balanced": -136.28649044896514,
+              "large_hub": -357.78463609221495,
+              "medium_balanced": -180.52991410828452,
+              "medium_hub": -247.58256826254052
+            },
+            "diff": -230.54590222800124,
+            "hi": -145.787378420929,
+            "lhs_mean": 1768.4564085987402,
+            "lo": -314.89514004360547,
+            "pratt_p": 1.0633089786438177e-06,
+            "rhs_mean": 1999.0023108267415
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              45,
+              4
+            ],
+            "by_cell": {
+              "large_balanced": 0.008,
+              "large_hub": 0.0,
+              "medium_balanced": 0.008,
+              "medium_hub": 0.005
+            },
+            "diff": 0.00525,
+            "hi": 0.0125,
+            "lhs_mean": 0.99875,
+            "lo": -0.00125,
+            "pratt_p": 0.25,
+            "rhs_mean": 0.9935
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              5,
+              3,
+              42
+            ],
+            "by_cell": {
+              "large_balanced": 0.12357142857142858,
+              "large_hub": 0.050809523809523804,
+              "medium_balanced": 0.09,
+              "medium_hub": 0.11166666666666666
+            },
+            "diff": 0.09401190476190475,
+            "hi": 0.11669077380952379,
+            "lhs_mean": 0.4642559523809524,
+            "lo": 0.07217842261904761,
+            "pratt_p": 1.0757617019407917e-10,
+            "rhs_mean": 0.3702440476190476
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              4,
+              0,
+              46
+            ],
+            "by_cell": {
+              "large_balanced": 0.06849475277941423,
+              "large_hub": 0.06361233211233211,
+              "medium_balanced": 0.08706204906204906,
+              "medium_hub": 0.0916904761904762
+            },
+            "diff": 0.0777149025360679,
+            "hi": 0.09470083027049264,
+            "lhs_mean": 0.5895372641895728,
+            "lo": 0.06067018022878208,
+            "pratt_p": 1.7687185049908294e-11,
+            "rhs_mean": 0.5118223616535048
+          }
+        },
+        "immediate_minus_reconcile_guard": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -134.12727774701273,
+              "large_hub": -126.42192834875812,
+              "medium_balanced": -73.84386112473717,
+              "medium_hub": -71.70489948173322
+            },
+            "diff": -101.5244916755603,
+            "hi": -101.1370287157767,
+            "lhs_mean": 0.0,
+            "lo": -101.9531316364165,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 101.52449167556031
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              41,
+              0,
+              9
+            ],
+            "by_cell": {
+              "large_balanced": -218.90922015377834,
+              "large_hub": -278.4968065008362,
+              "medium_balanced": -176.39040881540612,
+              "medium_hub": -73.21380409996503
+            },
+            "diff": -186.75255989249644,
+            "hi": -112.64443974624052,
+            "lhs_mean": 1768.4564085987402,
+            "lo": -262.5963799174986,
+            "pratt_p": 9.898605478397826e-06,
+            "rhs_mean": 1955.2089684912364
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              45,
+              4
+            ],
+            "by_cell": {
+              "large_balanced": 0.013000000000000001,
+              "large_hub": 0.0,
+              "medium_balanced": 0.008,
+              "medium_hub": 0.0
+            },
+            "diff": 0.00525,
+            "hi": 0.0125,
+            "lhs_mean": 0.99875,
+            "lo": -0.00125,
+            "pratt_p": 0.25,
+            "rhs_mean": 0.9935
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              5,
+              6,
+              39
+            ],
+            "by_cell": {
+              "large_balanced": 0.14107142857142857,
+              "large_hub": 0.023928571428571428,
+              "medium_balanced": 0.09,
+              "medium_hub": 0.07666666666666666
+            },
+            "diff": 0.08291666666666668,
+            "hi": 0.10800595238095237,
+            "lhs_mean": 0.4642559523809524,
+            "lo": 0.05916666666666666,
+            "pratt_p": 1.7474235392000992e-08,
+            "rhs_mean": 0.3813392857142857
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              6,
+              1,
+              43
+            ],
+            "by_cell": {
+              "large_balanced": 0.08308411903004043,
+              "large_hub": 0.03912691230338289,
+              "medium_balanced": 0.07507936507936508,
+              "medium_hub": 0.04076984126984127
+            },
+            "diff": 0.05951505942065741,
+            "hi": 0.07452025469417362,
+            "lhs_mean": 0.5895372641895728,
+            "lo": 0.04510183793065174,
+            "pratt_p": 1.361115664622048e-10,
+            "rhs_mean": 0.5300222047689153
+          }
+        },
+        "prio_only_minus_strict": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 10.02,
+              "large_hub": 18.68,
+              "medium_balanced": 38.53999999999999,
+              "medium_hub": 15.94
+            },
+            "diff": 20.795,
+            "hi": 23.465124999999997,
+            "lhs_mean": 38.73,
+            "lo": 18.195,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 17.935
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              45,
+              0,
+              5
+            ],
+            "by_cell": {
+              "large_balanced": -43.547659860287496,
+              "large_hub": -3711.595909671454,
+              "medium_balanced": -839.4993139200403,
+              "medium_hub": -937.2026493039081
+            },
+            "diff": -1382.9613831889226,
+            "hi": -998.8638407928388,
+            "lhs_mean": 7162.303608382903,
+            "lo": -1783.2637858071785,
+            "pratt_p": 1.2871659293978155e-10,
+            "rhs_mean": 8545.264991571825
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.05007659007659008,
+              "large_hub": 0.08226456876456875,
+              "medium_balanced": 0.29505877455877455,
+              "medium_hub": 0.1127054057054057
+            },
+            "diff": 0.1350263347763348,
+            "hi": 0.15512040390165385,
+            "lhs_mean": 0.19802067377067378,
+            "lo": 0.1155803130896881,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.062994338994339
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              37,
+              13
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.008,
+              "medium_balanced": 0.11,
+              "medium_hub": 0.015
+            },
+            "diff": 0.03325,
+            "hi": 0.05125,
+            "lhs_mean": 0.112625,
+            "lo": 0.017,
+            "pratt_p": 0.000244140625,
+            "rhs_mean": 0.079375
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              11,
+              8,
+              31
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.040750538677009264,
+              "medium_balanced": 0.05591991341991342,
+              "medium_hub": 0.07251010101010101
+            },
+            "diff": 0.04229513827675592,
+            "hi": 0.06051253156565655,
+            "lhs_mean": 0.24596820813345582,
+            "lo": 0.02456762650135812,
+            "pratt_p": 0.00010461154397489736,
+            "rhs_mean": 0.2036730698566999
+          }
+        },
+        "reconcile_frontier_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 135.3096012554806,
+              "large_hub": 58.387065629654124,
+              "medium_balanced": 58.259019414787765,
+              "medium_hub": 39.30774888606909
+            },
+            "diff": 72.81585879649789,
+            "hi": 74.35040452762236,
+            "lhs_mean": 160.3908587964979,
+            "lo": 71.29581116749776,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 87.575
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              26,
+              0,
+              24
+            ],
+            "by_cell": {
+              "large_balanced": 206.8719150377397,
+              "large_hub": -86.28368234254522,
+              "medium_balanced": -5.594858463012145,
+              "medium_hub": -211.77815350196
+            },
+            "diff": -24.19619481744442,
+            "hi": 56.90559398539358,
+            "lhs_mean": 1974.806116009297,
+            "lo": -103.98983161289841,
+            "pratt_p": 0.7304479390240814,
+            "rhs_mean": 1999.0023108267415
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              45,
+              4
+            ],
+            "by_cell": {
+              "large_balanced": 0.008,
+              "large_hub": 0.0,
+              "medium_balanced": 0.008,
+              "medium_hub": 0.005
+            },
+            "diff": 0.00525,
+            "hi": 0.0125,
+            "lhs_mean": 0.99875,
+            "lo": -0.00125,
+            "pratt_p": 0.25,
+            "rhs_mean": 0.9935
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              7,
+              12,
+              31
+            ],
+            "by_cell": {
+              "large_balanced": 0.03321428571428571,
+              "large_hub": 0.014880952380952382,
+              "medium_balanced": 0.08666666666666666,
+              "medium_hub": 0.035
+            },
+            "diff": 0.04244047619047619,
+            "hi": 0.061154910714285714,
+            "lhs_mean": 0.4126845238095238,
+            "lo": 0.02498214285714286,
+            "pratt_p": 1.5408651961479336e-05,
+            "rhs_mean": 0.3702440476190476
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              13,
+              0,
+              37
+            ],
+            "by_cell": {
+              "large_balanced": 0.006647693839341436,
+              "large_hub": 0.02740185304891187,
+              "medium_balanced": 0.057833333333333334,
+              "medium_hub": 0.055579365079365076
+            },
+            "diff": 0.03686556132523793,
+            "hi": 0.05386715995623443,
+            "lhs_mean": 0.5486879229787427,
+            "lo": 0.019885772466571326,
+            "pratt_p": 9.468707561843814e-05,
+            "rhs_mean": 0.5118223616535048
+          }
+        },
+        "reconcile_guard_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 14.207277747012716,
+              "large_hub": 13.801928348758128,
+              "medium_balanced": 14.163861124737162,
+              "medium_hub": 13.624899481733218
+            },
+            "diff": 13.949491675560305,
+            "hi": 14.388682336840578,
+            "lhs_mean": 101.52449167556031,
+            "lo": 13.506189658334744,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 87.575
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              27,
+              0,
+              23
+            ],
+            "by_cell": {
+              "large_balanced": 82.62272970481321,
+              "large_hub": -79.28782959137874,
+              "medium_balanced": -4.139505292878406,
+              "medium_hub": -174.3687641625755
+            },
+            "diff": -43.79334233550486,
+            "hi": 9.3069584858585,
+            "lhs_mean": 1955.2089684912364,
+            "lo": -99.57268189889085,
+            "pratt_p": 0.31832456588976044,
+            "rhs_mean": 1999.0023108267415
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              2,
+              46,
+              2
+            ],
+            "by_cell": {
+              "large_balanced": -0.005,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0,
+              "medium_hub": 0.005
+            },
+            "diff": 0.0,
+            "hi": 0.005,
+            "lhs_mean": 0.9935,
+            "lo": -0.005,
+            "pratt_p": 1.0,
+            "rhs_mean": 0.9935
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              9,
+              23,
+              18
+            ],
+            "by_cell": {
+              "large_balanced": -0.0175,
+              "large_hub": 0.026880952380952384,
+              "medium_balanced": 0.0,
+              "medium_hub": 0.035
+            },
+            "diff": 0.011095238095238096,
+            "hi": 0.024184672619047616,
+            "lhs_mean": 0.3813392857142857,
+            "lo": -0.0022441964285714283,
+            "pratt_p": 0.07739907503128052,
+            "rhs_mean": 0.3702440476190476
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              15,
+              3,
+              32
+            ],
+            "by_cell": {
+              "large_balanced": -0.014589366250626177,
+              "large_hub": 0.02448541980894922,
+              "medium_balanced": 0.011982683982683982,
+              "medium_hub": 0.050920634920634915
+            },
+            "diff": 0.018199843115410487,
+            "hi": 0.028007697225253828,
+            "lhs_mean": 0.5300222047689153,
+            "lo": 0.008514601155904453,
+            "pratt_p": 0.0016661731282425762,
+            "rhs_mean": 0.5118223616535048
+          }
+        },
+        "reconcile_guard_minus_reconcile_frontier": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -121.1023235084679,
+              "large_hub": -44.585137280896,
+              "medium_balanced": -44.095158290050605,
+              "medium_hub": -25.682849404335876
+            },
+            "diff": -58.8663671209376,
+            "hi": -57.43627965746927,
+            "lhs_mean": 101.52449167556031,
+            "lo": -60.3121611579505,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 160.3908587964979
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              27,
+              0,
+              23
+            ],
+            "by_cell": {
+              "large_balanced": -124.24918533292652,
+              "large_hub": 6.995852751166492,
+              "medium_balanced": 1.4553531701337392,
+              "medium_hub": 37.409389339384546
+            },
+            "diff": -19.597147518060442,
+            "hi": 57.894119756779666,
+            "lhs_mean": 1955.2089684912364,
+            "lo": -96.3809577907499,
+            "pratt_p": 0.4151920088524754,
+            "rhs_mean": 1974.806116009297
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              4,
+              45,
+              1
+            ],
+            "by_cell": {
+              "large_balanced": -0.013000000000000001,
+              "large_hub": 0.0,
+              "medium_balanced": -0.008,
+              "medium_hub": 0.0
+            },
+            "diff": -0.00525,
+            "hi": 0.00125,
+            "lhs_mean": 0.9935,
+            "lo": -0.0125,
+            "pratt_p": 0.25,
+            "rhs_mean": 0.99875
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              27,
+              16,
+              7
+            ],
+            "by_cell": {
+              "large_balanced": -0.05071428571428571,
+              "large_hub": 0.012000000000000002,
+              "medium_balanced": -0.08666666666666666,
+              "medium_hub": 0.0
+            },
+            "diff": -0.03134523809523809,
+            "hi": -0.017761160714285722,
+            "lhs_mean": 0.3813392857142857,
+            "lo": -0.04559553571428571,
+            "pratt_p": 6.761320400983095e-05,
+            "rhs_mean": 0.4126845238095238
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              33,
+              3,
+              14
+            ],
+            "by_cell": {
+              "large_balanced": -0.021237060089967615,
+              "large_hub": -0.0029164332399626513,
+              "medium_balanced": -0.04585064935064935,
+              "medium_hub": -0.004658730158730159
+            },
+            "diff": -0.018665718209827445,
+            "hi": -0.006284785140175972,
+            "lhs_mean": 0.5300222047689153,
+            "lo": -0.03080507155054137,
+            "pratt_p": 0.003198985776023733,
+            "rhs_mean": 0.5486879229787427
+          }
+        },
+        "reconcile_minus_prio_only": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 109.46,
+              "large_hub": 42.94,
+              "medium_balanced": 19.900000000000013,
+              "medium_hub": 23.08
+            },
+            "diff": 48.845,
+            "hi": 51.195,
+            "lhs_mean": 87.575,
+            "lo": 46.515,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 38.73
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -4241.520162389473,
+              "large_hub": -12537.777988141112,
+              "medium_balanced": -1124.2279147294996,
+              "medium_hub": -2749.67912496456
+            },
+            "diff": -5163.3012975561605,
+            "hi": -4521.795751604113,
+            "lhs_mean": 1999.0023108267415,
+            "lo": -5832.948938209367,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 7162.303608382903
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.9392567432567432,
+              "large_hub": 0.7811113886113887,
+              "medium_balanced": 0.677558941058941,
+              "medium_hub": 0.7839902319902321
+            },
+            "diff": 0.795479326229326,
+            "hi": 0.8167215593434343,
+            "lhs_mean": 0.9935,
+            "lo": 0.7733343472499724,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.19802067377067378
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.2725,
+              "large_hub": 0.15797619047619046,
+              "medium_balanced": 0.27166666666666667,
+              "medium_hub": 0.32833333333333337
+            },
+            "diff": 0.25761904761904764,
+            "hi": 0.29628645833333334,
+            "lhs_mean": 0.3702440476190476,
+            "lo": 0.2194994047619048,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.112625
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.26438260156708127,
+              "large_hub": 0.2536891351682373,
+              "medium_balanced": 0.24764069264069263,
+              "medium_hub": 0.2977041847041847
+            },
+            "diff": 0.265854153520049,
+            "hi": 0.29386283381688383,
+            "lhs_mean": 0.5118223616535048,
+            "lo": 0.23809201195616428,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.24596820813345582
+          }
+        },
+        "reconcile_minus_strict": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 119.48,
+              "large_hub": 61.62,
+              "medium_balanced": 58.44000000000001,
+              "medium_hub": 39.02
+            },
+            "diff": 69.64,
+            "hi": 71.88012499999999,
+            "lhs_mean": 87.575,
+            "lo": 67.36,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 17.935
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -4285.067822249761,
+              "large_hub": -16249.373897812568,
+              "medium_balanced": -1963.72722864954,
+              "medium_hub": -3686.8817742684682
+            },
+            "diff": -6546.2626807450815,
+            "hi": -5936.557550269085,
+            "lhs_mean": 1999.0023108267415,
+            "lo": -7160.465800118953,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 8545.264991571825
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.9893333333333334,
+              "large_hub": 0.8633759573759573,
+              "medium_balanced": 0.9726177156177157,
+              "medium_hub": 0.8966956376956376
+            },
+            "diff": 0.930505661005661,
+            "hi": 0.9417477151320902,
+            "lhs_mean": 0.9935,
+            "lo": 0.9191170156232654,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.062994338994339
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.2725,
+              "large_hub": 0.16597619047619047,
+              "medium_balanced": 0.38166666666666665,
+              "medium_hub": 0.3433333333333334
+            },
+            "diff": 0.2908690476190476,
+            "hi": 0.3277206845238096,
+            "lhs_mean": 0.3702440476190476,
+            "lo": 0.25405312499999994,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.079375
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.26438260156708127,
+              "large_hub": 0.2944396738452466,
+              "medium_balanced": 0.30356060606060603,
+              "medium_hub": 0.3702142857142857
+            },
+            "diff": 0.3081492917968049,
+            "hi": 0.3384123582302855,
+            "lhs_mean": 0.5118223616535048,
+            "lo": 0.27838689355998825,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.2036730698566999
+          }
+        }
+      }
+    },
+    "random_init": {
+      "arms": {
+        "filter_only": {
+          "RT_participant": 87.475,
+          "RT_selected": 0.0,
+          "RT_total": 87.475,
+          "WT": 2250.1854947576007,
+          "aborts_sum": 0,
+          "attempts_sum": 600,
+          "commit_rate": 1.0,
+          "commits_sum": 600,
+          "first_ot_rate": 0.3694880952380952,
+          "intact_sum": 33,
+          "n": 200,
+          "partial_sum": 567,
+          "urgent_on_time_rate": 0.5193480437046614,
+          "w0_edit_frac": 0.9986230636833047,
+          "w0_team_frac": 0.9790017211703959,
+          "w1_edit_frac": 0.9298666666666666,
+          "w1_team_frac": 0.8112888888888888,
+          "w2_edit_frac": 0.9165608331216663,
+          "w2_team_frac": 0.7368554737109474
+        },
+        "immediate": {
+          "RT_participant": 0.0,
+          "RT_selected": 0.0,
+          "RT_total": 0.0,
+          "WT": 1952.902055560374,
+          "aborts_sum": 11,
+          "attempts_sum": 611,
+          "commit_rate": 0.9898928571428571,
+          "commits_sum": 600,
+          "first_ot_rate": 0.4757619047619048,
+          "intact_sum": 209,
+          "n": 200,
+          "partial_sum": 391,
+          "urgent_on_time_rate": 0.585207483326712,
+          "w0_edit_frac": 0.9986230636833047,
+          "w0_team_frac": 0.9790017211703959,
+          "w1_edit_frac": 0.931228452186536,
+          "w1_team_frac": 0.7907820722191979,
+          "w2_edit_frac": 0.9129690585911784,
+          "w2_team_frac": 0.717577353522054
+        },
+        "prio_only": {
+          "RT_participant": 35.745,
+          "RT_selected": 0.0,
+          "RT_total": 35.745,
+          "WT": 8101.269746355032,
+          "aborts_sum": 2078,
+          "attempts_sum": 2349,
+          "commit_rate": 0.15182993395493397,
+          "commits_sum": 271,
+          "first_ot_rate": 0.14808928571428573,
+          "intact_sum": 127,
+          "n": 200,
+          "partial_sum": 144,
+          "urgent_on_time_rate": 0.21398054173208972,
+          "w0_edit_frac": 0.9986230636833047,
+          "w0_team_frac": 0.9790017211703959,
+          "w1_edit_frac": 0.9834686491245231,
+          "w1_team_frac": 0.9498190355081678,
+          "w2_edit_frac": 0.9502373296585516,
+          "w2_team_frac": 0.8900627775225846
+        },
+        "reconcile": {
+          "RT_participant": 87.475,
+          "RT_selected": 0.0,
+          "RT_total": 87.475,
+          "WT": 2255.6260893339368,
+          "aborts_sum": 6,
+          "attempts_sum": 606,
+          "commit_rate": 0.993,
+          "commits_sum": 600,
+          "first_ot_rate": 0.3694880952380952,
+          "intact_sum": 33,
+          "n": 200,
+          "partial_sum": 567,
+          "urgent_on_time_rate": 0.5184289260576026,
+          "w0_edit_frac": 0.9986230636833047,
+          "w0_team_frac": 0.9790017211703959,
+          "w1_edit_frac": 0.9298666666666666,
+          "w1_team_frac": 0.8112888888888888,
+          "w2_edit_frac": 0.9163068326136652,
+          "w2_team_frac": 0.7366014732029464
+        },
+        "reconcile_frontier": {
+          "RT_participant": 87.535,
+          "RT_selected": 90.77114809080597,
+          "RT_total": 163.84614809080594,
+          "WT": 2383.7871716200334,
+          "aborts_sum": 10,
+          "attempts_sum": 610,
+          "commit_rate": 0.990625,
+          "commits_sum": 600,
+          "first_ot_rate": 0.3977916666666667,
+          "intact_sum": 166,
+          "n": 200,
+          "partial_sum": 434,
+          "urgent_on_time_rate": 0.5422264537932865,
+          "w0_edit_frac": 0.9986230636833047,
+          "w0_team_frac": 0.9790017211703959,
+          "w1_edit_frac": 0.9170799617158271,
+          "w1_team_frac": 0.7945706081962934,
+          "w2_edit_frac": 0.9109171349994021,
+          "w2_team_frac": 0.7466220255889034
+        },
+        "reconcile_guard": {
+          "RT_participant": 87.48,
+          "RT_selected": 16.931669052181014,
+          "RT_total": 101.44666905218101,
+          "WT": 2223.202610304772,
+          "aborts_sum": 8,
+          "attempts_sum": 608,
+          "commit_rate": 0.99175,
+          "commits_sum": 600,
+          "first_ot_rate": 0.384,
+          "intact_sum": 122,
+          "n": 200,
+          "partial_sum": 478,
+          "urgent_on_time_rate": 0.5290035462071991,
+          "w0_edit_frac": 0.9986230636833047,
+          "w0_team_frac": 0.9790017211703959,
+          "w1_edit_frac": 0.9256900212314225,
+          "w1_team_frac": 0.8070594479830149,
+          "w2_edit_frac": 0.9212075660779155,
+          "w2_team_frac": 0.7475886258298885
+        },
+        "strict": {
+          "RT_participant": 20.425,
+          "RT_selected": 0.0,
+          "RT_total": 20.425,
+          "WT": 9664.618630153986,
+          "aborts_sum": 2534,
+          "attempts_sum": 2675,
+          "commit_rate": 0.06742296592296591,
+          "commits_sum": 141,
+          "first_ot_rate": 0.14038095238095238,
+          "intact_sum": 141,
+          "n": 200,
+          "partial_sum": 0,
+          "urgent_on_time_rate": 0.18564597433869878,
+          "w0_edit_frac": 0.9986230636833047,
+          "w0_team_frac": 0.9790017211703959,
+          "w1_edit_frac": 0.9947012069473065,
+          "w1_team_frac": 0.967618486900206,
+          "w2_edit_frac": 0.9901608620958926,
+          "w2_team_frac": 0.9395595814461971
+        }
+      },
+      "contrasts": {
+        "filter_only_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              50,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": -5.684341886080802e-15,
+              "medium_hub": 0.0
+            },
+            "diff": -1.4210854715202005e-15,
+            "hi": 0.0,
+            "lhs_mean": 87.475,
+            "lo": -3.552713678800501e-15,
+            "pratt_p": 1.0,
+            "rhs_mean": 87.475
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              4,
+              45,
+              1
+            ],
+            "by_cell": {
+              "large_balanced": -3.575793737847698,
+              "large_hub": 0.0,
+              "medium_balanced": -5.680446085548865,
+              "medium_hub": -12.506138481948437
+            },
+            "diff": -5.44059457633625,
+            "hi": 0.05312648635486029,
+            "lhs_mean": 2250.1854947576007,
+            "lo": -13.400086916410363,
+            "pratt_p": 0.1875,
+            "rhs_mean": 2255.6260893339368
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              45,
+              5
+            ],
+            "by_cell": {
+              "large_balanced": 0.005,
+              "large_hub": 0.0,
+              "medium_balanced": 0.018000000000000002,
+              "medium_hub": 0.005
+            },
+            "diff": 0.006999999999999999,
+            "hi": 0.013500000000000002,
+            "lhs_mean": 1.0,
+            "lo": 0.00125,
+            "pratt_p": 0.0625,
+            "rhs_mean": 0.993
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              50,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0,
+              "medium_hub": 0.0
+            },
+            "diff": 0.0,
+            "hi": 0.0,
+            "lhs_mean": 0.3694880952380952,
+            "lo": 0.0,
+            "pratt_p": 1.0,
+            "rhs_mean": 0.3694880952380952
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              48,
+              2
+            ],
+            "by_cell": {
+              "large_balanced": 0.001176470588235294,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0025,
+              "medium_hub": 0.0
+            },
+            "diff": 0.0009191176470588236,
+            "hi": 0.002463235294117647,
+            "lhs_mean": 0.5193480437046614,
+            "lo": 0.0,
+            "pratt_p": 0.5,
+            "rhs_mean": 0.5184289260576025
+          }
+        },
+        "immediate_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -120.0,
+              "large_hub": -112.82,
+              "medium_balanced": -59.28000000000001,
+              "medium_hub": -57.8
+            },
+            "diff": -87.475,
+            "hi": -87.23,
+            "lhs_mean": 0.0,
+            "lo": -87.715,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 87.475
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              44,
+              0,
+              6
+            ],
+            "by_cell": {
+              "large_balanced": -501.4891117629932,
+              "large_hub": -321.1380381855301,
+              "medium_balanced": -290.0968879587575,
+              "medium_hub": -98.17209718697032
+            },
+            "diff": -302.7240337735628,
+            "hi": -213.9135690284922,
+            "lhs_mean": 1952.902055560374,
+            "lo": -384.9934162397105,
+            "pratt_p": 1.757493883758343e-08,
+            "rhs_mean": 2255.6260893339368
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              5,
+              41,
+              4
+            ],
+            "by_cell": {
+              "large_balanced": -0.0030000000000000005,
+              "large_hub": -0.005,
+              "medium_balanced": 0.0019999999999999996,
+              "medium_hub": -0.006428571428571429
+            },
+            "diff": -0.003107142857142858,
+            "hi": 0.006392857142857142,
+            "lhs_mean": 0.9898928571428571,
+            "lo": -0.013107142857142859,
+            "pratt_p": 0.58984375,
+            "rhs_mean": 0.993
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              3,
+              5,
+              42
+            ],
+            "by_cell": {
+              "large_balanced": 0.12928571428571428,
+              "large_hub": 0.06247619047619048,
+              "medium_balanced": 0.13833333333333334,
+              "medium_hub": 0.095
+            },
+            "diff": 0.10627380952380953,
+            "hi": 0.12966696428571428,
+            "lhs_mean": 0.4757619047619048,
+            "lo": 0.08263616071428571,
+            "pratt_p": 2.4385826691286638e-11,
+            "rhs_mean": 0.3694880952380952
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              6,
+              0,
+              44
+            ],
+            "by_cell": {
+              "large_balanced": 0.08775954179605412,
+              "large_hub": 0.050801296226992816,
+              "medium_balanced": 0.08372655122655123,
+              "medium_hub": 0.044826839826839826
+            },
+            "diff": 0.0667785572691095,
+            "hi": 0.08357262382041183,
+            "lhs_mean": 0.585207483326712,
+            "lo": 0.049623190604363,
+            "pratt_p": 1.754044021140544e-09,
+            "rhs_mean": 0.5184289260576025
+          }
+        },
+        "immediate_minus_reconcile_guard": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -133.99957780275608,
+              "large_hub": -126.62192834875812,
+              "medium_balanced": -73.604497974658,
+              "medium_hub": -71.56067208255185
+            },
+            "diff": -101.44666905218101,
+            "hi": -101.11137140095532,
+            "lhs_mean": 0.0,
+            "lo": -101.79230062404311,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 101.44666905218101
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              41,
+              0,
+              9
+            ],
+            "by_cell": {
+              "large_balanced": -635.1297279905974,
+              "large_hub": -181.82392325260457,
+              "medium_balanced": -295.5689232718037,
+              "medium_hub": 31.320355537414088
+            },
+            "diff": -270.30055474439786,
+            "hi": -179.02333466936668,
+            "lhs_mean": 1952.902055560374,
+            "lo": -357.4253785482516,
+            "pratt_p": 2.4721383162784605e-07,
+            "rhs_mean": 2223.202610304772
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              5,
+              41,
+              4
+            ],
+            "by_cell": {
+              "large_balanced": -0.0030000000000000005,
+              "large_hub": -0.005,
+              "medium_balanced": -0.0010000000000000009,
+              "medium_hub": 0.0015714285714285715
+            },
+            "diff": -0.0018571428571428578,
+            "hi": 0.008785714285714286,
+            "lhs_mean": 0.9898928571428571,
+            "lo": -0.012679464285714283,
+            "pratt_p": 0.77734375,
+            "rhs_mean": 0.99175
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              5,
+              2,
+              43
+            ],
+            "by_cell": {
+              "large_balanced": 0.13178571428571428,
+              "large_hub": 0.04026190476190476,
+              "medium_balanced": 0.14333333333333334,
+              "medium_hub": 0.051666666666666666
+            },
+            "diff": 0.09176190476190475,
+            "hi": 0.114315625,
+            "lhs_mean": 0.4757619047619048,
+            "lo": 0.06799375,
+            "pratt_p": 3.063149733861792e-09,
+            "rhs_mean": 0.384
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              7,
+              0,
+              43
+            ],
+            "by_cell": {
+              "large_balanced": 0.09072179916970603,
+              "large_hub": 0.02978875450315079,
+              "medium_balanced": 0.0862085137085137,
+              "medium_hub": 0.018096681096681097
+            },
+            "diff": 0.05620393711951291,
+            "hi": 0.07168204703153258,
+            "lhs_mean": 0.585207483326712,
+            "lo": 0.03939615178178094,
+            "pratt_p": 3.094002387626915e-08,
+            "rhs_mean": 0.5290035462071991
+          }
+        },
+        "prio_only_minus_strict": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              8,
+              42
+            ],
+            "by_cell": {
+              "large_balanced": 4.74,
+              "large_hub": 22.2,
+              "medium_balanced": 21.36,
+              "medium_hub": 12.980000000000004
+            },
+            "diff": 15.32,
+            "hi": 18.145,
+            "lhs_mean": 35.745,
+            "lo": 12.554875,
+            "pratt_p": 4.547473508864641e-13,
+            "rhs_mean": 20.425
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              44,
+              5,
+              1
+            ],
+            "by_cell": {
+              "large_balanced": -141.3178377718109,
+              "large_hub": -3800.1743949561032,
+              "medium_balanced": -1352.6629056986205,
+              "medium_hub": -959.2403967692765
+            },
+            "diff": -1563.3488837989528,
+            "hi": -1165.9930857930697,
+            "lhs_mean": 8101.269746355032,
+            "lo": -1996.6061880889217,
+            "pratt_p": 1.2505552149377763e-12,
+            "rhs_mean": 9664.618630153986
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              1,
+              5,
+              44
+            ],
+            "by_cell": {
+              "large_balanced": 0.0083003663003663,
+              "large_hub": 0.08694877344877344,
+              "medium_balanced": 0.13592224442224443,
+              "medium_hub": 0.10645648795648796
+            },
+            "diff": 0.08440696803196804,
+            "hi": 0.10128230172605172,
+            "lhs_mean": 0.15182993395493397,
+            "lo": 0.06822682005494506,
+            "pratt_p": 1.7053025658242404e-13,
+            "rhs_mean": 0.06742296592296593
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              45,
+              5
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.020833333333333336,
+              "medium_balanced": 0.01,
+              "medium_hub": 0.0
+            },
+            "diff": 0.007708333333333333,
+            "hi": 0.016875,
+            "lhs_mean": 0.1480892857142857,
+            "lo": 0.00125,
+            "pratt_p": 0.0625,
+            "rhs_mean": 0.14038095238095238
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              4,
+              19,
+              27
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.04650637924167336,
+              "medium_balanced": 0.016554112554112554,
+              "medium_hub": 0.050277777777777775
+            },
+            "diff": 0.028334567393390922,
+            "hi": 0.04077002197149256,
+            "lhs_mean": 0.21398054173208972,
+            "lo": 0.01681661689005439,
+            "pratt_p": 5.788169801235199e-06,
+            "rhs_mean": 0.1856459743386988
+          }
+        },
+        "reconcile_frontier_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 140.96705982460006,
+              "large_hub": 59.25935856187607,
+              "medium_balanced": 62.74708277346401,
+              "medium_hub": 42.5110912032837
+            },
+            "diff": 76.37114809080596,
+            "hi": 79.73322516021767,
+            "lhs_mean": 163.84614809080594,
+            "lo": 73.70174839798119,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 87.475
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              20,
+              0,
+              30
+            ],
+            "by_cell": {
+              "large_balanced": 452.12216604790643,
+              "large_hub": 101.79283560315051,
+              "medium_balanced": 24.177192544742084,
+              "medium_hub": -65.44786505141184
+            },
+            "diff": 128.1610822860968,
+            "hi": 241.64062407793114,
+            "lhs_mean": 2383.7871716200334,
+            "lo": 25.883371656562595,
+            "pratt_p": 0.04610038786489312,
+            "rhs_mean": 2255.6260893339368
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              3,
+              44,
+              3
+            ],
+            "by_cell": {
+              "large_balanced": -0.0075,
+              "large_hub": 0.0,
+              "medium_balanced": 0.003,
+              "medium_hub": -0.005
+            },
+            "diff": -0.002375,
+            "hi": 0.0045000000000000005,
+            "lhs_mean": 0.990625,
+            "lo": -0.011125000000000001,
+            "pratt_p": 0.875,
+            "rhs_mean": 0.993
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              14,
+              11,
+              25
+            ],
+            "by_cell": {
+              "large_balanced": 0.020714285714285713,
+              "large_hub": 0.0125,
+              "medium_balanced": 0.05333333333333333,
+              "medium_hub": 0.026666666666666665
+            },
+            "diff": 0.028303571428571428,
+            "hi": 0.05135178571428571,
+            "lhs_mean": 0.39779166666666665,
+            "lo": 0.006517857142857143,
+            "pratt_p": 0.025935441972251283,
+            "rhs_mean": 0.3694880952380952
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              16,
+              1,
+              33
+            ],
+            "by_cell": {
+              "large_balanced": 0.016470550747169403,
+              "large_hub": 0.01561133508734128,
+              "medium_balanced": 0.05256782106782107,
+              "medium_hub": 0.010540404040404041
+            },
+            "diff": 0.02379752773568395,
+            "hi": 0.037613568325360794,
+            "lhs_mean": 0.5422264537932865,
+            "lo": 0.01007759875097084,
+            "pratt_p": 0.0024821484600643373,
+            "rhs_mean": 0.5184289260576025
+          }
+        },
+        "reconcile_guard_minus_reconcile": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 13.999577802756074,
+              "large_hub": 13.801928348758128,
+              "medium_balanced": 14.324497974657984,
+              "medium_hub": 13.760672082551848
+            },
+            "diff": 13.971669052181007,
+            "hi": 14.216931872737382,
+            "lhs_mean": 101.44666905218101,
+            "lo": 13.73039331111601,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 87.475
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              27,
+              0,
+              23
+            ],
+            "by_cell": {
+              "large_balanced": 133.64061622760417,
+              "large_hub": -139.31411493292552,
+              "medium_balanced": 5.47203531304618,
+              "medium_hub": -129.49245272438438
+            },
+            "diff": -32.42347902916489,
+            "hi": 22.13388566057832,
+            "lhs_mean": 2223.202610304772,
+            "lo": -88.182865465563,
+            "pratt_p": 0.3622430237473182,
+            "rhs_mean": 2255.6260893339368
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              2,
+              46,
+              2
+            ],
+            "by_cell": {
+              "large_balanced": 0.0,
+              "large_hub": 0.0,
+              "medium_balanced": 0.003,
+              "medium_hub": -0.008
+            },
+            "diff": -0.00125,
+            "hi": 0.00375,
+            "lhs_mean": 0.99175,
+            "lo": -0.006999999999999999,
+            "pratt_p": 0.875,
+            "rhs_mean": 0.993
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              6,
+              27,
+              17
+            ],
+            "by_cell": {
+              "large_balanced": -0.0025,
+              "large_hub": 0.022214285714285714,
+              "medium_balanced": -0.005,
+              "medium_hub": 0.04333333333333333
+            },
+            "diff": 0.014511904761904764,
+            "hi": 0.029661160714285706,
+            "lhs_mean": 0.384,
+            "lo": -0.0007440476190476178,
+            "pratt_p": 0.026252269744873047,
+            "rhs_mean": 0.3694880952380952
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              16,
+              4,
+              30
+            ],
+            "by_cell": {
+              "large_balanced": -0.0029622573736519083,
+              "large_hub": 0.021012541723842034,
+              "medium_balanced": -0.0024819624819624824,
+              "medium_hub": 0.02673015873015873
+            },
+            "diff": 0.010574620149596594,
+            "hi": 0.02102501289130544,
+            "lhs_mean": 0.5290035462071991,
+            "lo": -7.924477084083795e-05,
+            "pratt_p": 0.06733800044199256,
+            "rhs_mean": 0.5184289260576025
+          }
+        },
+        "reconcile_guard_minus_reconcile_frontier": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -126.96748202184399,
+              "large_hub": -45.45743021311794,
+              "medium_balanced": -48.42258479880602,
+              "medium_hub": -28.750419120731845
+            },
+            "diff": -62.39947903862494,
+            "hi": -59.774104131666746,
+            "lhs_mean": 101.44666905218101,
+            "lo": -65.76424059799504,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 163.84614809080594
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              33,
+              0,
+              17
+            ],
+            "by_cell": {
+              "large_balanced": -318.48154982030223,
+              "large_hub": -241.106950536076,
+              "medium_balanced": -18.705157231695907,
+              "medium_hub": -64.04458767297255
+            },
+            "diff": -160.58456131526168,
+            "hi": -78.41320119169487,
+            "lhs_mean": 2223.202610304772,
+            "lo": -256.5584576394513,
+            "pratt_p": 0.0006457255474483503,
+            "rhs_mean": 2383.7871716200334
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              3,
+              45,
+              2
+            ],
+            "by_cell": {
+              "large_balanced": 0.0075,
+              "large_hub": 0.0,
+              "medium_balanced": 0.0,
+              "medium_hub": -0.003
+            },
+            "diff": 0.0011250000000000001,
+            "hi": 0.009375,
+            "lhs_mean": 0.99175,
+            "lo": -0.0055000000000000005,
+            "pratt_p": 1.0,
+            "rhs_mean": 0.990625
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              20,
+              14,
+              16
+            ],
+            "by_cell": {
+              "large_balanced": -0.02321428571428571,
+              "large_hub": 0.009714285714285713,
+              "medium_balanced": -0.05833333333333333,
+              "medium_hub": 0.016666666666666666
+            },
+            "diff": -0.013791666666666669,
+            "hi": 0.005506696428571418,
+            "lhs_mean": 0.384,
+            "lo": -0.03342291666666667,
+            "pratt_p": 0.23229757929220796,
+            "rhs_mean": 0.39779166666666665
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              28,
+              1,
+              21
+            ],
+            "by_cell": {
+              "large_balanced": -0.01943280812082131,
+              "large_hub": 0.0054012066365007536,
+              "medium_balanced": -0.05504978354978354,
+              "medium_hub": 0.016189754689754688
+            },
+            "diff": -0.013222907586087356,
+            "hi": -0.0018011773792298198,
+            "lhs_mean": 0.5290035462071991,
+            "lo": -0.0248983918705302,
+            "pratt_p": 0.05147328204090584,
+            "rhs_mean": 0.5422264537932865
+          }
+        },
+        "reconcile_minus_prio_only": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 112.94,
+              "large_hub": 37.54,
+              "medium_balanced": 34.000000000000014,
+              "medium_hub": 22.439999999999994
+            },
+            "diff": 51.73,
+            "hi": 54.375,
+            "lhs_mean": 87.475,
+            "lo": 49.159875,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 35.745
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -8232.369273407608,
+              "large_hub": -9741.738463359901,
+              "medium_balanced": -2870.396192797799,
+              "medium_hub": -2538.0706985190754
+            },
+            "diff": -5845.643657021096,
+            "hi": -5291.165870718533,
+            "lhs_mean": 2255.6260893339368,
+            "lo": -6407.7695432527225,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 8101.269746355032
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.9826996336996336,
+              "large_hub": 0.7735020535020536,
+              "medium_balanced": 0.8307454212454212,
+              "medium_hub": 0.7777331557331557
+            },
+            "diff": 0.8411700660450662,
+            "hi": 0.8588430264180266,
+            "lhs_mean": 0.993,
+            "lo": 0.8231462034493285,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.15182993395493397
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              3,
+              47
+            ],
+            "by_cell": {
+              "large_balanced": 0.20757142857142857,
+              "large_hub": 0.15135714285714286,
+              "medium_balanced": 0.22666666666666668,
+              "medium_hub": 0.3
+            },
+            "diff": 0.2213988095238095,
+            "hi": 0.25903065476190473,
+            "lhs_mean": 0.3694880952380952,
+            "lo": 0.1840276785714286,
+            "pratt_p": 1.4210854715202004e-14,
+            "rhs_mean": 0.1480892857142857
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.27376412510777837,
+              "large_hub": 0.23952941219427287,
+              "medium_balanced": 0.3413629148629148,
+              "medium_hub": 0.36313708513708515
+            },
+            "diff": 0.3044483843255128,
+            "hi": 0.33365176311584016,
+            "lhs_mean": 0.5184289260576025,
+            "lo": 0.27561527730686497,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.21398054173208972
+          }
+        },
+        "reconcile_minus_strict": {
+          "RT_total": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 117.68,
+              "large_hub": 59.74,
+              "medium_balanced": 55.36000000000001,
+              "medium_hub": 35.42
+            },
+            "diff": 67.05,
+            "hi": 69.79012500000002,
+            "lhs_mean": 87.475,
+            "lo": 64.37,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 20.425
+          },
+          "WT": {
+            "blocks_neg_eq_pos": [
+              50,
+              0,
+              0
+            ],
+            "by_cell": {
+              "large_balanced": -8373.687111179419,
+              "large_hub": -13541.912858316004,
+              "medium_balanced": -4223.059098496419,
+              "medium_hub": -3497.3110952883517
+            },
+            "diff": -7408.992540820049,
+            "hi": -6861.3058825970365,
+            "lhs_mean": 2255.6260893339368,
+            "lo": -7972.810263974422,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 9664.618630153986
+          },
+          "commit_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.991,
+              "large_hub": 0.860450826950827,
+              "medium_balanced": 0.9666676656676657,
+              "medium_hub": 0.8841896436896437
+            },
+            "diff": 0.9255770340770342,
+            "hi": 0.9383045367826618,
+            "lhs_mean": 0.993,
+            "lo": 0.9117079018204017,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.06742296592296593
+          },
+          "first_ot_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              2,
+              48
+            ],
+            "by_cell": {
+              "large_balanced": 0.20757142857142857,
+              "large_hub": 0.17219047619047617,
+              "medium_balanced": 0.2366666666666667,
+              "medium_hub": 0.3
+            },
+            "diff": 0.22910714285714281,
+            "hi": 0.2672857142857143,
+            "lhs_mean": 0.3694880952380952,
+            "lo": 0.19122544642857142,
+            "pratt_p": 7.105427357601002e-15,
+            "rhs_mean": 0.14038095238095238
+          },
+          "urgent_on_time_rate": {
+            "blocks_neg_eq_pos": [
+              0,
+              0,
+              50
+            ],
+            "by_cell": {
+              "large_balanced": 0.27376412510777837,
+              "large_hub": 0.2860357914359462,
+              "medium_balanced": 0.3579170274170274,
+              "medium_hub": 0.4134148629148629
+            },
+            "diff": 0.3327829517189037,
+            "hi": 0.3629586172642287,
+            "lhs_mean": 0.5184289260576025,
+            "lo": 0.3033739611002817,
+            "pratt_p": 1.7763568394002505e-15,
+            "rhs_mean": 0.1856459743386988
+          }
+        }
+      }
+    }
+  },
+  "wave_audit": {
+    "always_guard": {
+      "wave0": {
+        "aborts": 0,
+        "attempts": 200,
+        "commits": 200,
+        "first_edit_fraction": 0.9964199655765921,
+        "first_edits": 14473,
+        "first_full_stations": 173,
+        "first_pending": 14525,
+        "first_positive": 200,
+        "first_team_edits": 13652,
+        "first_team_fraction": 0.9398967297762478,
+        "intact": 45,
+        "partial": 155,
+        "partial_edits": 11520,
+        "partial_retained": 11172,
+        "partial_stale": 348,
+        "pre_install": 147,
+        "pre_prepare": 8,
+        "prio_only": 98,
+        "with_team": 102
+      },
+      "wave1": {
+        "aborts": 0,
+        "attempts": 200,
+        "commits": 200,
+        "first_edit_fraction": 0.7068213538032101,
+        "first_edits": 8103,
+        "first_full_stations": 123,
+        "first_pending": 11464,
+        "first_positive": 200,
+        "first_team_edits": 2843,
+        "first_team_fraction": 0.2479937194696441,
+        "intact": 78,
+        "partial": 122,
+        "partial_edits": 5548,
+        "partial_retained": 5309,
+        "partial_stale": 239,
+        "pre_install": 107,
+        "pre_prepare": 15,
+        "prio_only": 170,
+        "with_team": 30
+      },
+      "wave2": {
+        "aborts": 7,
+        "attempts": 207,
+        "commits": 200,
+        "first_edit_fraction": 0.7372667068031307,
+        "first_edits": 6123,
+        "first_full_stations": 110,
+        "first_pending": 8305,
+        "first_positive": 197,
+        "first_team_edits": 849,
+        "first_team_fraction": 0.10222757375075256,
+        "intact": 68,
+        "partial": 132,
+        "partial_edits": 4450,
+        "partial_retained": 4178,
+        "partial_stale": 272,
+        "pre_install": 119,
+        "pre_prepare": 13,
+        "prio_only": 185,
+        "with_team": 15
+      }
+    },
+    "coguard2_g": {
+      "wave0": {
+        "aborts": 0,
+        "attempts": 200,
+        "commits": 200,
+        "first_edit_fraction": 0.9964199655765921,
+        "first_edits": 14473,
+        "first_full_stations": 169,
+        "first_pending": 14525,
+        "first_positive": 200,
+        "first_team_edits": 13652,
+        "first_team_fraction": 0.9398967297762478,
+        "intact": 22,
+        "partial": 178,
+        "partial_edits": 12908,
+        "partial_retained": 12260,
+        "partial_stale": 648,
+        "pre_install": 147,
+        "pre_prepare": 31,
+        "prio_only": 41,
+        "with_team": 159
+      },
+      "wave1": {
+        "aborts": 0,
+        "attempts": 200,
+        "commits": 200,
+        "first_edit_fraction": 0.7177827050997783,
+        "first_edits": 8093,
+        "first_full_stations": 122,
+        "first_pending": 11275,
+        "first_positive": 200,
+        "first_team_edits": 2998,
+        "first_team_fraction": 0.2658980044345898,
+        "intact": 40,
+        "partial": 160,
+        "partial_edits": 6847,
+        "partial_retained": 6390,
+        "partial_stale": 457,
+        "pre_install": 115,
+        "pre_prepare": 45,
+        "prio_only": 140,
+        "with_team": 60
+      },
+      "wave2": {
+        "aborts": 10,
+        "attempts": 209,
+        "commits": 199,
+        "first_edit_fraction": 0.74914350970689,
+        "first_edits": 5904,
+        "first_full_stations": 108,
+        "first_pending": 7881,
+        "first_positive": 195,
+        "first_team_edits": 787,
+        "first_team_fraction": 0.09986042380408577,
+        "intact": 38,
+        "partial": 161,
+        "partial_edits": 5017,
+        "partial_retained": 4488,
+        "partial_stale": 529,
+        "pre_install": 122,
+        "pre_prepare": 39,
+        "prio_only": 166,
+        "with_team": 33
+      }
+    }
+  }
+}

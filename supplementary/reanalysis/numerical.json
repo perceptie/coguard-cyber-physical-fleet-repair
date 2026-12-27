@@ -1,0 +1,103 @@
+{
+  "travel": {
+    "observation": 6.00000000075,
+    "outage_end": 6.0000000015,
+    "computed_lower": 22.2500000015,
+    "horizon": 22.250000000199996,
+    "nominal_cover": [],
+    "departure_tick": 24,
+    "rounded_horizon_plus_tolerance": 22.2500000012,
+    "real_start": 22.25,
+    "shortfall": 1.499998347753717e-09
+  },
+  "redirect": {
+    "frozen_rule": {
+      "receipt": 2.5000000005000005,
+      "strict_tick": 11,
+      "boundary": 10,
+      "retained": 173,
+      "authorized": 174,
+      "next_cell": 172,
+      "previous": 173,
+      "start": 5.0,
+      "WT": 54.564546512384645
+    },
+    "exact_cut": {
+      "receipt": 2.5000000005000005,
+      "strict_tick": 11,
+      "boundary": 11,
+      "retained": 174,
+      "authorized": 174,
+      "next_cell": 173,
+      "previous": 173,
+      "start": 5.5,
+      "WT": 60.564546512384645
+    }
+  },
+  "calendar": {
+    "old": 0.0,
+    "new": 6.0,
+    "order": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "ends": [
+      [
+        5.0,
+        6.0,
+        1.0
+      ],
+      [
+        5.0,
+        6.0,
+        7.0
+      ]
+    ],
+    "admitted": false,
+    "native_check": false
+  },
+  "cost": [
+    {
+      "old": 1000000.0,
+      "new": 1000000.0000000001,
+      "delta": 1.1641532182693481e-10,
+      "mode": "atomic",
+      "admitted": true,
+      "native_check": true,
+      "legacy_audit_issue": null
+    },
+    {
+      "old": 1000000.0,
+      "new": 1000000.0000000001,
+      "delta": 1.1641532182693481e-10,
+      "mode": "optimistic",
+      "admitted": true,
+      "native_check": true,
+      "legacy_audit_issue": null
+    },
+    {
+      "old": 10000000.0,
+      "new": 10000000.000000002,
+      "delta": 1.862645149230957e-09,
+      "mode": "atomic",
+      "admitted": false,
+      "native_check": false,
+      "legacy_audit_issue": "spurious abort"
+    },
+    {
+      "old": 10000000.0,
+      "new": 10000000.000000002,
+      "delta": 1.862645149230957e-09,
+      "mode": "optimistic",
+      "admitted": false,
+      "native_check": false,
+      "legacy_audit_issue": "incorrect PREPARE validation"
+    }
+  ]
+}

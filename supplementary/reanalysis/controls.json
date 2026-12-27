@@ -1,0 +1,296 @@
+{
+  "verification": {
+    "matched_G_episodes": 200,
+    "matched_first_calls": 400,
+    "strict_cuts": 2489,
+    "matched_strict_episodes": 200,
+    "positive_strict_cuts": 388,
+    "changed_with_cost_test": 0
+  },
+  "paired": {
+    "staged": {
+      "WT": {
+        "G": 2244.9742410030403,
+        "control": 2241.5392750649494,
+        "G_minus_control": 3.4349659380906616,
+        "pointwise95": [
+          -60.12437211462265,
+          65.53356281870475
+        ],
+        "negative_equal_positive": [
+          22,
+          0,
+          28
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 13.242989096698286,
+          "large_hub": -10.137960960801848,
+          "medium_balanced": 26.32384389040336,
+          "medium_hub": -15.689008273937157
+        }
+      },
+      "urgent_on_time_rate": {
+        "G": 0.5311108175665065,
+        "control": 0.5191880815692735,
+        "G_minus_control": 0.011922735997232899,
+        "pointwise95": [
+          0.0028148710438812992,
+          0.021494723388067034
+        ],
+        "negative_equal_positive": [
+          13,
+          9,
+          28
+        ],
+        "by_layout_and_size": {
+          "large_balanced": -0.0016097719789670254,
+          "large_hub": 0.026094366761549425,
+          "medium_balanced": 0.012666666666666666,
+          "medium_hub": 0.01053968253968254
+        }
+      },
+      "RT_total": {
+        "G": 79.67749204004383,
+        "control": 72.94,
+        "G_minus_control": 6.737492040043824,
+        "pointwise95": [
+          6.1199841565145014,
+          7.345150712932144
+        ],
+        "negative_equal_positive": [
+          0,
+          0,
+          50
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 3.8465113875780435,
+          "large_hub": 6.22691668583942,
+          "medium_balanced": 6.616592741652158,
+          "medium_hub": 10.259947345105667
+        }
+      },
+      "RT_selected": {
+        "G": 7.827492040043828,
+        "control": 0.0,
+        "G_minus_control": 7.827492040043828,
+        "pointwise95": [
+          7.2337712058886146,
+          8.415585870204676
+        ],
+        "negative_equal_positive": [
+          0,
+          0,
+          50
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 4.526511387578058,
+          "large_hub": 6.84691668583942,
+          "medium_balanced": 8.316592741652164,
+          "medium_hub": 11.619947345105668
+        }
+      },
+      "RT_participant": {
+        "G": 73.21,
+        "control": 72.94,
+        "G_minus_control": 0.2699999999999947,
+        "pointwise95": [
+          -0.06000000000000566,
+          0.5749999999999931
+        ],
+        "negative_equal_positive": [
+          15,
+          8,
+          27
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 0.0999999999999858,
+          "large_hub": 0.6,
+          "medium_balanced": -0.300000000000007,
+          "medium_hub": 0.68
+        }
+      },
+      "commit_rate": {
+        "G": 0.9906785714285714,
+        "control": 0.9926428571428572,
+        "G_minus_control": -0.0019642857142857144,
+        "pointwise95": [
+          -0.005178571428571428,
+          0.0
+        ],
+        "negative_equal_positive": [
+          2,
+          48,
+          0
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 0.0,
+          "large_hub": 0.0,
+          "medium_balanced": -0.007857142857142858,
+          "medium_hub": 0.0
+        }
+      },
+      "attempts": {
+        "G": 3.045,
+        "control": 3.04,
+        "G_minus_control": 0.005,
+        "pointwise95": [
+          0.0,
+          0.015
+        ],
+        "negative_equal_positive": [
+          0,
+          49,
+          1
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 0.0,
+          "large_hub": 0.0,
+          "medium_balanced": 0.02,
+          "medium_hub": 0.0
+        }
+      }
+    },
+    "immediate": {
+      "WT": {
+        "G": 2244.9742410030403,
+        "control": 1990.6009508421664,
+        "G_minus_control": 254.37329016087367,
+        "pointwise95": [
+          155.8613918258057,
+          342.900599147228
+        ],
+        "negative_equal_positive": [
+          4,
+          0,
+          46
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 560.1411828561737,
+          "large_hub": 217.39039686752082,
+          "medium_balanced": 246.1417445013558,
+          "medium_hub": -6.180163581555771
+        }
+      },
+      "urgent_on_time_rate": {
+        "G": 0.5311108175665065,
+        "control": 0.5922832185033524,
+        "G_minus_control": -0.06117240093684602,
+        "pointwise95": [
+          -0.07497819470796045,
+          -0.04720614599538748
+        ],
+        "negative_equal_positive": [
+          44,
+          0,
+          6
+        ],
+        "by_layout_and_size": {
+          "large_balanced": -0.07979944514437717,
+          "large_hub": -0.0532877055005538,
+          "medium_balanced": -0.07314213564213565,
+          "medium_hub": -0.03846031746031746
+        }
+      },
+      "RT_total": {
+        "G": 79.67749204004383,
+        "control": 0.0,
+        "G_minus_control": 79.67749204004382,
+        "pointwise95": [
+          78.56865959358623,
+          80.75351852367177
+        ],
+        "negative_equal_positive": [
+          0,
+          0,
+          50
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 113.74651138757805,
+          "large_hub": 87.08691668583943,
+          "medium_balanced": 60.75659274165216,
+          "medium_hub": 57.119947345105665
+        }
+      },
+      "RT_selected": {
+        "G": 7.827492040043828,
+        "control": 0.0,
+        "G_minus_control": 7.827492040043828,
+        "pointwise95": [
+          7.2337712058886146,
+          8.415585870204676
+        ],
+        "negative_equal_positive": [
+          0,
+          0,
+          50
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 4.526511387578058,
+          "large_hub": 6.84691668583942,
+          "medium_balanced": 8.316592741652164,
+          "medium_hub": 11.619947345105668
+        }
+      },
+      "RT_participant": {
+        "G": 73.21,
+        "control": 0.0,
+        "G_minus_control": 73.21,
+        "pointwise95": [
+          72.28,
+          74.135
+        ],
+        "negative_equal_positive": [
+          0,
+          0,
+          50
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 110.0,
+          "large_hub": 81.46,
+          "medium_balanced": 53.84,
+          "medium_hub": 47.54
+        }
+      },
+      "commit_rate": {
+        "G": 0.9906785714285714,
+        "control": 0.9855357142857143,
+        "G_minus_control": 0.005142857142857143,
+        "pointwise95": [
+          0.0,
+          0.011785714285714287
+        ],
+        "negative_equal_positive": [
+          0,
+          47,
+          3
+        ],
+        "by_layout_and_size": {
+          "large_balanced": 0.009285714285714286,
+          "large_hub": 0.0,
+          "medium_balanced": 0.011285714285714286,
+          "medium_hub": 0.0
+        }
+      },
+      "attempts": {
+        "G": 3.045,
+        "control": 3.075,
+        "G_minus_control": -0.03,
+        "pointwise95": [
+          -0.07,
+          0.0
+        ],
+        "negative_equal_positive": [
+          3,
+          47,
+          0
+        ],
+        "by_layout_and_size": {
+          "large_balanced": -0.06,
+          "large_hub": 0.0,
+          "medium_balanced": -0.06,
+          "medium_hub": 0.0
+        }
+      }
+    }
+  }
+}

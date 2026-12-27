@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.so
+.pytest_cache/
+.DS_Store
+*.aux
+*.log
+!supplementary/reanalysis/*.log
+*.out

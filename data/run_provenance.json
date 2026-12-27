@@ -1,0 +1,89 @@
+{
+  "host": "linux-xeon8280l-rtx2080ti",
+  "python": "3.12.3",
+  "torch": "2.6.0+cu124",
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "networkx": "3.2.1",
+  "weights": {
+    "best": "d9060a7de24ddeee1307ed15fbad540434bd84261215dbc5d38f1634a3c39b37",
+    "seed102": "d9060a7de24ddeee1307ed15fbad540434bd84261215dbc5d38f1634a3c39b37",
+    "seed202": "2cc9d6c620fd3fd8b54b5477ce09247a2fc609e8d16a68e9e865c9dbef191303",
+    "seed42": "e8d7835b9553f09c7d32a35e63b172e89dfce09bafa7d22a2428e9be7a411556",
+    "warm": "c65e0578ed9e8f7ab32031cede2a2d6a07a85c33e168938f85efb3fec3b69389"
+  },
+  "baseline_sha256": "a67786360ef7f85f2125961e560b8f5343a7a3296e61ea35517acf45e9980eae",
+  "selected_seed": 102,
+  "selected_epoch": 22,
+  "gpu0": "NVIDIA GeForce RTX 2080 Ti",
+  "system": {
+    "utc": 1796869812.8632882,
+    "uptime": "10:30:12 up 3 days, 23:26,  7 users,  load average: 0.76, 0.54, 0.48",
+    "gpu0": "NVIDIA GeForce RTX 2080 Ti, 00000000:3B:00.0, 0 %, 4 MiB"
+  },
+  "core_counts": {
+    "exp1_main": 7300,
+    "exp1b_strict": 600,
+    "exp2_phase_map": 9000,
+    "exp3_ablation": 1400,
+    "exp3_multiseed": 1400,
+    "exp4_wireless_lease": 1440,
+    "exp5_mega_scaling": 1230,
+    "exp5_unseen_topo": 1080,
+    "exp5_lognormal": 540,
+    "exp7_coupled_narrow_aisle": 480
+  },
+  "settings": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID"
+  },
+  "core_phase_source_overrides": {
+    "zone_graph.py": "176746c3b4908801ade0924fa219d4a666f16ed8ba1b3115e118dee7ecc262ea",
+    "zone_policy.py": "c53399ffa02f84a965ee9fd46eaf717a7686d4b5757fcc7a2d8904bb6b2adae2"
+  },
+  "design_counts": {
+    "exp1_main": 7300,
+    "exp1b_strict": 600,
+    "exp2_phase_map": 9000,
+    "exp3_ablation": 1400,
+    "exp3_multiseed": 1400,
+    "exp4_wireless_lease": 1440,
+    "exp4b_burst_skew": 1800,
+    "exp5_lognormal": 540,
+    "exp5_mega_scaling": 1230,
+    "exp5_unseen_topo": 1080,
+    "exp5e_zone_dse": 540,
+    "exp6_live_clock_jsa": 2400,
+    "exp7_coupled_narrow_aisle": 480
+  },
+  "profile_counts": {
+    "architecture_rows": 3410,
+    "zoning_rows": 1800,
+    "validator_equivalence_checks": 380
+  },
+  "worker_counts": {
+    "core": 40,
+    "extension": 40,
+    "profiling_active": 1,
+    "live_coordinators": 2
+  },
+  "python_executable": "python3",
+  "torch_threads": 1,
+  "torch_interop_threads": 1,
+  "logical_cpus": 112,
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8280L CPU @ 2.60GHz",
+  "build_command": "sh coguard_v2/build.sh",
+  "native_sha256": "3b2f9ab7a5802b42c2411c0ea67e6bdf80c44a57539353019ff8393aed3eb576",
+  "source_hash_index": "source_hashes.json",
+  "held_out_instance_band": [
+    30000,
+    39999
+  ],
+  "generator": "coguard_v2.instances_v2.generate_instance with held_out=True; live uses the paired kinematic generator",
+  "bootstrap_seed": 20261210,
+  "bootstrap_draws": 10000
+}

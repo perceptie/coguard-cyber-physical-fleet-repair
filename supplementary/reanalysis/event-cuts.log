@@ -1,0 +1,9 @@
+Saved Hub trace 106.37962324689308 events 239-246: ['UNLOCK', 'UNLOCK', 'UNLOCK', 'UNLOCK', 'START', 'DISPATCH', 'DECISION', 'OBSERVE']
+Floor no rescan in an ongoing dispatch pass: [0.0, 5.0, 0.0]
+IndexedFloor no rescan in an ongoing dispatch pass: [0.0, 5.0, 0.0]
+Floor retry observes 0.75 (None, None) (0,)
+Wireless case: first seed with selected acknowledgment loss 4
+BoundedWirelessFloor retry observes 0.75 (0.75, None) (1,)
+Late-guard construction with phase interval Delta/4 verified for 3 x 3 inputs.
+First dispatch after prepare: old and new resources [None, None]
+First dispatch after prepare: station only [None, 0.0]
